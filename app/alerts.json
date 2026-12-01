@@ -21632,6 +21632,22 @@
     "created_at": "2026-11-23T04:59:20.479378+00:00"
   },
   {
+    "id": 3505,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt JQ294 MOS Jacket XL Moss Green Lined Canvas Distressed",
+    "price": 220.5,
+    "url": "https://www.ebay.com/itm/800956428791",
+    "photo": "https://i.ebayimg.com/images/g/pVEAAeSwN8dqEb9T/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T20:02:51.074985+00:00"
+  },
+  {
     "id": 1594,
     "query": "j97 moss",
     "source": "ebay",
@@ -22478,6 +22494,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-06T22:56:35.383408+00:00"
+  },
+  {
+    "id": 3506,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Carhartt Santa Fe J14 MOS Green Canvas Bomber Jacket L Large quilt lining vtg",
+    "price": 299.0,
+    "url": "https://www.ebay.com/itm/198834569229",
+    "photo": "https://i.ebayimg.com/images/g/OG8AAeSw56RrDSNI/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T20:02:51.188867+00:00"
   },
   {
     "id": 3444,
