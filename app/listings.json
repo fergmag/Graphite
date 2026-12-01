@@ -12,10 +12,10 @@
       "https://res.cloudinary.com/dniduygdg/image/upload/v1794089335/graphite/du78uoowulfmwmtzvaqw.jpg",
       "https://res.cloudinary.com/dniduygdg/image/upload/v1794089335/graphite/jmexu3d9exfrhrabmyyo.jpg"
     ],
-    "sold": false,
+    "sold": true,
     "created_at": "2026-11-07",
-    "position": -2,
-    "condition": ""
+    "position": 0,
+    "condition": null
   },
   {
     "id": "af09a3f50c",
@@ -32,8 +32,8 @@
     ],
     "sold": false,
     "created_at": "2026-11-04",
-    "position": -1,
-    "condition": ""
+    "position": 1,
+    "condition": null
   },
   {
     "id": "35c3f62f9e",
@@ -50,7 +50,7 @@
     ],
     "sold": false,
     "created_at": "2026-10-16",
-    "position": 0,
+    "position": 2,
     "condition": null
   },
   {
@@ -68,7 +68,7 @@
     ],
     "sold": true,
     "created_at": "2026-10-15",
-    "position": 1,
+    "position": 3,
     "condition": null
   },
   {
@@ -85,7 +85,7 @@
     ],
     "sold": true,
     "created_at": "2026-10-15",
-    "position": 2,
+    "position": 4,
     "condition": null
   },
   {
@@ -103,7 +103,7 @@
     ],
     "sold": true,
     "created_at": "2026-10-08",
-    "position": 3,
+    "position": 5,
     "condition": null
   },
   {
@@ -121,7 +121,7 @@
     ],
     "sold": true,
     "created_at": "2026-09-24",
-    "position": 4,
+    "position": 6,
     "condition": null
   },
   {
@@ -139,7 +139,7 @@
     ],
     "sold": true,
     "created_at": "2026-09-24",
-    "position": 5,
+    "position": 7,
     "condition": null
   },
   {
@@ -157,7 +157,7 @@
     ],
     "sold": true,
     "created_at": "2026-09-24",
-    "position": 6,
+    "position": 8,
     "condition": null
   },
   {
@@ -176,7 +176,7 @@
     ],
     "sold": true,
     "created_at": "2026-09-06",
-    "position": 7,
+    "position": 9,
     "condition": null
   },
   {
@@ -194,7 +194,7 @@
     ],
     "sold": true,
     "created_at": "2026-08-30",
-    "position": 8,
+    "position": 10,
     "condition": null
   },
   {
@@ -213,7 +213,7 @@
     ],
     "sold": true,
     "created_at": "2026-08-30",
-    "position": 9,
+    "position": 11,
     "condition": null
   },
   {
@@ -231,7 +231,7 @@
     ],
     "sold": true,
     "created_at": "2026-08-12",
-    "position": 10,
+    "position": 12,
     "condition": null
   },
   {
@@ -251,7 +251,7 @@
     ],
     "sold": true,
     "created_at": "2026-07-23",
-    "position": 11,
+    "position": 13,
     "condition": null
   },
   {
@@ -268,7 +268,7 @@
     ],
     "sold": true,
     "created_at": "2026-07-15",
-    "position": 12,
+    "position": 14,
     "condition": null
   },
   {
@@ -286,7 +286,7 @@
     ],
     "sold": true,
     "created_at": "2026-07-09",
-    "position": 13,
+    "position": 15,
     "condition": null
   },
   {
@@ -304,7 +304,7 @@
     ],
     "sold": true,
     "created_at": "2026-07-09",
-    "position": 14,
+    "position": 16,
     "condition": null
   },
   {
@@ -321,7 +321,7 @@
     ],
     "sold": true,
     "created_at": "2026-06-19",
-    "position": 15,
+    "position": 17,
     "condition": null
   },
   {
@@ -342,7 +342,7 @@
     ],
     "sold": true,
     "created_at": "2026-06-19",
-    "position": 16,
+    "position": 18,
     "condition": null
   }
 ]
