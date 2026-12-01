@@ -17424,6 +17424,22 @@
     "created_at": "2026-11-06T16:59:43.183117+00:00"
   },
   {
+    "id": 3121,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Active Jacket Brown Duck Ground No.ch1241",
+    "price": 318.4,
+    "url": "https://www.ebay.com/itm/147704963042",
+    "photo": "https://i.ebayimg.com/images/g/5VoAAeSw1FJrDUIA/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:49.755636+00:00"
+  },
+  {
     "id": 1434,
     "query": "j76 moss",
     "source": "ebay",
@@ -18046,6 +18062,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T04:55:52.797826+00:00"
+  },
+  {
+    "id": 3120,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Active Jacket Dark Brown Duck Ground No.ch737",
+    "price": 352.39,
+    "url": "https://www.ebay.com/itm/147704817611",
+    "photo": "https://i.ebayimg.com/images/g/7O4AAeSwdd1rDRjP/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:49.746102+00:00"
   },
   {
     "id": 1494,
