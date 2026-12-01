@@ -5904,6 +5904,22 @@
     "created_at": "2026-11-04T22:57:51.773278+00:00"
   },
   {
+    "id": 3116,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt 2010 J269 PTB Petrol Blue Canvas Quilt Lined",
+    "price": 150.0,
+    "url": "https://www.ebay.com/itm/900126579115",
+    "photo": "https://i.ebayimg.com/images/g/9pIAAeSwWftrCawN/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:30.192519+00:00"
+  },
+  {
     "id": 479,
     "query": "j97 moss",
     "source": "etsy",
@@ -9072,6 +9088,22 @@
     "created_at": "2026-11-19T22:59:22.678985+00:00"
   },
   {
+    "id": 3115,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt Arctic Jacket Men's Large Quilt Lined Blue Faded Workwear Vintage",
+    "price": 194.73999999999998,
+    "url": "https://www.ebay.com/itm/307297927414",
+    "photo": "https://i.ebayimg.com/images/g/BAsAAeSw38JrBKM6/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:30.185085+00:00"
+  },
+  {
     "id": 747,
     "query": "j65 blue",
     "source": "ebay",
@@ -10478,6 +10510,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:54:50.773749+00:00"
+  },
+  {
+    "id": 3117,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt Jq382 Jacket - Large Brown Cotton",
+    "price": 202.42,
+    "url": "https://www.ebay.com/itm/407294467665",
+    "photo": "https://i.ebayimg.com/images/g/QUMAAeSwdrxq0f~t/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:30.199096+00:00"
   },
   {
     "id": 857,
@@ -12366,6 +12414,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-09T22:54:57.685917+00:00"
+  },
+  {
+    "id": 3113,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "VTG Carhartt Arctic Jacket Mens M Black Distressed Duck Canvas Workwear J02 BLK",
+    "price": 229.99,
+    "url": "https://www.ebay.com/itm/327480771098",
+    "photo": "https://i.ebayimg.com/images/g/naAAAeSwFydrCeqB/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:30.096996+00:00"
   },
   {
     "id": 1015,
@@ -15230,6 +15294,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-10T04:56:31.174805+00:00"
+  },
+  {
+    "id": 3114,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt Mens Work Jacket Large Faded Tan Canvas Blanket Lined Corduroy Collar",
+    "price": 275.0,
+    "url": "https://www.ebay.com/itm/227630792159",
+    "photo": "https://i.ebayimg.com/images/g/H2gAAeSwmOprDSIh/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:30.180359+00:00"
   },
   {
     "id": 1264,
@@ -18688,6 +18768,22 @@
     "created_at": "2026-11-02T22:56:03.971684+00:00"
   },
   {
+    "id": 3112,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt Men’s Blue J22 Blu Duck Jacket Lined Full Zip Pockets Corduroy Collar",
+    "price": 800.0,
+    "url": "https://www.ebay.com/itm/860191443047",
+    "photo": "https://i.ebayimg.com/images/g/F8EAAeSwYLdrDetU/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:30.091677+00:00"
+  },
+  {
     "id": 3108,
     "query": "j65 brick",
     "source": "ebay",
@@ -21694,6 +21790,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T22:53:33.824893+00:00"
+  },
+  {
+    "id": 3111,
+    "query": "j65 blue",
+    "source": "grailed",
+    "title": "Vintage Carhartt J65 BLU Detroit jacket",
+    "price": 1500.0,
+    "url": "https://www.grailed.com/listings/113942899",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/0926cad4fcde41f9944339b4719424b6",
+    "casp": 2500.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:57:30.082153+00:00"
   },
   {
     "id": 1820,
