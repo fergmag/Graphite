@@ -416,6 +416,22 @@
     "created_at": "2026-11-19T10:56:17.478943+00:00"
   },
   {
+    "id": 3176,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Vintage Carhartt J97 CRI Carhartt Detroit Jacket Crimson Workwear",
+    "price": 55.0,
+    "url": "https://www.etsy.com/listing/4598816041/vintage-carhartt-j97-cri-carhartt",
+    "photo": "https://i.etsystatic.com/68286171/r/il/9ecc5e/8705937884/il_570xN.8705937884_2p94.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.981095+00:00"
+  },
+  {
     "id": 33,
     "query": "j97 moss",
     "source": "etsy",
@@ -494,6 +510,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-08T04:57:29.074864+00:00"
+  },
+  {
+    "id": 3173,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt Shirt Jacket Mens M Plaid Snap Flannel Sherpa Lined Workwear Coat",
+    "price": 57.99,
+    "url": "https://www.ebay.com/itm/820407854832",
+    "photo": "https://i.ebayimg.com/images/g/-zYAAeSwHQZrCcsQ/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.894871+00:00"
   },
   {
     "id": 40,
@@ -960,6 +992,22 @@
     "created_at": "2026-11-02T16:55:02.065351+00:00"
   },
   {
+    "id": 3177,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Unisex Vintage Carhartt J97 Detroit Jacket Crimson Corduroy Collar Workwear Coat",
+    "price": 74.99,
+    "url": "https://www.etsy.com/listing/4627663406/unisex-vintage-carhartt-j97-detroit",
+    "photo": "https://i.etsystatic.com/68228786/r/il/3456ea/8992007953/il_570xN.8992007953_572f.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.987854+00:00"
+  },
+  {
     "id": 88,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -1166,6 +1214,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-20T10:54:49.154310+00:00"
+  },
+  {
+    "id": 3178,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Carhartt J97 Plaid Detroit Jacket Crimson Red Street Wear Outer Wear Gift",
+    "price": 79.0,
+    "url": "https://www.etsy.com/listing/4554359913/carhartt-j97-plaid-detroit-jacket",
+    "photo": "https://i.etsystatic.com/66376665/r/il/5b41cc/8371438984/il_570xN.8371438984_mfh3.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.994660+00:00"
   },
   {
     "id": 108,
@@ -3200,6 +3264,22 @@
     "created_at": "2026-11-23T10:57:11.973200+00:00"
   },
   {
+    "id": 3171,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt Red Hooded Thermal Lined Jacket XL Canvas Union USA JR100",
+    "price": 109.99,
+    "url": "https://www.ebay.com/itm/860098505463",
+    "photo": "https://i.ebayimg.com/images/g/ZWQAAeSwnZFq5OAJ/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.884093+00:00"
+  },
+  {
     "id": 260,
     "query": "j76 moss",
     "source": "ebay",
@@ -4384,6 +4464,22 @@
     "created_at": "2026-11-03T16:58:54.677259+00:00"
   },
   {
+    "id": 3169,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Men’s Medium Vintage Carhartt Red Bomber Jacket Distressed Worn Faded Used ",
+    "price": 127.0,
+    "url": "https://www.ebay.com/itm/198822327207",
+    "photo": "https://i.ebayimg.com/images/g/ezgAAeSwyw1rBgp6/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.802488+00:00"
+  },
+  {
     "id": 351,
     "query": "jq2472",
     "source": "ebay",
@@ -5008,6 +5104,22 @@
     "created_at": "2026-11-22T22:56:30.570040+00:00"
   },
   {
+    "id": 3163,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "90s Carhartt 6QLJ / J02 Detroit Tan Red Lining Jacket Men’s Size L/XL Vintage 48",
+    "price": 139.99,
+    "url": "https://www.ebay.com/itm/298559353873",
+    "photo": "https://i.ebayimg.com/images/g/rs0AAeSwJM5qchU8/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.699121+00:00"
+  },
+  {
     "id": 394,
     "query": "j76 cement",
     "source": "ebay",
@@ -5168,6 +5280,22 @@
     "created_at": "2026-11-19T04:55:26.618528+00:00"
   },
   {
+    "id": 3175,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Vintage Carhartt J97 CRI Detroit Jacket, Crimson Canvas Workwear Coat, Classic Vintage Style",
+    "price": 141.0,
+    "url": "https://www.etsy.com/listing/4626384623/vintage-carhartt-j97-cri-detroit-jacket",
+    "photo": "https://i.etsystatic.com/69246505/r/il/68a4c8/8980996835/il_570xN.8980996835_2t3r.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.976729+00:00"
+  },
+  {
     "id": 406,
     "query": "j65 blue",
     "source": "ebay",
@@ -5246,6 +5374,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-16T04:58:51.697769+00:00"
+  },
+  {
+    "id": 3160,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt Style Aztec Jacket Red Size XXL Vintage USA Western 90s Express Riders",
+    "price": 145.0,
+    "url": "https://www.ebay.com/itm/128224077871",
+    "photo": "https://i.ebayimg.com/images/g/ejYAAeSwGIhrDIxA/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.678324+00:00"
   },
   {
     "id": 416,
@@ -8032,6 +8176,22 @@
     "created_at": "2026-11-05T16:53:06.614831+00:00"
   },
   {
+    "id": 3174,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt Hooded Coat Jacket 2XL Quilt Lined J130 DrkRed Excellent Clean",
+    "price": 175.0,
+    "url": "https://www.ebay.com/itm/318477100564",
+    "photo": "https://i.ebayimg.com/images/g/vzoAAeSwuMZqNS2i/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.899728+00:00"
+  },
+  {
     "id": 640,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -9744,6 +9904,22 @@
     "created_at": "2026-11-10T16:59:49.325225+00:00"
   },
   {
+    "id": 3161,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "MENS VINTAGE CARHARTT JACKET RED HOODED QUILTED CANVAS DISTRESS FADE SIZE LARGE",
+    "price": 199.0,
+    "url": "https://www.ebay.com/itm/198833628297",
+    "photo": "https://i.ebayimg.com/images/g/Ni0AAeSwBllrDHNu/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.683962+00:00"
+  },
+  {
     "id": 782,
     "query": "j97 petrol",
     "source": "ebay",
@@ -10318,6 +10494,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-02T16:56:36.681390+00:00"
+  },
+  {
+    "id": 3172,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage 90’s Beautifully Faded Distressed Red Pink Santa Fe Carhartt Jacket L",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/336812970782",
+    "photo": "https://i.ebayimg.com/images/g/~goAAeSwdd1qttQA/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.888634+00:00"
   },
   {
     "id": 3150,
@@ -10958,6 +11150,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T04:56:30.190396+00:00"
+  },
+  {
+    "id": 3180,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt USA Made Crimson (CRI) Santa Fe 24\" Chest - Thrashed",
+    "price": 209.99,
+    "url": "https://www.ebay.com/itm/117318609375",
+    "photo": "https://i.ebayimg.com/images/g/WdYAAeSwMttqYlOs/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:36.179423+00:00"
   },
   {
     "id": 881,
@@ -12222,6 +12430,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:01.298042+00:00"
+  },
+  {
+    "id": 3170,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt Santa Fe Jacket JQ2100 Red Quilted Lined Work Size Large",
+    "price": 223.0,
+    "url": "https://www.ebay.com/itm/227632627051",
+    "photo": "https://i.ebayimg.com/images/g/UJoAAeSwyIRqlZ-4/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.806939+00:00"
   },
   {
     "id": 974,
@@ -14432,6 +14656,22 @@
     "created_at": "2026-11-01T16:57:43.271256+00:00"
   },
   {
+    "id": 3158,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt J97 SDL Saddle Brown Canvas Blanket Lined JacketSize MediumUSA G2U",
+    "price": 252.0,
+    "url": "https://www.ebay.com/itm/880141648967",
+    "photo": "https://i.ebayimg.com/images/g/DeoAAeSw1KVpdqDW/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.588785+00:00"
+  },
+  {
     "id": 1169,
     "query": "j97 petrol",
     "source": "grailed",
@@ -14574,6 +14814,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T22:58:30.380198+00:00"
+  },
+  {
+    "id": 3162,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "vintage 90s Carhartt Hooded Active Jacket Wine Red JQ246 M USA Made Quilted",
+    "price": 257.9,
+    "url": "https://www.ebay.com/itm/336916774607",
+    "photo": "https://i.ebayimg.com/images/g/GFgAAeSwR8xrB09l/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.690105+00:00"
   },
   {
     "id": 1178,
@@ -16384,6 +16640,22 @@
     "created_at": "2026-11-11T22:55:46.186695+00:00"
   },
   {
+    "id": 3159,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket DYED Red USA Made J001 J97 Crimson Wine Dark XL",
+    "price": 289.99,
+    "url": "https://www.ebay.com/itm/407329654756",
+    "photo": "https://i.ebayimg.com/images/g/1~YAAeSwLlJq5j40/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.595261+00:00"
+  },
+  {
     "id": 1323,
     "query": "j97 petrol",
     "source": "ebay",
@@ -16670,6 +16942,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-16T04:56:27.680731+00:00"
+  },
+  {
+    "id": 3164,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage 2003 Carhartt C02 CLY Clay Red Chore Coat Jacket USA Blanket Lined Small",
+    "price": 299.0,
+    "url": "https://www.ebay.com/itm/267857232868",
+    "photo": "https://i.ebayimg.com/images/g/iCMAAeSwwcBrCvj4/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.775958+00:00"
   },
   {
     "id": 1344,
@@ -17438,6 +17726,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T22:55:52.576723+00:00"
+  },
+  {
+    "id": 3181,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "VTG Carhartt J130 J68 CRI Crimson Red Workwear Hooded Active Jacket Large",
+    "price": 312.0,
+    "url": "https://www.ebay.com/itm/206573353434",
+    "photo": "https://i.ebayimg.com/images/g/Eu8AAeSwPE9phCWl/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:36.190984+00:00"
   },
   {
     "id": 1418,
@@ -18656,6 +18960,38 @@
     "created_at": "2026-11-15T04:54:50.767231+00:00"
   },
   {
+    "id": 3165,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "VTG Carhartt Santa Fe Jacket in Perfect Condition Mens Large J14 DKR",
+    "price": 407.99,
+    "url": "https://www.ebay.com/itm/920073772563",
+    "photo": "https://i.ebayimg.com/images/g/1w4AAeSwe-9rDcQK/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.781247+00:00"
+  },
+  {
+    "id": 3166,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt Wine Trucker Jacket  L JB0946 RARE Blanket Lined Distressed",
+    "price": 413.49,
+    "url": "https://www.ebay.com/itm/167795939432",
+    "photo": "https://i.ebayimg.com/images/g/SxQAAeSwNwhoyhvE/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.786835+00:00"
+  },
+  {
     "id": 1516,
     "query": "j97 crimson",
     "source": "ebay",
@@ -19150,6 +19486,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-02T22:56:03.971684+00:00"
+  },
+  {
+    "id": 3167,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt J97 Red Canvas Lined Bomber Jacket Zip Up Men’s Size L",
+    "price": 800.0,
+    "url": "https://www.ebay.com/itm/820411738122",
+    "photo": "https://i.ebayimg.com/images/g/hK4AAeSwxdxrC5x4/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.792487+00:00"
   },
   {
     "id": 3112,
@@ -36976,6 +37328,22 @@
     "created_at": "2026-11-15T04:53:18.155221+00:00"
   },
   {
+    "id": 3157,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Crimson Red J97 CRI Blanket Lined Mens 2XL Made in USA",
+    "price": 2512.99,
+    "url": "https://www.ebay.com/itm/880152169246",
+    "photo": "https://i.ebayimg.com/images/g/UDsAAeSwV0hrBvN2/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.583565+00:00"
+  },
+  {
     "id": 3074,
     "query": "j97 crimson",
     "source": "grailed",
@@ -37166,6 +37534,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-05T04:55:49.663243+00:00"
+  },
+  {
+    "id": 3179,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Vintage Carhartt Blanket-Lined Detroit Jacket “Crimson Red” J97 CRI",
+    "price": 4499.99,
+    "url": "https://www.etsy.com/listing/4583328208/vintage-carhartt-blanket-lined-detroit",
+    "photo": "https://i.etsystatic.com/27753259/r/il/41c73e/8631484823/il_570xN.8631484823_f8jg.jpg",
+    "casp": 2700.0,
+    "deal_score": 1,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:36.006045+00:00"
+  },
+  {
+    "id": 3168,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt Blanket-Lined Detroit Jacket “Crimson Red” J97 CRI Men’s XL",
+    "price": 4499.99,
+    "url": "https://www.ebay.com/itm/327375861298",
+    "photo": "https://i.ebayimg.com/images/g/CGAAAeSw~kBquDdK/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T01:59:35.796997+00:00"
   },
   {
     "id": 3091,
