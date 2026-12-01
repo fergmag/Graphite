@@ -2816,6 +2816,22 @@
     "created_at": "2026-11-04T04:55:52.499204+00:00"
   },
   {
+    "id": 3453,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Men's Washed Duck Active Jac HRS01 Full Size Freeship",
+    "price": 99.65,
+    "url": "https://www.ebay.com/itm/206736566058",
+    "photo": "https://i.ebayimg.com/images/g/HbsAAeSwqpJrDTz1/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T13:57:49.036449+00:00"
+  },
+  {
     "id": 205,
     "query": "jp1017",
     "source": "ebay",
@@ -19950,6 +19966,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-02T16:55:12.926661+00:00"
+  },
+  {
+    "id": 3454,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Active Jacket Duck Ground Fade Navy No.ch828",
+    "price": 384.36,
+    "url": "https://www.ebay.com/itm/147704817713",
+    "photo": "https://i.ebayimg.com/images/g/fx4AAeSwdx9rDRjO/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T13:57:49.045089+00:00"
   },
   {
     "id": 1506,
