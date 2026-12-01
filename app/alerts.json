@@ -4336,6 +4336,22 @@
     "created_at": "2026-11-08T16:53:18.974309+00:00"
   },
   {
+    "id": 3333,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt Jacket Mens L Timber Brown *Zipper Tab Broke J102TMB Y2K",
+    "price": 123.0,
+    "url": "https://www.ebay.com/itm/880150946961",
+    "photo": "https://i.ebayimg.com/images/g/9bsAAeSwuyVqtgbb/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T02:01:18.179952+00:00"
+  },
+  {
     "id": 327,
     "query": "j97 moss",
     "source": "etsy",
@@ -16174,6 +16190,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-07T16:56:52.474062+00:00"
+  },
+  {
+    "id": 3334,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Y2K Carhartt Quilted Hooded Active Jacket “Lumber Brown” J130 LBR Men’s Medium",
+    "price": 269.99,
+    "url": "https://www.ebay.com/itm/327480329704",
+    "photo": "https://i.ebayimg.com/images/g/9yoAAeSwNPJqq9Ve/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T02:01:18.189459+00:00"
   },
   {
     "id": 1252,
@@ -30848,6 +30880,22 @@
     "created_at": "2026-11-06T04:59:35.621379+00:00"
   },
   {
+    "id": 3332,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97TMB Detroit Jacket Timber Blanket Lined USA Union Made 2XL",
+    "price": 349.99,
+    "url": "https://www.ebay.com/itm/197339983412",
+    "photo": "https://i.ebayimg.com/images/g/s3oAAeSwlZpoLVnJ/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T02:01:18.165979+00:00"
+  },
+  {
     "id": 3212,
     "query": "j97 moss",
     "source": "ebay",
@@ -31854,6 +31902,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-04T04:56:31.869503+00:00"
+  },
+  {
+    "id": 3331,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt Blanket-Lined Detroit Jacket “Timber” J97 TMB Men’s 2XL",
+    "price": 399.99,
+    "url": "https://www.ebay.com/itm/327380419807",
+    "photo": "https://i.ebayimg.com/images/g/QMsAAeSwaclqhA0Z/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T02:01:18.161199+00:00"
   },
   {
     "id": 2479,
