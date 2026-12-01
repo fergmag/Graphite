@@ -20192,6 +20192,22 @@
     "created_at": "2026-11-15T04:55:43.407959+00:00"
   },
   {
+    "id": 3456,
+    "query": "jq2472",
+    "source": "ebay",
+    "title": "Usa Made Carhartt Active Jacket Jq282 No.ch2442",
+    "price": 415.43,
+    "url": "https://www.ebay.com/itm/147706535814",
+    "photo": "https://i.ebayimg.com/images/g/BlkAAeSwfp5rDpRv/s-l225.jpg",
+    "casp": 850.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T13:58:56.995549+00:00"
+  },
+  {
     "id": 1517,
     "query": "j97 crimson",
     "source": "ebay",
@@ -26862,6 +26878,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-01T02:02:16.580734+00:00"
+  },
+  {
+    "id": 3457,
+    "query": "jq2472",
+    "source": "ebay",
+    "title": "M Carhartt - J68 Mos Active Jacket Green No.ch2172",
+    "price": 572.05,
+    "url": "https://www.ebay.com/itm/147706535309",
+    "photo": "https://i.ebayimg.com/images/g/B1kAAeSwSitrDpRl/s-l225.jpg",
+    "casp": 850.0,
+    "deal_score": 3,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T13:58:57.084179+00:00"
+  },
+  {
+    "id": 3458,
+    "query": "jq2472",
+    "source": "ebay",
+    "title": "00'S Carhartt Active Jacket J68 Mos 00S No.ch2293",
+    "price": 574.57,
+    "url": "https://www.ebay.com/itm/147706535536",
+    "photo": "https://i.ebayimg.com/images/g/PlUAAeSwx3ZrDpRn/s-l225.jpg",
+    "casp": 850.0,
+    "deal_score": 3,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T13:58:57.090995+00:00"
   },
   {
     "id": 2024,
@@ -38542,6 +38590,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-13T04:58:59.725234+00:00"
+  },
+  {
+    "id": 3455,
+    "query": "jq2472",
+    "source": "ebay",
+    "title": "90S Carhartt Traditional Jacket Jq185 No.ch2489",
+    "price": 853.6,
+    "url": "https://www.ebay.com/itm/147706535910",
+    "photo": "https://i.ebayimg.com/images/g/EWIAAeSwcPprDpRt/s-l225.jpg",
+    "casp": 850.0,
+    "deal_score": 1,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-01T13:58:56.986955+00:00"
   },
   {
     "id": 3290,
