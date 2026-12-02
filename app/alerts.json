@@ -20160,6 +20160,22 @@
     "created_at": "2026-11-05T16:53:06.636910+00:00"
   },
   {
+    "id": 3582,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Men'S Outerwear No.ch2825",
+    "price": 356.9,
+    "url": "https://www.ebay.com/itm/147706536518",
+    "photo": "https://i.ebayimg.com/images/g/Uo8AAeSwBaJrDpR4/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T13:57:49.630749+00:00"
+  },
+  {
     "id": 1495,
     "query": "j97 burgundy",
     "source": "ebay",
