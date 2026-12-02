@@ -22352,6 +22352,22 @@
     "created_at": "2026-11-12T04:57:18.381248+00:00"
   },
   {
+    "id": 3520,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt brown CHT Arctic work wear jacket",
+    "price": 314.98,
+    "url": "https://www.ebay.com/itm/407403453552",
+    "photo": "https://i.ebayimg.com/images/g/RoEAAeSwwTtrD3Ov/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T01:59:02.633926+00:00"
+  },
+  {
     "id": 1687,
     "query": "j97 petrol",
     "source": "ebay",
