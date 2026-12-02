@@ -3600,6 +3600,22 @@
     "created_at": "2026-11-09T16:53:20.550185+00:00"
   },
   {
+    "id": 3585,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt Fleece Jacket MENS Small Black Red 1/4 Zip OUTDOOR Pullover Plaid NWT",
+    "price": 104.97,
+    "url": "https://www.ebay.com/itm/206740617003",
+    "photo": "https://i.ebayimg.com/images/g/79EAAeSwkuFp8o7w/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T13:59:36.784221+00:00"
+  },
+  {
     "id": 250,
     "query": "ju1005",
     "source": "ebay",
