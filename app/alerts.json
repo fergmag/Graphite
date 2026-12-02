@@ -6688,6 +6688,22 @@
     "created_at": "2026-11-04T22:57:51.773278+00:00"
   },
   {
+    "id": 3627,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Carhartt J22 Arctic Quilt Lined Work Jacket Size Large Tall Faded Moss Green",
+    "price": 150.0,
+    "url": "https://www.ebay.com/itm/366850737269",
+    "photo": "https://i.ebayimg.com/images/g/8moAAeSw-WFrDiyT/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T20:03:06.681867+00:00"
+  },
+  {
     "id": 3575,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -33326,6 +33342,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-04T16:56:40.272463+00:00"
+  },
+  {
+    "id": 3628,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Vintage Black Carhartt Detroit Jacket XL Made in USA Rare",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/366852434101",
+    "photo": "https://i.ebayimg.com/images/g/6OEAAeSw44trDxo7/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T20:03:06.789770+00:00"
   },
   {
     "id": 3623,
