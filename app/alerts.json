@@ -25888,6 +25888,22 @@
     "created_at": "2026-11-12T04:56:48.759512+00:00"
   },
   {
+    "id": 3583,
+    "query": "js1207",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Men'S Outerwear No.ch2825",
+    "price": 356.9,
+    "url": "https://www.ebay.com/itm/147706536518",
+    "photo": "https://i.ebayimg.com/images/g/Uo8AAeSwBaJrDpR4/s-l225.jpg",
+    "casp": 500.0,
+    "deal_score": 3,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T13:58:09.339807+00:00"
+  },
+  {
     "id": 1911,
     "query": "j43 chestnut",
     "source": "ebay",
