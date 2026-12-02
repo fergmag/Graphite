@@ -17712,6 +17712,22 @@
     "created_at": "2026-11-03T10:56:36.226496+00:00"
   },
   {
+    "id": 3613,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Blanket Lined Jacket J01 BRN Size 42 Regular  USA Made",
+    "price": 280.0,
+    "url": "https://www.ebay.com/itm/177984248454",
+    "photo": "https://i.ebayimg.com/images/g/ybwAAeSw07tpwJvS/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T20:00:38.796136+00:00"
+  },
+  {
     "id": 3605,
     "query": "j97 crimson",
     "source": "ebay",
@@ -26110,6 +26126,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T22:57:15.975790+00:00"
+  },
+  {
+    "id": 3614,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Carhartt Detroit J97 BLK Men’s Size XL Reg",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/860197754408",
+    "photo": "https://i.ebayimg.com/images/g/05IAAeSw0T1rEGhM/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T20:00:39.184961+00:00"
   },
   {
     "id": 3317,
