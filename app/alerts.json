@@ -1072,6 +1072,22 @@
     "created_at": "2026-11-02T16:55:02.065351+00:00"
   },
   {
+    "id": 3543,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Mens Large Black Duck Canvas Blanket Lined Workwear",
+    "price": 74.99,
+    "url": "https://www.ebay.com/itm/267860247179",
+    "photo": "https://i.ebayimg.com/images/g/RHkAAeSwJYxrDzQn/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T02:01:26.582989+00:00"
+  },
+  {
     "id": 3534,
     "query": "j97 petrol",
     "source": "ebay",
@@ -24384,6 +24400,22 @@
     "created_at": "2026-11-03T22:56:58.144485+00:00"
   },
   {
+    "id": 3544,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket J001 BLK Men’s XL Tall USA Made Excellent Condition",
+    "price": 199.99,
+    "url": "https://www.ebay.com/itm/407402990242",
+    "photo": "https://i.ebayimg.com/images/g/C-QAAeSwRNtrD0E3/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T02:01:26.681457+00:00"
+  },
+  {
     "id": 3536,
     "query": "j97 petrol",
     "source": "ebay",
@@ -35822,6 +35854,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:57:07.034744+00:00"
+  },
+  {
+    "id": 3542,
+    "query": "j43 chestnut",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Detroit Jacket J43 CHT Chestnut Size M 90's Made in USA Mens",
+    "price": 586.0,
+    "url": "https://www.grailed.com/listings/107465938",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/27d4fcec463344b1a8c82616c065bc70",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T02:01:26.570147+00:00"
   },
   {
     "id": 3282,
