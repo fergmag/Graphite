@@ -10880,6 +10880,22 @@
     "created_at": "2026-11-02T16:56:36.681390+00:00"
   },
   {
+    "id": 3521,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt JQ246 Crimson Wine Hooded Workwear Jacket Size XL / 2XL USA",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/198838803922",
+    "photo": "https://i.ebayimg.com/images/g/W-YAAeSwyblrD3gT/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-02T01:59:32.788577+00:00"
+  },
+  {
     "id": 3491,
     "query": "jp1017",
     "source": "ebay",
