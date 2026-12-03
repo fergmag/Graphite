@@ -32736,6 +32736,22 @@
     "created_at": "2026-11-06T16:56:43.296872+00:00"
   },
   {
+    "id": 3710,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt Detroit  Men’s XL Gray Canvas Full Zip Blanket Lined Work Jacket",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/137983979646",
+    "photo": "https://i.ebayimg.com/images/g/DfoAAeSw9uxrEbs1/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T20:01:01.205049+00:00"
+  },
+  {
     "id": 3621,
     "query": "j97 petrol",
     "source": "ebay",
@@ -34990,6 +35006,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-05T22:56:41.470920+00:00"
+  },
+  {
+    "id": 3711,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vtg 2003 Carhartt J97 PTL Detroit Jacket Mens 2XL USA Union Blanket Lined Work",
+    "price": 412.98,
+    "url": "https://www.ebay.com/itm/336919826078",
+    "photo": "https://i.ebayimg.com/images/g/pkgAAeSwge1rCaUs/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T20:01:01.386803+00:00"
   },
   {
     "id": 2514,
