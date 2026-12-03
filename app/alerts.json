@@ -9472,6 +9472,22 @@
     "created_at": "2026-11-15T22:54:52.554951+00:00"
   },
   {
+    "id": 3701,
+    "query": "js1237",
+    "source": "ebay",
+    "title": "Carhartt Black Cotton Polyester",
+    "price": 178.0,
+    "url": "https://www.ebay.com/itm/168901833723",
+    "photo": "https://i.ebayimg.com/images/g/gQkAAeSw375rEQBs/s-l225.jpg",
+    "casp": 2000.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T19:57:39.655559+00:00"
+  },
+  {
     "id": 667,
     "query": "j43 hunter green",
     "source": "ebay",
