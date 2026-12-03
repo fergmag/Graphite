@@ -15984,6 +15984,22 @@
     "created_at": "2026-11-04T04:55:52.374676+00:00"
   },
   {
+    "id": 3685,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Brown Carhartt Cotton Polyester",
+    "price": 258.0,
+    "url": "https://www.ebay.com/itm/168901834423",
+    "photo": "https://i.ebayimg.com/images/g/ix0AAeSwfLRrEQCX/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T13:59:07.258179+00:00"
+  },
+  {
     "id": 3681,
     "query": "js1236",
     "source": "ebay",
