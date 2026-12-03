@@ -1600,6 +1600,22 @@
     "created_at": "2026-11-07T16:53:18.952847+00:00"
   },
   {
+    "id": 3638,
+    "query": "ju1005",
+    "source": "ebay",
+    "title": "Carhartt Blue OC003-M Loose Fit Firm Duck Insulated Traditional Coat - Mens L",
+    "price": 80.0,
+    "url": "https://www.ebay.com/itm/278393240030",
+    "photo": "https://i.ebayimg.com/images/g/d6sAAeSwFVVqsB4f/s-l225.jpg",
+    "casp": 1500.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T01:59:15.183592+00:00"
+  },
+  {
     "id": 3560,
     "query": "j65 blue",
     "source": "ebay",
@@ -2398,6 +2414,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-01T08:03:00.803585+00:00"
+  },
+  {
+    "id": 3637,
+    "query": "ju1005",
+    "source": "ebay",
+    "title": "Carhartt Sandstone Sherpa-Lined Ridge Coat “Midnight Blue” C61 MDT Men’s L",
+    "price": 94.6,
+    "url": "https://www.ebay.com/itm/860105135210",
+    "photo": "https://i.ebayimg.com/images/g/LkQAAeSwEwJq6CtD/s-l225.jpg",
+    "casp": 1500.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T01:59:15.169151+00:00"
   },
   {
     "id": 175,
