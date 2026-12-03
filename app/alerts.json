@@ -3952,6 +3952,22 @@
     "created_at": "2026-11-16T04:55:50.482398+00:00"
   },
   {
+    "id": 3665,
+    "query": "jb0873",
+    "source": "ebay",
+    "title": "Carhartt Men's Loose Fit Full Zip. Sherpa Lined Jacket. Black. Size L",
+    "price": 115.0,
+    "url": "https://www.ebay.com/itm/137982160459",
+    "photo": "https://i.ebayimg.com/images/g/rDAAAeSwueJrEIc1/s-l225.jpg",
+    "casp": 1000.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T07:56:53.363271+00:00"
+  },
+  {
     "id": 3629,
     "query": "jb0817",
     "source": "ebay",
