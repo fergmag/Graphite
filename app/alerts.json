@@ -28496,6 +28496,22 @@
     "created_at": "2026-11-16T22:56:21.889585+00:00"
   },
   {
+    "id": 3655,
+    "query": "j97 timber",
+    "source": "grailed",
+    "title": "Carhartt Detroit Jacket J97 TMB Carhartt Jacket XL",
+    "price": 315.0,
+    "url": "https://www.grailed.com/listings/107557656",
+    "photo": "https://media-assets.grailed.com/prd/listing/45296537/0e62c493c32040519381c13339584290",
+    "casp": 700.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T02:01:20.693303+00:00"
+  },
+  {
     "id": 3224,
     "query": "j97 moss",
     "source": "ebay",
@@ -38510,6 +38526,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-20T22:56:30.381518+00:00"
+  },
+  {
+    "id": 3654,
+    "query": "j97 timber",
+    "source": "grailed",
+    "title": "Carhartt J97 TMB Detroit Jacket Vintage",
+    "price": 739.0,
+    "url": "https://www.grailed.com/listings/107592494",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/b6202dc4c24b4090a26762a76a8f63e4",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T02:01:20.687135+00:00"
   },
   {
     "id": 2808,
