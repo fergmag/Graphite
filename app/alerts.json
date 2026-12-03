@@ -22656,6 +22656,22 @@
     "created_at": "2026-11-06T22:56:35.383408+00:00"
   },
   {
+    "id": 3692,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J97-BLK Mens Canvas Work Jacket Full Zip Pockets Black Size L Regular",
+    "price": 299.0,
+    "url": "https://www.ebay.com/itm/900141802040",
+    "photo": "https://i.ebayimg.com/images/g/nsIAAeSwxQlrEQIZ/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-03T14:01:03.586279+00:00"
+  },
+  {
     "id": 3506,
     "query": "j76 moss",
     "source": "ebay",
