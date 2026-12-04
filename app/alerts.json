@@ -30736,6 +30736,22 @@
     "created_at": "2026-11-15T10:58:24.785868+00:00"
   },
   {
+    "id": 3746,
+    "query": "j76 cement",
+    "source": "grailed",
+    "title": "Carhartt J76 CMT gray Detroit work wear jacket",
+    "price": 600.0,
+    "url": "https://www.grailed.com/listings/111083631",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/cf2e4a20d82d454080a6fe903f4229b3",
+    "casp": 700.0,
+    "deal_score": 2,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T02:03:10.042464+00:00"
+  },
+  {
     "id": 3529,
     "query": "j97 moss",
     "source": "ebay",
@@ -30894,6 +30910,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-04T04:56:30.592332+00:00"
+  },
+  {
+    "id": 3747,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Carhartt J76 CMT gray Detroit work wear jacket",
+    "price": 614.98,
+    "url": "https://www.ebay.com/itm/407335042406",
+    "photo": "https://i.ebayimg.com/images/g/sXgAAeSwEOJq6UMA/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 2,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T02:03:10.083096+00:00"
   },
   {
     "id": 2232,
