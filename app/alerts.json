@@ -19136,6 +19136,22 @@
     "created_at": "2026-11-10T22:55:52.877928+00:00"
   },
   {
+    "id": 3721,
+    "query": "js1237",
+    "source": "ebay",
+    "title": "Carhartt green active hooded work wear jacket",
+    "price": 314.98,
+    "url": "https://www.ebay.com/itm/407409294642",
+    "photo": "https://i.ebayimg.com/images/g/0vAAAeSwS8NrEhgV/s-l225.jpg",
+    "casp": 2000.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T01:57:40.561928+00:00"
+  },
+  {
     "id": 3717,
     "query": "jb0866",
     "source": "ebay",
