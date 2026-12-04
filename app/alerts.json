@@ -7328,6 +7328,22 @@
     "created_at": "2026-11-04T22:57:51.773278+00:00"
   },
   {
+    "id": 3814,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt Vintage Hand Painted Jacket",
+    "price": 150.0,
+    "url": "https://www.ebay.com/itm/860204143177",
+    "photo": "https://i.ebayimg.com/images/g/LPwAAeSwlEJrEwGq/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T19:59:39.482663+00:00"
+  },
+  {
     "id": 3627,
     "query": "j76 moss",
     "source": "ebay",
@@ -8910,6 +8926,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-05T16:58:26.792662+00:00"
+  },
+  {
+    "id": 3816,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt J140 RED Duck Active Jacket XL Red Quilted Hooded Workwear",
+    "price": 167.89999999999998,
+    "url": "https://www.ebay.com/itm/168905342999",
+    "photo": "https://i.ebayimg.com/images/g/ZDQAAeSwSj9rEwZ5/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T19:59:39.681445+00:00"
   },
   {
     "id": 579,
@@ -12110,6 +12142,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-04T22:56:11.077261+00:00"
+  },
+  {
+    "id": 3815,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt Detroit J97 Men’s Large Brown Canvas Zip Front Lined Jacket 42\"",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/900145760244",
+    "photo": "https://i.ebayimg.com/images/g/42AAAeSwBLVrEuKj/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T19:59:39.493667+00:00"
   },
   {
     "id": 3546,
