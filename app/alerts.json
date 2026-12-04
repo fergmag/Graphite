@@ -27040,6 +27040,22 @@
     "created_at": "2026-12-01T02:01:32.570488+00:00"
   },
   {
+    "id": 3760,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Carhartt J22 CHT faded brown arctic work wear jacket",
+    "price": 414.98,
+    "url": "https://www.ebay.com/itm/407389341719",
+    "photo": "https://i.ebayimg.com/images/g/3xsAAeSwJlFrB4yy/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 3,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T08:01:42.084134+00:00"
+  },
+  {
     "id": 3314,
     "query": "j97 petrol",
     "source": "ebay",
@@ -28718,6 +28734,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:57:07.583634+00:00"
+  },
+  {
+    "id": 3759,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt J10 CHS Mens XL Blanket Lined Distressed Trucker Jacket",
+    "price": 267.95,
+    "url": "https://www.ebay.com/itm/336913921433",
+    "photo": "https://i.ebayimg.com/images/g/ebUAAeSw-IxrBUmw/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T08:01:42.078520+00:00"
   },
   {
     "id": 2076,
