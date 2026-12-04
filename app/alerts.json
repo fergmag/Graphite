@@ -5536,6 +5536,22 @@
     "created_at": "2026-11-14T22:57:33.269991+00:00"
   },
   {
+    "id": 3718,
+    "query": "jb0866",
+    "source": "ebay",
+    "title": "Carhartt Jacket Men XL Brown Excellent Sherpa Lined Hooded Canvas FRS003 2013",
+    "price": 138.0,
+    "url": "https://www.ebay.com/itm/860188895883",
+    "photo": "https://i.ebayimg.com/images/g/NOsAAeSw~9lrDOSV/s-l225.jpg",
+    "casp": 750.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T01:57:02.380499+00:00"
+  },
+  {
     "id": 3103,
     "query": "jb0873",
     "source": "ebay",
@@ -19086,6 +19102,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-10T22:55:52.877928+00:00"
+  },
+  {
+    "id": 3717,
+    "query": "jb0866",
+    "source": "ebay",
+    "title": "Carhartt JQ282 brown hooded work wear jacket",
+    "price": 314.98,
+    "url": "https://www.ebay.com/itm/407409289766",
+    "photo": "https://i.ebayimg.com/images/g/wWsAAeSwID1rEheG/s-l225.jpg",
+    "casp": 750.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-04T01:57:02.345104+00:00"
   },
   {
     "id": 3716,
