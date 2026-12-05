@@ -15552,6 +15552,22 @@
     "created_at": "2026-11-21T04:52:44.349129+00:00"
   },
   {
+    "id": 3914,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Carhartt J204 Detroit Jacket Men’s Size Large, Vintage",
+    "price": 245.22,
+    "url": "https://www.ebay.com/itm/336598430397",
+    "photo": "https://i.ebayimg.com/images/g/XaMAAeSwpB1qEffP/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-05T20:00:10.186455+00:00"
+  },
+  {
     "id": 3463,
     "query": "j97 crimson",
     "source": "ebay",
@@ -31824,6 +31840,22 @@
     "created_at": "2026-11-15T10:58:24.785868+00:00"
   },
   {
+    "id": 3916,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 MOS Moss Green Detroit Jacket Small",
+    "price": 599.99,
+    "url": "https://www.ebay.com/itm/366861707914",
+    "photo": "https://i.ebayimg.com/images/g/h7QAAeSwdXdrFDWS/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 2,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-05T20:00:10.288929+00:00"
+  },
+  {
     "id": 3837,
     "query": "j97 moss",
     "source": "grailed",
@@ -35936,6 +35968,22 @@
     "created_at": "2026-11-13T04:57:22.672316+00:00"
   },
   {
+    "id": 3915,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 MOS Green Moss Blanket Lined Detroit Jacket Mens 2XL NWT",
+    "price": 439.75,
+    "url": "https://www.ebay.com/itm/920222245384",
+    "photo": "https://i.ebayimg.com/images/g/MY0AAeSw6-drFFij/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-05T20:00:10.283151+00:00"
+  },
+  {
     "id": 2543,
     "query": "j97 moss",
     "source": "ebay",
@@ -38862,6 +38910,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-09T22:54:25.136520+00:00"
+  },
+  {
+    "id": 3913,
+    "query": "j97 moss",
+    "source": "grailed",
+    "title": "Carhartt Detroit J97 MOS Jacket",
+    "price": 625.0,
+    "url": "https://www.grailed.com/listings/114454713",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/4d577cc325874bbb8f021cd845baa1cc",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-05T20:00:09.788642+00:00"
   },
   {
     "id": 3220,
