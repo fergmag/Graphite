@@ -30528,6 +30528,22 @@
     "created_at": "2026-11-05T16:57:30.181779+00:00"
   },
   {
+    "id": 3911,
+    "query": "js1207",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Active Jacket Mos Duck Ground No.ch1382",
+    "price": 404.64,
+    "url": "https://www.ebay.com/itm/147704963250",
+    "photo": "https://i.ebayimg.com/images/g/568AAeSwpo1rDUIJ/s-l225.jpg",
+    "casp": 500.0,
+    "deal_score": 2,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-05T19:58:07.872497+00:00"
+  },
+  {
     "id": 2139,
     "query": "j97 petrol",
     "source": "ebay",
