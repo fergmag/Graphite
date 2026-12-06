@@ -11904,6 +11904,22 @@
     "created_at": "2026-11-06T10:55:52.683517+00:00"
   },
   {
+    "id": 3975,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Vintage Chestnut Brown Distressed Carhartt J14 DKB Santa Fe Workwear Jacket",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/960153911270",
+    "photo": "https://i.ebayimg.com/images/g/Y6MAAeSwMbpq61VD/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-06T14:01:23.991138+00:00"
+  },
+  {
     "id": 3951,
     "query": "j65 blue",
     "source": "ebay",
@@ -36240,6 +36256,22 @@
     "created_at": "2026-11-15T04:57:38.583316+00:00"
   },
   {
+    "id": 3977,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Carhartt Men's L Black Detroit Jacket Full Zip Pockets Point Collar",
+    "price": 499.99,
+    "url": "https://www.ebay.com/itm/147715746433",
+    "photo": "https://i.ebayimg.com/images/g/txoAAeSwauVrFGmI/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-06T14:01:24.276864+00:00"
+  },
+  {
     "id": 3939,
     "query": "j97 petrol",
     "source": "ebay",
@@ -40046,6 +40078,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-01T02:01:32.795950+00:00"
+  },
+  {
+    "id": 3976,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Carhartt 90s / Detroit Jacket / Made in USA // XXL / Cotton / BRW / J43CHT //",
+    "price": 767.23,
+    "url": "https://www.ebay.com/itm/137989293594",
+    "photo": "https://i.ebayimg.com/images/g/FTYAAeSw-HxrFR4R/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-06T14:01:24.186412+00:00"
   },
   {
     "id": 2830,
