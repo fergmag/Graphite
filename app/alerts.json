@@ -16368,6 +16368,22 @@
     "created_at": "2026-11-21T22:58:30.380198+00:00"
   },
   {
+    "id": 3923,
+    "query": "ju1005",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Hooded Multi Pocket Jacket No.ch1696",
+    "price": 257.53999999999996,
+    "url": "https://www.ebay.com/itm/147704963657",
+    "photo": "https://i.ebayimg.com/images/g/gDIAAeSweIZrDUIY/s-l225.jpg",
+    "casp": 1500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-06T01:59:13.683241+00:00"
+  },
+  {
     "id": 3261,
     "query": "j97 burgundy",
     "source": "ebay",
