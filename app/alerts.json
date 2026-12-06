@@ -18160,6 +18160,22 @@
     "created_at": "2026-11-17T04:57:50.273040+00:00"
   },
   {
+    "id": 3957,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 BLK Detroit Jacket Blanket Lined Distressed Faded Black USA",
+    "price": 280.0,
+    "url": "https://www.ebay.com/itm/267737074989",
+    "photo": "https://i.ebayimg.com/images/g/qOQAAeSw1KlqYrBx/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-06T08:00:29.449335+00:00"
+  },
+  {
     "id": 3954,
     "query": "j97 moss",
     "source": "ebay",
@@ -31982,6 +31998,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-05T08:00:05.577180+00:00"
+  },
+  {
+    "id": 3958,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Carhartt j97 BLK 2xl/Xl with added on patch read description please .Great Condo",
+    "price": 225.0,
+    "url": "https://www.ebay.com/itm/820441593580",
+    "photo": "https://i.ebayimg.com/images/g/qtAAAeSw1ARrFHUa/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-06T08:00:29.581946+00:00"
   },
   {
     "id": 3935,
