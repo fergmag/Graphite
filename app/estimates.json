@@ -3,168 +3,6 @@
     "query": "jb0817",
     "casp": 653.73,
     "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:52:42.689707+00:00"
-  },
-  {
-    "query": "jb0873",
-    "casp": 1291.53,
-    "accuracy_pct": 90,
-    "created_at": "2026-11-15T22:52:53.335020+00:00"
-  },
-  {
-    "query": "jb0866",
-    "casp": 417.19,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:53:03.497637+00:00"
-  },
-  {
-    "query": "j65 brick",
-    "casp": 938.43,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:53:15.853237+00:00"
-  },
-  {
-    "query": "j65 blue",
-    "casp": 919.6,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:53:30.120321+00:00"
-  },
-  {
-    "query": "js1237",
-    "casp": 758.28,
-    "accuracy_pct": 60,
-    "created_at": "2026-11-15T22:53:41.699816+00:00"
-  },
-  {
-    "query": "js1236",
-    "casp": 281.99,
-    "accuracy_pct": 30,
-    "created_at": "2026-11-15T22:53:51.148681+00:00"
-  },
-  {
-    "query": "js1235",
-    "casp": 1132.33,
-    "accuracy_pct": 60,
-    "created_at": "2026-11-15T22:54:00.776987+00:00"
-  },
-  {
-    "query": "js1207",
-    "casp": 177.58,
-    "accuracy_pct": 20,
-    "created_at": "2026-11-15T22:54:10.460448+00:00"
-  },
-  {
-    "query": "jr0115",
-    "casp": 225.54,
-    "accuracy_pct": 80,
-    "created_at": "2026-11-15T22:54:21.094668+00:00"
-  },
-  {
-    "query": "j110 darkstone",
-    "casp": 584.36,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:54:32.651234+00:00"
-  },
-  {
-    "query": "jq2472",
-    "casp": 297.38,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:55:01.081048+00:00"
-  },
-  {
-    "query": "jp1017",
-    "casp": 614.5,
-    "accuracy_pct": 70,
-    "created_at": "2026-11-15T22:55:11.257782+00:00"
-  },
-  {
-    "query": "ju1005",
-    "casp": 226.84,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:55:21.374125+00:00"
-  },
-  {
-    "query": "j97 crimson",
-    "casp": 994.96,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:55:33.888092+00:00"
-  },
-  {
-    "query": "j97 moss",
-    "casp": 521.79,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:55:55.228975+00:00"
-  },
-  {
-    "query": "j97 burgundy",
-    "casp": 530.3,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:56:34.201569+00:00"
-  },
-  {
-    "query": "j97 petrol",
-    "casp": 480.6,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:56:56.158053+00:00"
-  },
-  {
-    "query": "j97 timber",
-    "casp": 442.73,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:57:26.741669+00:00"
-  },
-  {
-    "query": "j43 chestnut",
-    "casp": 476.82,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:57:42.810711+00:00"
-  },
-  {
-    "query": "j43 burgundy",
-    "casp": 690.65,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:57:58.154030+00:00"
-  },
-  {
-    "query": "j43 onyx",
-    "casp": 556.84,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:58:11.379250+00:00"
-  },
-  {
-    "query": "j43 hunter green",
-    "casp": 698.64,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:58:25.916053+00:00"
-  },
-  {
-    "query": "jb1236",
-    "casp": 754.77,
-    "accuracy_pct": 90,
-    "created_at": "2026-11-15T22:58:38.747172+00:00"
-  },
-  {
-    "query": "jb1215",
-    "casp": 785.0,
-    "accuracy_pct": 50,
-    "created_at": "2026-11-15T22:58:48.708625+00:00"
-  },
-  {
-    "query": "j76 moss",
-    "casp": 712.77,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:59:00.772139+00:00"
-  },
-  {
-    "query": "j76 cement",
-    "casp": 768.64,
-    "accuracy_pct": 100,
-    "created_at": "2026-11-15T22:59:15.253294+00:00"
-  },
-  {
-    "query": "jb0817",
-    "casp": 653.73,
-    "accuracy_pct": 100,
     "created_at": "2026-11-16T04:52:42.878882+00:00"
   },
   {
@@ -9718,5 +9556,167 @@
     "casp": 815.04,
     "accuracy_pct": 100,
     "created_at": "2026-12-06T14:02:52.082924+00:00"
+  },
+  {
+    "query": "jb0817",
+    "casp": 678.47,
+    "accuracy_pct": 90,
+    "created_at": "2026-12-06T19:56:42.021535+00:00"
+  },
+  {
+    "query": "jb0873",
+    "casp": 1280.63,
+    "accuracy_pct": 90,
+    "created_at": "2026-12-06T19:56:52.040538+00:00"
+  },
+  {
+    "query": "jb0866",
+    "casp": 499.78,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T19:57:01.735115+00:00"
+  },
+  {
+    "query": "j65 brick",
+    "casp": 803.18,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T19:57:13.208110+00:00"
+  },
+  {
+    "query": "j65 blue",
+    "casp": 789.38,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T19:57:27.009691+00:00"
+  },
+  {
+    "query": "js1237",
+    "casp": 763.57,
+    "accuracy_pct": 50,
+    "created_at": "2026-12-06T19:57:38.181757+00:00"
+  },
+  {
+    "query": "js1236",
+    "casp": 348.38,
+    "accuracy_pct": 30,
+    "created_at": "2026-12-06T19:57:48.394567+00:00"
+  },
+  {
+    "query": "js1235",
+    "casp": 1267.4,
+    "accuracy_pct": 50,
+    "created_at": "2026-12-06T19:57:58.135502+00:00"
+  },
+  {
+    "query": "js1207",
+    "casp": 267.91,
+    "accuracy_pct": 20,
+    "created_at": "2026-12-06T19:58:08.497526+00:00"
+  },
+  {
+    "query": "jr0115",
+    "casp": 187.98,
+    "accuracy_pct": 80,
+    "created_at": "2026-12-06T19:58:18.673788+00:00"
+  },
+  {
+    "query": "j110 darkstone",
+    "casp": 582.81,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T19:58:30.303755+00:00"
+  },
+  {
+    "query": "jq2472",
+    "casp": 358.72,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T19:58:54.758387+00:00"
+  },
+  {
+    "query": "jp1017",
+    "casp": 658.5,
+    "accuracy_pct": 50,
+    "created_at": "2026-12-06T19:59:04.965951+00:00"
+  },
+  {
+    "query": "ju1005",
+    "casp": 258.83,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T19:59:14.650367+00:00"
+  },
+  {
+    "query": "j97 crimson",
+    "casp": 976.75,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T19:59:25.852972+00:00"
+  },
+  {
+    "query": "j97 moss",
+    "casp": 486.98,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T19:59:47.741323+00:00"
+  },
+  {
+    "query": "j97 burgundy",
+    "casp": 493.3,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:00:23.285009+00:00"
+  },
+  {
+    "query": "j97 petrol",
+    "casp": 452.67,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:00:43.220529+00:00"
+  },
+  {
+    "query": "j97 timber",
+    "casp": 412.27,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:01:13.434048+00:00"
+  },
+  {
+    "query": "j43 chestnut",
+    "casp": 485.57,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:01:28.940199+00:00"
+  },
+  {
+    "query": "j43 burgundy",
+    "casp": 671.77,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:01:43.129774+00:00"
+  },
+  {
+    "query": "j43 onyx",
+    "casp": 579.42,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:01:56.721661+00:00"
+  },
+  {
+    "query": "j43 hunter green",
+    "casp": 652.83,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:02:11.686175+00:00"
+  },
+  {
+    "query": "jb1236",
+    "casp": 694.63,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:02:25.900501+00:00"
+  },
+  {
+    "query": "jb1215",
+    "casp": 771.8,
+    "accuracy_pct": 50,
+    "created_at": "2026-12-06T20:02:35.156888+00:00"
+  },
+  {
+    "query": "j76 moss",
+    "casp": 698.83,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:02:47.108393+00:00"
+  },
+  {
+    "query": "j76 cement",
+    "casp": 781.99,
+    "accuracy_pct": 100,
+    "created_at": "2026-12-06T20:03:02.280991+00:00"
   }
 ]
