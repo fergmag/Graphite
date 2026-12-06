@@ -42240,6 +42240,22 @@
     "created_at": "2026-11-10T22:58:10.969041+00:00"
   },
   {
+    "id": 3946,
+    "query": "j43 onyx",
+    "source": "ebay",
+    "title": "Carhartt J43 ONX Large 1998 Detroit Jacket",
+    "price": 1380.69,
+    "url": "https://www.ebay.com/itm/137903707512",
+    "photo": "https://i.ebayimg.com/images/g/LJAAAeSwQdNq6~2F/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-06T02:01:59.877611+00:00"
+  },
+  {
     "id": 3251,
     "query": "j97 burgundy",
     "source": "grailed",
