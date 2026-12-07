@@ -14864,6 +14864,22 @@
     "created_at": "2026-11-21T04:55:43.877483+00:00"
   },
   {
+    "id": 4008,
+    "query": "j65 brick",
+    "source": "ebay",
+    "title": "Carhartt J001 BRN Detroit Jacket Helmets to Hardhats Made In USA Men's XL Tall",
+    "price": 249.99,
+    "url": "https://www.ebay.com/itm/407391461623",
+    "photo": "https://i.ebayimg.com/images/g/pasAAeSwZmJrD0g7/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T01:57:17.664631+00:00"
+  },
+  {
     "id": 3817,
     "query": "j97 moss",
     "source": "ebay",
