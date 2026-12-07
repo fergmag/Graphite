@@ -22736,6 +22736,22 @@
     "created_at": "2026-12-05T14:02:14.686126+00:00"
   },
   {
+    "id": 4087,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt XL R Clay J130 Quilted Hooded Coat ",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/307091984831",
+    "photo": "https://i.ebayimg.com/images/g/KGcAAeSwOPZqaNer/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T13:58:48.169012+00:00"
+  },
+  {
     "id": 3362,
     "query": "j43 onyx",
     "source": "etsy",
