@@ -6624,6 +6624,22 @@
     "created_at": "2026-11-16T04:58:51.697769+00:00"
   },
   {
+    "id": 4093,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt WIP J97PTL Identitical Dupe Men's Green Detroit Flannel Lined Jacket L",
+    "price": 145.0,
+    "url": "https://www.ebay.com/itm/137991649224",
+    "photo": "https://i.ebayimg.com/images/g/V8IAAeSwyv9rB6MB/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T14:01:05.078930+00:00"
+  },
+  {
     "id": 3328,
     "query": "j97 petrol",
     "source": "etsy",
