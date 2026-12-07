@@ -8144,6 +8144,22 @@
     "created_at": "2026-12-01T02:00:13.182795+00:00"
   },
   {
+    "id": 4094,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage 2005 Carhartt J22 BRN Arctic Quilt Lined Jacket Men Large USA Made Brown",
+    "price": 157.35,
+    "url": "https://www.ebay.com/itm/147715860519",
+    "photo": "https://i.ebayimg.com/images/g/590AAeSwwFRrFIW2/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T14:02:20.085685+00:00"
+  },
+  {
     "id": 3945,
     "query": "j43 burgundy",
     "source": "ebay",
