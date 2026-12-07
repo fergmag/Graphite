@@ -16800,6 +16800,22 @@
     "created_at": "2026-11-12T04:55:53.170262+00:00"
   },
   {
+    "id": 4119,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Carhartt J01 BRN Jacket Mens 42R Brown Duck Canvas Blanket-Lined Zip Work",
+    "price": 259.48,
+    "url": "https://www.ebay.com/itm/860212707057",
+    "photo": "https://i.ebayimg.com/images/g/2oUAAeSwgmdrCyOi/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T20:03:02.269777+00:00"
+  },
+  {
     "id": 4118,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -43694,6 +43710,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-09T16:57:02.249055+00:00"
+  },
+  {
+    "id": 4120,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "CarHartt Detroit Jacket J76 MOS 2XL Olive",
+    "price": 1557.0,
+    "url": "https://www.ebay.com/itm/880186871199",
+    "photo": "https://i.ebayimg.com/images/g/VhkAAeSwlF1rFsD0/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T20:03:02.385491+00:00"
   },
   {
     "id": 3361,
