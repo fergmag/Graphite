@@ -27632,6 +27632,22 @@
     "created_at": "2026-11-15T04:56:19.161809+00:00"
   },
   {
+    "id": 4052,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Carhartt J08DST Denim Active Jacket Men&#39;s L Tall Blue Cotton USA Blanket Lined",
+    "price": 429.99,
+    "url": "https://www.etsy.com/listing/4610899174/carhartt-j08dst-denim-active-jacket-mens",
+    "photo": "https://i.etsystatic.com/11269086/r/il/7e6909/8853515443/il_570xN.8853515443_ba0u.jpg",
+    "casp": 800.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T01:58:47.290581+00:00"
+  },
+  {
     "id": 1964,
     "query": "j76 cement",
     "source": "ebay",
@@ -32142,6 +32158,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-22T10:57:05.173177+00:00"
+  },
+  {
+    "id": 4053,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Vintage Carhartt J139 DST Denim Jacket Mens 2XL Blue Blanket Lined ASAP Rocky",
+    "price": 249.99,
+    "url": "https://www.etsy.com/listing/4634046519/vintage-carhartt-j139-dst-denim-jacket",
+    "photo": "https://i.etsystatic.com/69491653/r/il/ce8ae7/8994711324/il_570xN.8994711324_sniz.jpg",
+    "casp": 800.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T01:58:47.382054+00:00"
   },
   {
     "id": 2315,
