@@ -22000,6 +22000,22 @@
     "created_at": "2026-11-15T04:56:38.469646+00:00"
   },
   {
+    "id": 4072,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Vintage 2001 Carhartt J68 CHT Sandstone Active Jacket Chestnut Men's XL",
+    "price": 157.99,
+    "url": "https://www.ebay.com/itm/237231657410",
+    "photo": "https://i.ebayimg.com/images/g/l4IAAeSw8kZrFb13/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-07T02:01:33.079969+00:00"
+  },
+  {
     "id": 1564,
     "query": "j43 chestnut",
     "source": "ebay",
