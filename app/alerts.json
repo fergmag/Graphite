@@ -64,22 +64,6 @@
     "created_at": "2026-12-01T14:00:32.989589+00:00"
   },
   {
-    "id": 6,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "Carhartt Men's Dalton Half Zip Fleece Jacket Red Cedar XL",
-    "price": 32.99,
-    "url": "https://www.ebay.com/itm/117508009493",
-    "photo": "https://i.ebayimg.com/images/g/4o8AAeSwbd9q7e3g/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:56:00.466036+00:00"
-  },
-  {
     "id": 7,
     "query": "ju1005",
     "source": "ebay",
@@ -190,22 +174,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T04:56:21.589804+00:00"
-  },
-  {
-    "id": 16,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "Carhartt Men's 2XL",
-    "price": 40.0,
-    "url": "https://www.ebay.com/itm/407343504679",
-    "photo": "https://i.ebayimg.com/images/g/SawAAeSw-Udq7Tzu/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 5,
-    "size": "XXL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:55:50.073319+00:00"
   },
   {
     "id": 3429,
@@ -800,22 +768,6 @@
     "created_at": "2026-11-12T04:53:06.290062+00:00"
   },
   {
-    "id": 55,
-    "query": "js1207",
-    "source": "ebay",
-    "title": "Carhartt C003 Loose-Fit Firm Duck Insulated Traditional Coat for Men - Black...",
-    "price": 65.0,
-    "url": "https://www.ebay.com/itm/377515511857",
-    "photo": "https://i.ebayimg.com/images/g/mu0AAeSwgJZqsp6s/s-l225.jpg",
-    "casp": 500.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:54:20.520307+00:00"
-  },
-  {
     "id": 58,
     "query": "jb0866",
     "source": "ebay",
@@ -958,22 +910,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T22:53:16.963451+00:00"
-  },
-  {
-    "id": 68,
-    "query": "j43 hunter green",
-    "source": "ebay",
-    "title": "Carhartt Vintage Mens XL Lined Bomber Jacket J73 MLL Forest Green 90s Y2K",
-    "price": 69.99,
-    "url": "https://www.ebay.com/itm/940070503881",
-    "photo": "https://i.ebayimg.com/images/g/3xAAAeSwbnpq7df7/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:58:52.880406+00:00"
   },
   {
     "id": 74,
@@ -2656,54 +2592,6 @@
     "created_at": "2026-12-03T01:59:15.169151+00:00"
   },
   {
-    "id": 175,
-    "query": "j43 hunter green",
-    "source": "ebay",
-    "title": "Vintage Carhartt Iconic Duck Active Jacket XL Brown J140 Quilted Flannel Lined",
-    "price": 94.99,
-    "url": "https://www.ebay.com/itm/920111284976",
-    "photo": "https://i.ebayimg.com/images/g/gWMAAeSw9aVq7M3~/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:58:40.375394+00:00"
-  },
-  {
-    "id": 176,
-    "query": "j43 burgundy",
-    "source": "ebay",
-    "title": "Vintage Carhartt Iconic Duck Active Jacket XL Brown J140 Quilted Flannel Lined",
-    "price": 94.99,
-    "url": "https://www.ebay.com/itm/920111284976",
-    "photo": "https://i.ebayimg.com/images/g/gWMAAeSw9aVq7M3~/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:58:07.771532+00:00"
-  },
-  {
-    "id": 177,
-    "query": "j65 blue",
-    "source": "ebay",
-    "title": "Vintage Carhartt Iconic Duck Active Jacket XL Brown J140 Quilted Flannel Lined",
-    "price": 94.99,
-    "url": "https://www.ebay.com/itm/920111284976",
-    "photo": "https://i.ebayimg.com/images/g/gWMAAeSw9aVq7M3~/s-l225.jpg",
-    "casp": 2500.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:53:34.724376+00:00"
-  },
-  {
     "id": 178,
     "query": "js1237",
     "source": "ebay",
@@ -3230,22 +3118,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T22:56:29.179848+00:00"
-  },
-  {
-    "id": 210,
-    "query": "j97 moss",
-    "source": "etsy",
-    "title": "Carhartt Detroit Jacket J97, Moss Green Blanket Lined Canvas Workwear, Unisex Zip Up Coat",
-    "price": 99.99,
-    "url": "https://www.etsy.com/listing/4610841555/carhartt-detroit-jacket-j97-moss-green",
-    "photo": "https://i.etsystatic.com/65906615/r/il/f330aa/8805405460/il_570xN.8805405460_eerz.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.394521+00:00"
   },
   {
     "id": 3858,
@@ -4720,22 +4592,6 @@
     "created_at": "2026-11-14T16:55:01.850187+00:00"
   },
   {
-    "id": 301,
-    "query": "j65 blue",
-    "source": "ebay",
-    "title": "Vintage Carhartt Jacket Men’s XL Navy J140 DNY Hooded Active Quilted Workwear",
-    "price": 119.99,
-    "url": "https://www.ebay.com/itm/267834433207",
-    "photo": "https://i.ebayimg.com/images/g/OcsAAeSwPXVq7J21/s-l225.jpg",
-    "casp": 2500.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:53:38.859594+00:00"
-  },
-  {
     "id": 3948,
     "query": "j76 moss",
     "source": "ebay",
@@ -5280,22 +5136,6 @@
     "created_at": "2026-11-08T16:56:33.773581+00:00"
   },
   {
-    "id": 340,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "Distressed Carhartt Jacket XXL red Duck Canvas",
-    "price": 125.0,
-    "url": "https://www.ebay.com/itm/800758016339",
-    "photo": "https://i.ebayimg.com/images/g/JfAAAeSw3GJqws-T/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 5,
-    "size": "XXL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:55:55.678048+00:00"
-  },
-  {
     "id": 348,
     "query": "j97 petrol",
     "source": "etsy",
@@ -5390,22 +5230,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-10T04:58:04.980948+00:00"
-  },
-  {
-    "id": 353,
-    "query": "j76 cement",
-    "source": "ebay",
-    "title": "Carhartt J02 BLK Black Traditional Arctic Duck Jacket Coat Large Tall Distressed",
-    "price": 129.0,
-    "url": "https://www.ebay.com/itm/117507298375",
-    "photo": "https://i.ebayimg.com/images/g/O30AAeSwGLRq7Vr2/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:59:51.168876+00:00"
   },
   {
     "id": 354,
@@ -6016,38 +5840,6 @@
     "created_at": "2026-11-11T22:55:12.832425+00:00"
   },
   {
-    "id": 377,
-    "query": "jp1017",
-    "source": "ebay",
-    "title": "Carhartt brown Arctic work wear jacket",
-    "price": 134.98,
-    "url": "https://www.ebay.com/itm/407332147705",
-    "photo": "https://i.ebayimg.com/images/g/KDQAAeSwUdlq59bC/s-l225.jpg",
-    "casp": 550.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:55:22.017131+00:00"
-  },
-  {
-    "id": 378,
-    "query": "jp1017",
-    "source": "ebay",
-    "title": "Carhartt Sandstone Duck Blanket-Lined Chore Jacket Mens Medium C02 BRN Brown",
-    "price": 134.99,
-    "url": "https://www.ebay.com/itm/407278434266",
-    "photo": "https://i.ebayimg.com/images/g/F18AAeSwDtpqyOy5/s-l225.jpg",
-    "casp": 550.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:55:25.307509+00:00"
-  },
-  {
     "id": 3141,
     "query": "jq2472",
     "source": "ebay",
@@ -6446,38 +6238,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-13T10:55:15.516689+00:00"
-  },
-  {
-    "id": 401,
-    "query": "j43 burgundy",
-    "source": "ebay",
-    "title": "Vintage Carhartt Black Hooded Work Jacket Full Zip Sherpa Lined Size XL",
-    "price": 140.0,
-    "url": "https://www.ebay.com/itm/407341283610",
-    "photo": "https://i.ebayimg.com/images/g/T-wAAeSw0X9q53Na/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:58:20.351548+00:00"
-  },
-  {
-    "id": 402,
-    "query": "jr0115",
-    "source": "ebay",
-    "title": "Carhartt Men's",
-    "price": 140.0,
-    "url": "https://www.ebay.com/itm/297817917142",
-    "photo": "https://i.ebayimg.com/images/g/Rb8AAeSwMVxpMcZC/s-l225.jpg",
-    "casp": 500.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:54:31.241071+00:00"
   },
   {
     "id": 3809,
@@ -7904,38 +7664,6 @@
     "created_at": "2026-11-07T16:56:33.977999+00:00"
   },
   {
-    "id": 503,
-    "query": "jb0817",
-    "source": "ebay",
-    "title": "Size XL - Carhartt Iconic J140 Firm Duck Active Jac",
-    "price": 150.0,
-    "url": "https://www.ebay.com/itm/940068155783",
-    "photo": "https://i.ebayimg.com/images/g/pkgAAeSwvIxq7KgK/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:52:44.452803+00:00"
-  },
-  {
-    "id": 504,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "Vintage 90s Carhartt Red Hooded Thermal Jacket Size XL Union Made JR100 ( READ )",
-    "price": 150.0,
-    "url": "https://www.ebay.com/itm/860117799181",
-    "photo": "https://i.ebayimg.com/images/g/MIoAAeSwkSxq7Vhy/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:55:50.087112+00:00"
-  },
-  {
     "id": 509,
     "query": "j76 moss",
     "source": "ebay",
@@ -7950,22 +7678,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T22:59:05.924047+00:00"
-  },
-  {
-    "id": 510,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Black J97 Carhartt Detroit Work Jacket",
-    "price": 150.5,
-    "url": "https://www.ebay.com/itm/198724016908",
-    "photo": "https://i.ebayimg.com/images/g/q1AAAeSw~0pq4Qrz/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.782992+00:00"
   },
   {
     "id": 513,
@@ -8480,22 +8192,6 @@
     "created_at": "2026-11-08T04:55:59.274266+00:00"
   },
   {
-    "id": 540,
-    "query": "jb1215",
-    "source": "ebay",
-    "title": "Carhartt Hooded Jacket L Tall Brown Sherpa Lined 14806 J141DKB",
-    "price": 159.99,
-    "url": "https://www.ebay.com/itm/198717718720",
-    "photo": "https://i.ebayimg.com/images/g/E30AAeSwDfZq0RyU/s-l225.jpg",
-    "casp": 1000.0,
-    "deal_score": 5,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:59:20.025697+00:00"
-  },
-  {
     "id": 3509,
     "query": "jb0817",
     "source": "ebay",
@@ -8558,22 +8254,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-08T10:55:01.881377+00:00"
-  },
-  {
-    "id": 547,
-    "query": "j65 blue",
-    "source": "ebay",
-    "title": "Carhartt Men's Jacket Coat",
-    "price": 160.0,
-    "url": "https://www.ebay.com/itm/398360420121",
-    "photo": "https://i.ebayimg.com/images/g/r-YAAeSwJaxqm2RV/s-l225.jpg",
-    "casp": 2500.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:53:38.873419+00:00"
   },
   {
     "id": 550,
@@ -9246,22 +8926,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:53:31.644579+00:00"
-  },
-  {
-    "id": 594,
-    "query": "j43 onyx",
-    "source": "ebay",
-    "title": "Carhartt J02 BRN Arctic Quilt Lined Jacket Men's 50 NWT",
-    "price": 169.86,
-    "url": "https://www.ebay.com/itm/327405616732",
-    "photo": "https://i.ebayimg.com/images/g/pTwAAeSwixNq0EEI/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:58:32.269527+00:00"
   },
   {
     "id": 3981,
@@ -10048,22 +9712,6 @@
     "created_at": "2026-11-11T16:56:46.382278+00:00"
   },
   {
-    "id": 671,
-    "query": "j65 blue",
-    "source": "ebay",
-    "title": "Carhartt 50th Anniversary Denim Active Jacket Mens Medium Flannel Lined NWT",
-    "price": 179.0,
-    "url": "https://www.ebay.com/itm/880088944033",
-    "photo": "https://i.ebayimg.com/images/g/CjkAAeSwl3tqz7sc/s-l225.jpg",
-    "casp": 2500.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:53:38.888369+00:00"
-  },
-  {
     "id": 672,
     "query": "jb0817",
     "source": "ebay",
@@ -10384,118 +10032,6 @@
     "created_at": "2026-12-01T01:58:54.481992+00:00"
   },
   {
-    "id": 700,
-    "query": "j76 cement",
-    "source": "ebay",
-    "title": "Vintage Carhartt J03 BRN Active Jacket Medium USA Made Brown Duck Thermal",
-    "price": 184.0,
-    "url": "https://www.ebay.com/itm/407343547682",
-    "photo": "https://i.ebayimg.com/images/g/DAIAAeSwywhqoZiv/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:59:51.051344+00:00"
-  },
-  {
-    "id": 701,
-    "query": "j76 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt J03 BRN Active Jacket Medium USA Made Brown Duck Thermal",
-    "price": 184.0,
-    "url": "https://www.ebay.com/itm/407343547682",
-    "photo": "https://i.ebayimg.com/images/g/DAIAAeSwywhqoZiv/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:59:35.678104+00:00"
-  },
-  {
-    "id": 702,
-    "query": "j43 hunter green",
-    "source": "ebay",
-    "title": "Vintage Carhartt J03 BRN Active Jacket Medium USA Made Brown Duck Thermal",
-    "price": 184.0,
-    "url": "https://www.ebay.com/itm/407343547682",
-    "photo": "https://i.ebayimg.com/images/g/DAIAAeSwywhqoZiv/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:58:57.684346+00:00"
-  },
-  {
-    "id": 703,
-    "query": "j43 onyx",
-    "source": "ebay",
-    "title": "Vintage Carhartt J03 BRN Active Jacket Medium USA Made Brown Duck Thermal",
-    "price": 184.0,
-    "url": "https://www.ebay.com/itm/407343547682",
-    "photo": "https://i.ebayimg.com/images/g/DAIAAeSwywhqoZiv/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:58:38.553083+00:00"
-  },
-  {
-    "id": 704,
-    "query": "j43 burgundy",
-    "source": "ebay",
-    "title": "Vintage Carhartt J03 BRN Active Jacket Medium USA Made Brown Duck Thermal",
-    "price": 184.0,
-    "url": "https://www.ebay.com/itm/407343547682",
-    "photo": "https://i.ebayimg.com/images/g/DAIAAeSwywhqoZiv/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:58:20.032706+00:00"
-  },
-  {
-    "id": 705,
-    "query": "j43 chestnut",
-    "source": "ebay",
-    "title": "Vintage Carhartt J03 BRN Active Jacket Medium USA Made Brown Duck Thermal",
-    "price": 184.0,
-    "url": "https://www.ebay.com/itm/407343547682",
-    "photo": "https://i.ebayimg.com/images/g/DAIAAeSwywhqoZiv/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:58:04.087204+00:00"
-  },
-  {
-    "id": 706,
-    "query": "j65 blue",
-    "source": "ebay",
-    "title": "Vintage Carhartt J03 BRN Active Jacket Medium USA Made Brown Duck Thermal",
-    "price": 184.0,
-    "url": "https://www.ebay.com/itm/407343547682",
-    "photo": "https://i.ebayimg.com/images/g/DAIAAeSwywhqoZiv/s-l225.jpg",
-    "casp": 2500.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:53:34.337724+00:00"
-  },
-  {
     "id": 710,
     "query": "j76 cement",
     "source": "ebay",
@@ -10558,22 +10094,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T22:53:32.953341+00:00"
-  },
-  {
-    "id": 720,
-    "query": "j76 cement",
-    "source": "ebay",
-    "title": "Carhartt J130 BRN Jacket Size Large Tall Distressed Faded",
-    "price": 185.5,
-    "url": "https://www.ebay.com/itm/237166395853",
-    "photo": "https://i.ebayimg.com/images/g/hxYAAeSwMMRq7SVH/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:59:51.176440+00:00"
   },
   {
     "id": 724,
@@ -10654,22 +10174,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T04:56:21.484583+00:00"
-  },
-  {
-    "id": 729,
-    "query": "j97 petrol",
-    "source": "ebay",
-    "title": "VTG Carhartt J97 PTL Blanket Lined Detroit Gray Workwear Jacket Size large",
-    "price": 187.99,
-    "url": "https://www.ebay.com/itm/128179109125",
-    "photo": "https://i.ebayimg.com/images/g/C0oAAeSwdV1q7euP/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 5,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:57:32.971859+00:00"
   },
   {
     "id": 3883,
@@ -11022,22 +10526,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-13T04:55:16.763243+00:00"
-  },
-  {
-    "id": 750,
-    "query": "jb0817",
-    "source": "ebay",
-    "title": "Carhartt black flannel lined hooded work wear jacket",
-    "price": 194.98000000000002,
-    "url": "https://www.ebay.com/itm/407314305193",
-    "photo": "https://i.ebayimg.com/images/g/b~4AAeSw6bdq3VLk/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:52:44.469692+00:00"
   },
   {
     "id": 3708,
@@ -11934,70 +11422,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-07T04:57:37.075125+00:00"
-  },
-  {
-    "id": 810,
-    "query": "j97 petrol",
-    "source": "ebay",
-    "title": "Carhartt Detroit Jacket J01 Work Blanket Vintage, Lined, Union Black Kingsford",
-    "price": 199.99,
-    "url": "https://www.ebay.com/itm/198775571966",
-    "photo": "https://i.ebayimg.com/images/g/efsAAeSwMbpq7O3Z/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:57:25.272193+00:00"
-  },
-  {
-    "id": 811,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Carhartt Detroit Jacket J01 Work Blanket Vintage, Lined, Union Black Kingsford",
-    "price": 199.99,
-    "url": "https://www.ebay.com/itm/198775571966",
-    "photo": "https://i.ebayimg.com/images/g/efsAAeSwMbpq7O3Z/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:56:35.870690+00:00"
-  },
-  {
-    "id": 812,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "Carhartt Detroit Jacket J01 Work Blanket Vintage, Lined, Union Black Kingsford",
-    "price": 199.99,
-    "url": "https://www.ebay.com/itm/198775571966",
-    "photo": "https://i.ebayimg.com/images/g/efsAAeSwMbpq7O3Z/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:55:55.972550+00:00"
-  },
-  {
-    "id": 813,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "Vintage Carhartt Chore Jacket Crimson Red CQ740 Zip Exclusive Agrigold 1990 6QLC",
-    "price": 199.99,
-    "url": "https://www.ebay.com/itm/880032269397",
-    "photo": "https://i.ebayimg.com/images/g/gmcAAeSwODVq1m~m/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:55:52.683517+00:00"
   },
   {
     "id": 3975,
@@ -13344,38 +12768,6 @@
     "created_at": "2026-11-12T16:52:55.250863+00:00"
   },
   {
-    "id": 911,
-    "query": "jp1017",
-    "source": "ebay",
-    "title": "Carhartt CHT brown hooded work wear jacket",
-    "price": 214.98000000000002,
-    "url": "https://www.ebay.com/itm/407203041084",
-    "photo": "https://i.ebayimg.com/images/g/n9IAAeSwOfJqoMRe/s-l225.jpg",
-    "casp": 550.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:55:25.317857+00:00"
-  },
-  {
-    "id": 912,
-    "query": "jb0866",
-    "source": "ebay",
-    "title": "Carhartt CHT brown hooded work wear jacket",
-    "price": 214.98000000000002,
-    "url": "https://www.ebay.com/itm/407203041084",
-    "photo": "https://i.ebayimg.com/images/g/n9IAAeSwOfJqoMRe/s-l225.jpg",
-    "casp": 750.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:53:09.372918+00:00"
-  },
-  {
     "id": 918,
     "query": "j65 blue",
     "source": "ebay",
@@ -13552,22 +12944,6 @@
     "created_at": "2026-11-10T04:59:11.675812+00:00"
   },
   {
-    "id": 927,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Carhartt Men's Vintage J97 Detroit Jacket",
-    "price": 215.0,
-    "url": "https://www.ebay.com/itm/860009009366",
-    "photo": "https://i.ebayimg.com/images/g/Px4AAeSwr9Jqwt7x/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:56:42.783679+00:00"
-  },
-  {
     "id": 3565,
     "query": "j97 crimson",
     "source": "ebay",
@@ -13614,22 +12990,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:57:07.988712+00:00"
-  },
-  {
-    "id": 942,
-    "query": "j97 burgundy",
-    "source": "etsy",
-    "title": "Carhartt J97 Detroit Jacket BRG",
-    "price": 219.0,
-    "url": "https://www.etsy.com/listing/4565534890/carhartt-j97-detroit-jacket-brg",
-    "photo": "https://i.etsystatic.com/66875366/r/il/da5f2b/8453061716/il_570xN.8453061716_r61m.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:51.882755+00:00"
   },
   {
     "id": 943,
@@ -13838,22 +13198,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T16:59:19.470258+00:00"
-  },
-  {
-    "id": 963,
-    "query": "j65 blue",
-    "source": "ebay",
-    "title": "Carhartt Green Canvas Workwear Jacket Zip Lined Brown Collar Size: XL",
-    "price": 220.0,
-    "url": "https://www.ebay.com/itm/880087394268",
-    "photo": "https://i.ebayimg.com/images/g/6WYAAeSwQdNq7Slj/s-l225.jpg",
-    "casp": 2500.0,
-    "deal_score": 5,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:53:34.387685+00:00"
   },
   {
     "id": 971,
@@ -14590,54 +13934,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T04:55:43.736211+00:00"
-  },
-  {
-    "id": 1024,
-    "query": "j76 moss",
-    "source": "ebay",
-    "title": "Vintage Y2K Early 2000s Carhartt Detroit Jacket Faded Grey Slight Distressing ",
-    "price": 230.0,
-    "url": "https://www.ebay.com/itm/137906211328",
-    "photo": "https://i.ebayimg.com/images/g/2tAAAeSwLhlnw1Pt/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:59:35.689017+00:00"
-  },
-  {
-    "id": 1025,
-    "query": "j43 chestnut",
-    "source": "ebay",
-    "title": "Vintage Y2K Early 2000s Carhartt Detroit Jacket Faded Grey Slight Distressing ",
-    "price": 230.0,
-    "url": "https://www.ebay.com/itm/137906211328",
-    "photo": "https://i.ebayimg.com/images/g/2tAAAeSwLhlnw1Pt/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:58:03.954385+00:00"
-  },
-  {
-    "id": 1026,
-    "query": "j97 burgundy",
-    "source": "ebay",
-    "title": "Vintage Y2K Early 2000s Carhartt Detroit Jacket Faded Grey Slight Distressing ",
-    "price": 230.0,
-    "url": "https://www.ebay.com/itm/137906211328",
-    "photo": "https://i.ebayimg.com/images/g/2tAAAeSwLhlnw1Pt/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:51.470002+00:00"
   },
   {
     "id": 1033,
@@ -15552,22 +14848,6 @@
     "created_at": "2026-11-14T16:58:48.124605+00:00"
   },
   {
-    "id": 1099,
-    "query": "j43 onyx",
-    "source": "ebay",
-    "title": "Vintage Carhartt J001 BRN Detroit Jacket USA Union Made Large Interstellar",
-    "price": 249.0,
-    "url": "https://www.ebay.com/itm/117507303505",
-    "photo": "https://i.ebayimg.com/images/g/8JQAAeSwQopq7V8H/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:58:23.570166+00:00"
-  },
-  {
     "id": 1104,
     "query": "j97 crimson",
     "source": "ebay",
@@ -16318,54 +15598,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-08T22:53:32.677390+00:00"
-  },
-  {
-    "id": 1142,
-    "query": "j43 hunter green",
-    "source": "ebay",
-    "title": "Vintage Carhartt J001 BRN Detroit Jacket",
-    "price": 250.0,
-    "url": "https://www.ebay.com/itm/820104276630",
-    "photo": "https://i.ebayimg.com/images/g/TN4AAeSwWaNqjLAB/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:58:53.277669+00:00"
-  },
-  {
-    "id": 1143,
-    "query": "j43 chestnut",
-    "source": "ebay",
-    "title": "Vintage Carhartt J001 BRN Detroit Jacket",
-    "price": 250.0,
-    "url": "https://www.ebay.com/itm/820104276630",
-    "photo": "https://i.ebayimg.com/images/g/TN4AAeSwWaNqjLAB/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:57:53.169228+00:00"
-  },
-  {
-    "id": 1144,
-    "query": "j97 timber",
-    "source": "ebay",
-    "title": "Vintage Carhartt J001 BRN Detroit Jacket",
-    "price": 250.0,
-    "url": "https://www.ebay.com/itm/820104276630",
-    "photo": "https://i.ebayimg.com/images/g/TN4AAeSwWaNqjLAB/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:57:37.280669+00:00"
   },
   {
     "id": 3399,
@@ -17344,22 +16576,6 @@
     "created_at": "2026-11-12T16:58:26.468807+00:00"
   },
   {
-    "id": 1219,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Carhartt J97 MOS green Detroit work wear jacket",
-    "price": 264.98,
-    "url": "https://www.ebay.com/itm/407343437664",
-    "photo": "https://i.ebayimg.com/images/g/~b0AAeSwFlRq7TS~/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.589313+00:00"
-  },
-  {
     "id": 1236,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -17502,22 +16718,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-09T04:55:08.958576+00:00"
-  },
-  {
-    "id": 1249,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt J001 BRN Detroit Jacket Made in USA Large Tall Interstellar",
-    "price": 269.0,
-    "url": "https://www.ebay.com/itm/117507278775",
-    "photo": "https://i.ebayimg.com/images/g/jk8AAeSwbnpq7Vf9/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.271017+00:00"
   },
   {
     "id": 1251,
@@ -17710,22 +16910,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-05T14:00:11.786334+00:00"
-  },
-  {
-    "id": 1261,
-    "query": "j110 darkstone",
-    "source": "ebay",
-    "title": "Vintage Carhartt J130 Jacket Mens Medium BRN Brown Fleece Lined Hooded Bomber",
-    "price": 272.9,
-    "url": "https://www.ebay.com/itm/366789011796",
-    "photo": "https://i.ebayimg.com/images/g/ALQAAeSwxeZq7SjF/s-l225.jpg",
-    "casp": 800.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:54:55.775010+00:00"
   },
   {
     "id": 1262,
@@ -18592,22 +17776,6 @@
     "created_at": "2026-12-01T14:01:00.884141+00:00"
   },
   {
-    "id": 1311,
-    "query": "j97 moss",
-    "source": "etsy",
-    "title": "Vintage Carhartt J97 Detroit Jacket MOS Green",
-    "price": 283.0,
-    "url": "https://www.etsy.com/listing/4611092043/vintage-carhartt-j97-detroit-jacket-mos",
-    "photo": "https://i.etsystatic.com/68746659/r/il/d4ff5e/8807459328/il_570xN.8807459328_nsb8.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:56:30.670249+00:00"
-  },
-  {
     "id": 1312,
     "query": "jq2472",
     "source": "ebay",
@@ -18830,38 +17998,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:54:50.793054+00:00"
-  },
-  {
-    "id": 1327,
-    "query": "j97 petrol",
-    "source": "ebay",
-    "title": "Vintage Carhartt Detroit Jacket Mens Medium Brown Canvas NY Yankees Blanket Line",
-    "price": 291.0,
-    "url": "https://www.ebay.com/itm/287707320287",
-    "photo": "https://i.ebayimg.com/images/g/I1EAAeSw7LZq7K4B/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:57:25.083430+00:00"
-  },
-  {
-    "id": 1328,
-    "query": "j97 burgundy",
-    "source": "ebay",
-    "title": "Vintage Carhartt Detroit Jacket Mens Medium Brown Canvas NY Yankees Blanket Line",
-    "price": 291.0,
-    "url": "https://www.ebay.com/itm/287707320287",
-    "photo": "https://i.ebayimg.com/images/g/I1EAAeSw7LZq7K4B/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:56:54.677318+00:00"
   },
   {
     "id": 1329,
@@ -19872,22 +19008,6 @@
     "created_at": "2026-11-08T22:55:53.469672+00:00"
   },
   {
-    "id": 1383,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt J97 BRN Detroit Blanket Lined Medium Faded Distressed Work Wear",
-    "price": 300.0,
-    "url": "https://www.ebay.com/itm/920113467509",
-    "photo": "https://i.ebayimg.com/images/g/tR8AAeSwUcNq7lDm/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:56:35.287313+00:00"
-  },
-  {
     "id": 1405,
     "query": "jq2472",
     "source": "ebay",
@@ -20414,22 +19534,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:56:20.178267+00:00"
-  },
-  {
-    "id": 1433,
-    "query": "j76 cement",
-    "source": "ebay",
-    "title": "Brown J22 Men’s Carhartt Work Wear Vintage Jacket Full Zip Medium USA Made",
-    "price": 315.0,
-    "url": "https://www.ebay.com/itm/147669178657",
-    "photo": "https://i.ebayimg.com/images/g/vrIAAeSwWfFq7e1f/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 5,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:59:43.183117+00:00"
   },
   {
     "id": 3121,
@@ -21776,22 +20880,6 @@
     "created_at": "2026-12-01T13:59:38.190879+00:00"
   },
   {
-    "id": 1517,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "Vintage Carhartt Quilted Santa Fe Jacket \"Clay Red\" J14 CLY",
-    "price": 419.99,
-    "url": "https://www.ebay.com/itm/327438672585",
-    "photo": "https://i.ebayimg.com/images/g/arsAAeSw3B1qg~rg/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:55:50.173483+00:00"
-  },
-  {
     "id": 1520,
     "query": "j97 crimson",
     "source": "ebay",
@@ -21968,22 +21056,6 @@
     "created_at": "2026-11-12T16:53:20.357100+00:00"
   },
   {
-    "id": 1532,
-    "query": "j65 blue",
-    "source": "ebay",
-    "title": "VTG 2002 Carhartt J128 Charcoal Black Firm Nylon Workwear Jacket us sz LBig Logo",
-    "price": 464.76,
-    "url": "https://www.ebay.com/itm/198775719566",
-    "photo": "https://i.ebayimg.com/images/g/HggAAeSwoGZq7QE0/s-l225.jpg",
-    "casp": 2500.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:53:34.733806+00:00"
-  },
-  {
     "id": 1534,
     "query": "j97 crimson",
     "source": "grailed",
@@ -22126,22 +21198,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:43.090812+00:00"
-  },
-  {
-    "id": 1550,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "2000s Carhartt j97 MTL Grey Detroit",
-    "price": 600.0,
-    "url": "https://www.ebay.com/itm/407343691539",
-    "photo": "https://i.ebayimg.com/images/g/qNoAAeSwmaNq7V-i/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 5,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:55:52.436092+00:00"
   },
   {
     "id": 1552,
@@ -23152,38 +22208,6 @@
     "created_at": "2026-12-06T20:01:02.392412+00:00"
   },
   {
-    "id": 1627,
-    "query": "j43 chestnut",
-    "source": "ebay",
-    "title": "Vintage Carhartt J001 BRN Detroit Jacket Made in USA Large Tall Interstellar",
-    "price": 269.0,
-    "url": "https://www.ebay.com/itm/117507278775",
-    "photo": "https://i.ebayimg.com/images/g/jk8AAeSwbnpq7Vf9/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 4,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:58:04.079215+00:00"
-  },
-  {
-    "id": 1628,
-    "query": "j97 petrol",
-    "source": "ebay",
-    "title": "Vintage Carhartt J001 BRN Detroit Jacket Made in USA Large Tall Interstellar",
-    "price": 269.0,
-    "url": "https://www.ebay.com/itm/117507278775",
-    "photo": "https://i.ebayimg.com/images/g/jk8AAeSwbnpq7Vf9/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 4,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:57:27.975867+00:00"
-  },
-  {
     "id": 3266,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -23550,38 +22574,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-20T04:54:10.182687+00:00"
-  },
-  {
-    "id": 1650,
-    "query": "j97 petrol",
-    "source": "ebay",
-    "title": "Carhartt Men's J97 BRN Detroit Work Jacket – Large Made in USA vintage ",
-    "price": 294.99,
-    "url": "https://www.ebay.com/itm/227601625573",
-    "photo": "https://i.ebayimg.com/images/g/DxkAAeSwfKVqxAQJ/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 4,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:57:25.575356+00:00"
-  },
-  {
-    "id": 1651,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Carhartt Men's J97 BRN Detroit Work Jacket – Large Made in USA vintage ",
-    "price": 294.99,
-    "url": "https://www.ebay.com/itm/227601625573",
-    "photo": "https://i.ebayimg.com/images/g/DxkAAeSwfKVqxAQJ/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 4,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:56:35.383408+00:00"
   },
   {
     "id": 3995,
@@ -24288,22 +23280,6 @@
     "created_at": "2026-11-15T04:57:07.979919+00:00"
   },
   {
-    "id": 1691,
-    "query": "j43 chestnut",
-    "source": "ebay",
-    "title": "Brown J22 Men’s Carhartt Work Wear Vintage Jacket Full Zip Medium USA Made",
-    "price": 315.0,
-    "url": "https://www.ebay.com/itm/147669178657",
-    "photo": "https://i.ebayimg.com/images/g/vrIAAeSwWfFq7e1f/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 4,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:58:05.477625+00:00"
-  },
-  {
     "id": 1694,
     "query": "j97 moss",
     "source": "ebay",
@@ -24494,22 +23470,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T04:56:30.286735+00:00"
-  },
-  {
-    "id": 1706,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Carhartt Detroit Jacket Mens Large Tall Moss Green J97 MOS Blanket Lined Canvas",
-    "price": 331.0,
-    "url": "https://www.ebay.com/itm/407344902562",
-    "photo": "https://i.ebayimg.com/images/g/X9oAAeSwDrdq7f7J/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 4,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:56:42.875189+00:00"
   },
   {
     "id": 1707,
@@ -25440,22 +24400,6 @@
     "created_at": "2026-11-08T04:56:38.180029+00:00"
   },
   {
-    "id": 1769,
-    "query": "j43 onyx",
-    "source": "ebay",
-    "title": "VTG Carhartt Detroit Jacket Men’s Large Brown Blanket Lining RN 14806 VGC Winter",
-    "price": 409.98,
-    "url": "https://www.ebay.com/itm/407086672377",
-    "photo": "https://i.ebayimg.com/images/g/i2YAAeSwlktqXlaS/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 4,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:58:35.755613+00:00"
-  },
-  {
     "id": 3930,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -25742,22 +24686,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-01T01:58:54.582190+00:00"
-  },
-  {
-    "id": 1793,
-    "query": "j43 burgundy",
-    "source": "ebay",
-    "title": "VTG 2002 Carhartt J128 Charcoal Black Firm Nylon Workwear Jacket us sz LBig Logo",
-    "price": 464.76,
-    "url": "https://www.ebay.com/itm/198775719566",
-    "photo": "https://i.ebayimg.com/images/g/HggAAeSwoGZq7QE0/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 4,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:58:07.874331+00:00"
   },
   {
     "id": 3146,
@@ -26416,22 +25344,6 @@
     "created_at": "2026-11-18T04:56:33.180930+00:00"
   },
   {
-    "id": 1847,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt J97 Mos Detroit Jacket Size XL Regular Moss Green",
-    "price": 249.99,
-    "url": "https://www.ebay.com/itm/407343258364",
-    "photo": "https://i.ebayimg.com/images/g/m08AAeSw87Bq7RsS/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 3,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.081014+00:00"
-  },
-  {
     "id": 3819,
     "query": "j97 moss",
     "source": "ebay",
@@ -26622,22 +25534,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-07T22:56:27.877652+00:00"
-  },
-  {
-    "id": 1868,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt Blanket-Lined Detroit Jacket  Black J97 Men's XL Tall",
-    "price": 275.0,
-    "url": "https://www.ebay.com/itm/377625269867",
-    "photo": "https://i.ebayimg.com/images/g/-q0AAeSwdV1q7USI/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 3,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.883395+00:00"
   },
   {
     "id": 1874,
@@ -28096,22 +26992,6 @@
     "created_at": "2026-11-10T10:59:20.357982+00:00"
   },
   {
-    "id": 1965,
-    "query": "j110 darkstone",
-    "source": "etsy",
-    "title": "Carhartt J08DST Denim Active Jacket Men&#39;s L Tall Blue Cotton USA Blanket Lined",
-    "price": 429.99,
-    "url": "https://www.etsy.com/listing/4610899174/carhartt-j08dst-denim-active-jacket-mens",
-    "photo": "https://i.etsystatic.com/11269086/r/il/7e6909/8853515443/il_570xN.8853515443_ba0u.jpg",
-    "casp": 800.0,
-    "deal_score": 3,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:54:55.784698+00:00"
-  },
-  {
     "id": 3870,
     "query": "j97 moss",
     "source": "ebay",
@@ -28270,22 +27150,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-24T04:57:22.690349+00:00"
-  },
-  {
-    "id": 1975,
-    "query": "j76 cement",
-    "source": "ebay",
-    "title": "VTG 2002 Carhartt J128 Charcoal Black Firm Nylon Workwear Jacket us sz LBig Logo",
-    "price": 464.76,
-    "url": "https://www.ebay.com/itm/198775719566",
-    "photo": "https://i.ebayimg.com/images/g/HggAAeSwoGZq7QE0/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 3,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:59:51.078497+00:00"
   },
   {
     "id": 3750,
@@ -28784,22 +27648,6 @@
     "created_at": "2026-12-02T20:00:17.893218+00:00"
   },
   {
-    "id": 2016,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt Detroit Blanket Lined Jacket Mens Size Small Black Faded J97",
-    "price": 549.97,
-    "url": "https://www.ebay.com/itm/336871102864",
-    "photo": "https://i.ebayimg.com/images/g/wLcAAeSwRHhq5I9l/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 3,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:56:43.281379+00:00"
-  },
-  {
     "id": 2017,
     "query": "j76 cement",
     "source": "ebay",
@@ -29054,22 +27902,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:52:44.023340+00:00"
-  },
-  {
-    "id": 2033,
-    "query": "j97 burgundy",
-    "source": "ebay",
-    "title": "2000s Carhartt j97 MTL Grey Detroit",
-    "price": 600.0,
-    "url": "https://www.ebay.com/itm/407343691539",
-    "photo": "https://i.ebayimg.com/images/g/qNoAAeSwmaNq7V-i/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 3,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:56:51.575930+00:00"
   },
   {
     "id": 2034,
@@ -29712,22 +28544,6 @@
     "created_at": "2026-11-07T22:57:18.082248+00:00"
   },
   {
-    "id": 2080,
-    "query": "j97 petrol",
-    "source": "ebay",
-    "title": "Vintage Carhartt Blanket-Lined Detroit Jacket  Black J97 Men's XL Tall",
-    "price": 275.0,
-    "url": "https://www.ebay.com/itm/377625269867",
-    "photo": "https://i.ebayimg.com/images/g/-q0AAeSwdV1q7USI/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 2,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:57:28.472705+00:00"
-  },
-  {
     "id": 3296,
     "query": "j97 petrol",
     "source": "ebay",
@@ -29984,38 +28800,6 @@
     "created_at": "2026-11-08T04:56:38.374424+00:00"
   },
   {
-    "id": 2098,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Carhartt Men's XL Green Full-Zip Lined Cotton Work Jacket Logo J97 MOS",
-    "price": 300.0,
-    "url": "https://www.ebay.com/itm/800702990367",
-    "photo": "https://i.ebayimg.com/images/g/DL4AAeSwlyxqs1uR/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 2,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:56:43.493862+00:00"
-  },
-  {
-    "id": 2099,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Rare Vintage Carhartt J22 MOS Olive Green Jacket Men's Size XL MEASUREMENTS ",
-    "price": 300.0,
-    "url": "https://www.ebay.com/itm/920110014591",
-    "photo": "https://i.ebayimg.com/images/g/v8QAAeSweqdq7Qsq/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 2,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.372318+00:00"
-  },
-  {
     "id": 2102,
     "query": "j97 moss",
     "source": "etsy",
@@ -30158,22 +28942,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T22:56:25.473490+00:00"
-  },
-  {
-    "id": 2115,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt J97 MOS Moss Green Detroit Jacket Men's Size Xl-T",
-    "price": 329.99,
-    "url": "https://www.ebay.com/itm/206680968212",
-    "photo": "https://i.ebayimg.com/images/g/IfAAAeSwEclq7llR/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 2,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:56:35.271487+00:00"
   },
   {
     "id": 2117,
@@ -30590,22 +29358,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-16T04:54:16.829300+00:00"
-  },
-  {
-    "id": 2145,
-    "query": "j97 petrol",
-    "source": "ebay",
-    "title": "Carhartt Vintage Detroit Jacket J97 PTL Mens Large Petrol Grey Blanket Lined HTF",
-    "price": 432.7,
-    "url": "https://www.ebay.com/itm/377626165506",
-    "photo": "https://i.ebayimg.com/images/g/o4UAAeSwCFxpaUky/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 2,
-    "size": "L",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:57:32.573951+00:00"
   },
   {
     "id": 2149,
@@ -31230,22 +29982,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-09T10:57:25.970902+00:00"
-  },
-  {
-    "id": 2186,
-    "query": "j97 crimson",
-    "source": "ebay",
-    "title": "Vintage Carhartt Detroit Jacket Mens Sz 52 XXL J01 BLK Blanket Lined USA Made",
-    "price": 500.0,
-    "url": "https://www.ebay.com/itm/820324860433",
-    "photo": "https://i.ebayimg.com/images/g/R0IAAeSw5uVq7hIj/s-l225.jpg",
-    "casp": 2700.0,
-    "deal_score": 2,
-    "size": "XXL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:55:55.771709+00:00"
   },
   {
     "id": 2191,
@@ -31920,38 +30656,6 @@
     "created_at": "2026-11-07T04:56:32.671227+00:00"
   },
   {
-    "id": 2224,
-    "query": "j97 timber",
-    "source": "ebay",
-    "title": "2000s Carhartt j97 MTL Grey Detroit",
-    "price": 600.0,
-    "url": "https://www.ebay.com/itm/407343691539",
-    "photo": "https://i.ebayimg.com/images/g/qNoAAeSwmaNq7V-i/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 2,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:57:37.374440+00:00"
-  },
-  {
-    "id": 2225,
-    "query": "j97 moss",
-    "source": "grailed",
-    "title": "Carhartt J97 MOS Vintage Jacket",
-    "price": 600.0,
-    "url": "https://www.grailed.com/listings/111480426",
-    "photo": "https://media-assets.grailed.com/prd/listing/temp/75f74fb4b4254b9d83b53bc23074c573",
-    "casp": 700.0,
-    "deal_score": 2,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:28.884021+00:00"
-  },
-  {
     "id": 3747,
     "query": "j76 cement",
     "source": "ebay",
@@ -32286,22 +30990,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:58:22.181529+00:00"
-  },
-  {
-    "id": 2269,
-    "query": "j43 hunter green",
-    "source": "grailed",
-    "title": "1990s INSANE Hunter Green Carhartt Detroit Jacket J43 HTG",
-    "price": 850.0,
-    "url": "https://www.grailed.com/listings/111489340",
-    "photo": "https://media-assets.grailed.com/prd/listing/temp/a46614f1ac364347bac30245b48808ac",
-    "casp": 900.0,
-    "deal_score": 2,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:58:40.301966+00:00"
   },
   {
     "id": 3630,
@@ -32816,22 +31504,6 @@
     "created_at": "2026-11-18T16:57:16.984451+00:00"
   },
   {
-    "id": 2319,
-    "query": "j97 moss",
-    "source": "grailed",
-    "title": "Carhartt J97 MOS green Detroit work wear jacket",
-    "price": 250.0,
-    "url": "https://www.grailed.com/listings/111477506",
-    "photo": "https://media-assets.grailed.com/prd/listing/temp/f3af1385c853451cba0c77905688ada4",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "XXL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:28.682921+00:00"
-  },
-  {
     "id": 2322,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -33342,22 +32014,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-07T04:57:20.988302+00:00"
-  },
-  {
-    "id": 2356,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt J97 Mos Green Detroit Jacket Faded Distressed Size 2XL",
-    "price": 299.99,
-    "url": "https://www.ebay.com/itm/336883693601",
-    "photo": "https://i.ebayimg.com/images/g/B2YAAeSwzHlq7gR7/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "XXL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:56:43.296872+00:00"
   },
   {
     "id": 3926,
@@ -33904,22 +32560,6 @@
     "created_at": "2026-12-01T02:00:12.615712+00:00"
   },
   {
-    "id": 2399,
-    "query": "j97 timber",
-    "source": "ebay",
-    "title": "Vintage Carhartt Detroit Jacket J97 TMB XL Rare Color Made In USA Fits Large",
-    "price": 340.0,
-    "url": "https://www.ebay.com/itm/227601623647",
-    "photo": "https://i.ebayimg.com/images/g/-LgAAeSw62Jq7gwy/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:57:41.172393+00:00"
-  },
-  {
     "id": 2400,
     "query": "j97 timber",
     "source": "ebay",
@@ -33982,22 +32622,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T04:57:04.680816+00:00"
-  },
-  {
-    "id": 2404,
-    "query": "j76 moss",
-    "source": "ebay",
-    "title": "Vtg Carhartt J76 MOS Detroit Jacket 2XL Moss Green Blanket Lined USA Workwear",
-    "price": 349.95,
-    "url": "https://www.ebay.com/itm/147668292176",
-    "photo": "https://i.ebayimg.com/images/g/3NQAAeSwv31q7AFS/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "XXL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:59:35.621379+00:00"
   },
   {
     "id": 3397,
@@ -34574,22 +33198,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-23T04:56:24.381188+00:00"
-  },
-  {
-    "id": 2439,
-    "query": "j97 timber",
-    "source": "ebay",
-    "title": "Vintage Carhartt J97 Blanket Lined Detroit Jacket Men's XL Timber Brown Union",
-    "price": 369.95,
-    "url": "https://www.ebay.com/itm/800762677995",
-    "photo": "https://i.ebayimg.com/images/g/IdAAAeSwqrZqxFxp/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:57:46.149151+00:00"
   },
   {
     "id": 3738,
@@ -36000,38 +34608,6 @@
     "created_at": "2026-11-15T04:59:11.863880+00:00"
   },
   {
-    "id": 2545,
-    "query": "j43 chestnut",
-    "source": "etsy",
-    "title": "Vintage Carhartt Blanket-Lined” Jacket “Chestnut Brown” J43 CHT Men&#39;s X-Large",
-    "price": 449.99,
-    "url": "https://www.etsy.com/listing/4611021973/vintage-carhartt-blanket-lined-jacket",
-    "photo": "https://i.etsystatic.com/27753259/r/il/ec80b1/8806887212/il_570xN.8806887212_73wa.jpg",
-    "casp": 600.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:57:53.179052+00:00"
-  },
-  {
-    "id": 2546,
-    "query": "j43 chestnut",
-    "source": "ebay",
-    "title": "Vintage Carhartt Blanket-Lined” Jacket “Chestnut Brown” J43 CHT Men's X-Large",
-    "price": 449.99,
-    "url": "https://www.ebay.com/itm/327442253175",
-    "photo": "https://i.ebayimg.com/images/g/BJoAAeSwYKZq7TYP/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:58:03.970403+00:00"
-  },
-  {
     "id": 4000,
     "query": "j97 timber",
     "source": "ebay",
@@ -36224,38 +34800,6 @@
     "created_at": "2026-11-15T04:56:19.294709+00:00"
   },
   {
-    "id": 2555,
-    "query": "j43 chestnut",
-    "source": "grailed",
-    "title": "Vintage Carhartt Blanket-Lined” Jacket “Chestnut Brown” J43",
-    "price": 450.0,
-    "url": "https://www.grailed.com/listings/111494960",
-    "photo": "https://media-assets.grailed.com/prd/listing/temp/1d4a2c2a866e4ba0bfcb248e72aa49d2",
-    "casp": 600.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:57:53.049308+00:00"
-  },
-  {
-    "id": 2556,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt Detroit Jacket Mens XL Tall J97 MOS Moss Green Big Patch 2000",
-    "price": 450.0,
-    "url": "https://www.ebay.com/itm/880087157667",
-    "photo": "https://i.ebayimg.com/images/g/MccAAeSwUcNq7Q~l/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.382009+00:00"
-  },
-  {
     "id": 2560,
     "query": "j97 moss",
     "source": "grailed",
@@ -36414,22 +34958,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-05T02:01:03.775900+00:00"
-  },
-  {
-    "id": 2569,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Vintage Carhartt J97 MOS Detroit Jacket – Moss Green – XL Regular – Made in USA",
-    "price": 475.0,
-    "url": "https://www.ebay.com/itm/880090203410",
-    "photo": "https://i.ebayimg.com/images/g/9XcAAeSwx89q7kI3/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:56:35.185005+00:00"
   },
   {
     "id": 2570,
@@ -37006,22 +35534,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T04:58:08.667602+00:00"
-  },
-  {
-    "id": 2597,
-    "query": "j97 moss",
-    "source": "grailed",
-    "title": "Carhartt Detroit J97 Moss Green XL Regular",
-    "price": 500.0,
-    "url": "https://www.grailed.com/listings/107898025",
-    "photo": "https://media-assets.grailed.com/prd/listing/temp/e231ee75c1de4823b7f1bd8c4f5560ce",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:28.657419+00:00"
   },
   {
     "id": 2604,
@@ -38768,22 +37280,6 @@
     "created_at": "2026-11-09T16:56:42.078312+00:00"
   },
   {
-    "id": 2707,
-    "query": "j97 petrol",
-    "source": "ebay",
-    "title": "2000s Carhartt j97 MTL Grey Detroit",
-    "price": 600.0,
-    "url": "https://www.ebay.com/itm/407343691539",
-    "photo": "https://i.ebayimg.com/images/g/qNoAAeSwmaNq7V-i/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 1,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T10:57:22.177762+00:00"
-  },
-  {
     "id": 2715,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -40176,22 +38672,6 @@
     "created_at": "2026-12-03T02:01:20.687135+00:00"
   },
   {
-    "id": 2808,
-    "query": "jb0866",
-    "source": "ebay",
-    "title": "Vintage Carhartt Detroit Jacket Jb0866 Moss Green USA Made Medium J97 90s Lined",
-    "price": 744.18,
-    "url": "https://www.ebay.com/itm/820325236055",
-    "photo": "https://i.ebayimg.com/images/g/x4wAAeSwcsdq7jDt/s-l225.jpg",
-    "casp": 750.0,
-    "deal_score": 1,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T22:53:06.129614+00:00"
-  },
-  {
     "id": 3292,
     "query": "j97 petrol",
     "source": "ebay",
@@ -40734,22 +39214,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-08T10:55:55.975126+00:00"
-  },
-  {
-    "id": 2839,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Carhartt J97 MOS Detroit Jacket Moss Green Blanket Lined Medium Regular y2k rare",
-    "price": 799.0,
-    "url": "https://www.ebay.com/itm/407343379283",
-    "photo": "https://i.ebayimg.com/images/g/NyUAAeSwCzhq7S45/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": "M",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:56:42.976296+00:00"
   },
   {
     "id": 3099,
@@ -41904,22 +40368,6 @@
     "created_at": "2026-11-07T04:59:28.951799+00:00"
   },
   {
-    "id": 2925,
-    "query": "j43 onyx",
-    "source": "ebay",
-    "title": "Vintage Rare 90’s Carhartt Detroit Jacket J43 ONX Black Size XL USA",
-    "price": 999.99,
-    "url": "https://www.ebay.com/itm/820207228728",
-    "photo": "https://i.ebayimg.com/images/g/wxYAAeSwj~lqw~7B/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 1,
-    "size": "XL",
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:58:38.574392+00:00"
-  },
-  {
     "id": 3726,
     "query": "j97 moss",
     "source": "ebay",
@@ -42270,22 +40718,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-10T16:57:42.879386+00:00"
-  },
-  {
-    "id": 2947,
-    "query": "j43 chestnut",
-    "source": "ebay",
-    "title": "Carhartt Star Tag USA Detroit Jacket J43Cht Coat Outerwear Workwear From Japan",
-    "price": 1048.8,
-    "url": "https://www.ebay.com/itm/800884887643",
-    "photo": "https://i.ebayimg.com/images/g/looAAeSwNz5q7egv/s-l225.jpg",
-    "casp": 600.0,
-    "deal_score": 1,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:58:05.582157+00:00"
   },
   {
     "id": 3276,
@@ -43280,22 +41712,6 @@
     "created_at": "2026-11-21T22:58:50.706029+00:00"
   },
   {
-    "id": 3017,
-    "query": "j43 onyx",
-    "source": "ebay",
-    "title": "Carhartt 90s USA J43Onx Detroit Fade Workwear From Japan Authentic Used Casual",
-    "price": 1460.8400000000001,
-    "url": "https://www.ebay.com/itm/800884866256",
-    "photo": "https://i.ebayimg.com/images/g/gKoAAeSwXg1q7eYp/s-l225.jpg",
-    "casp": 900.0,
-    "deal_score": 1,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:58:35.773265+00:00"
-  },
-  {
     "id": 3346,
     "query": "j43 burgundy",
     "source": "grailed",
@@ -43632,22 +42048,6 @@
     "created_at": "2026-12-01T02:02:16.209627+00:00"
   },
   {
-    "id": 3040,
-    "query": "jb0873",
-    "source": "ebay",
-    "title": "Carhartt 90s Detroit Jacket Mocca Jb0873 Made in USA Coat Outerwear Workwear",
-    "price": 1635.16,
-    "url": "https://www.ebay.com/itm/800884828955",
-    "photo": "https://i.ebayimg.com/images/g/xB4AAeSwpU9q7ePr/s-l225.jpg",
-    "casp": 1000.0,
-    "deal_score": 1,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T16:52:56.630510+00:00"
-  },
-  {
     "id": 3041,
     "query": "j97 moss",
     "source": "grailed",
@@ -43710,22 +42110,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:53:31.652593+00:00"
-  },
-  {
-    "id": 3045,
-    "query": "j97 moss",
-    "source": "ebay",
-    "title": "Carhartt J97 MOS Detroit Jacket Moss Green Blanket Lined Vintage 2015",
-    "price": 1727.0200000000002,
-    "url": "https://www.ebay.com/itm/820322232752",
-    "photo": "https://i.ebayimg.com/images/g/6k0AAeSwNq5q7Ujg/s-l225.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.168991+00:00"
   },
   {
     "id": 3046,
@@ -44366,22 +42750,6 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:43.288352+00:00"
-  },
-  {
-    "id": 3087,
-    "query": "j97 moss",
-    "source": "etsy",
-    "title": "Vintage Carhartt Detroit Blanket Lined Jacket J97 &#39;MOSS GREEN&#39;",
-    "price": 4000.0,
-    "url": "https://www.etsy.com/listing/4589561193/vintage-carhartt-detroit-blanket-lined",
-    "photo": "https://i.etsystatic.com/68283162/r/il/485608/8683939505/il_570xN.8683939505_pyma.jpg",
-    "casp": 700.0,
-    "deal_score": 1,
-    "size": null,
-    "vision_grade": null,
-    "vision_notes": null,
-    "seen": 0,
-    "created_at": "2026-11-06T04:56:29.571937+00:00"
   },
   {
     "id": 3179,
