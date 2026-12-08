@@ -16400,6 +16400,22 @@
     "created_at": "2026-11-09T22:54:57.685917+00:00"
   },
   {
+    "id": 4368,
+    "query": "j43 onyx",
+    "source": "ebay",
+    "title": "VTG Carhartt J02 BLK Arctic Traditional Jacket Mens L Black Duck Canvas Workwear",
+    "price": 229.95,
+    "url": "https://www.ebay.com/itm/407420113455",
+    "photo": "https://i.ebayimg.com/images/g/mTYAAeSw8nNrEbtz/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-08T20:02:11.979155+00:00"
+  },
+  {
     "id": 4366,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -23454,6 +23470,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T10:53:31.423207+00:00"
+  },
+  {
+    "id": 4367,
+    "query": "j43 onyx",
+    "source": "ebay",
+    "title": "Carhartt J01 BLK Black Full Zip Lined Collared Work Jacket 38 Regular",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/147720107643",
+    "photo": "https://i.ebayimg.com/images/g/VAkAAeSwceFrGETF/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-08T20:02:11.962356+00:00"
   },
   {
     "id": 3828,
