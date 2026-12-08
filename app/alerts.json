@@ -14048,6 +14048,22 @@
     "created_at": "2026-11-14T10:56:40.171838+00:00"
   },
   {
+    "id": 4224,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt Men's Vintage J97 Detroit Jacket",
+    "price": 215.0,
+    "url": "https://www.ebay.com/itm/860009009366",
+    "photo": "https://i.ebayimg.com/images/g/Px4AAeSwr9Jqwt7x/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-08T08:01:10.082481+00:00"
+  },
+  {
     "id": 4011,
     "query": "js1235",
     "source": "ebay",
@@ -31760,6 +31776,22 @@
     "created_at": "2026-11-13T10:56:26.376672+00:00"
   },
   {
+    "id": 4222,
+    "query": "j97 petrol",
+    "source": "grailed",
+    "title": "Carhartt J97 Petrol PTL",
+    "price": 500.0,
+    "url": "https://www.grailed.com/listings/114653177",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/ce13bf56aa484b80af8371aefaafa9c6",
+    "casp": 600.0,
+    "deal_score": 2,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-08T08:01:09.068707+00:00"
+  },
+  {
     "id": 4188,
     "query": "j97 moss",
     "source": "ebay",
@@ -39726,6 +39758,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-10T04:57:19.471434+00:00"
+  },
+  {
+    "id": 4223,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 Detroit Jacket Petrol grey Blue Blanket Lined Faded Mens L",
+    "price": 650.0,
+    "url": "https://www.ebay.com/itm/257889955192",
+    "photo": "https://i.ebayimg.com/images/g/ErwAAeSwo9prF3~i/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-08T08:01:09.382677+00:00"
   },
   {
     "id": 3960,
