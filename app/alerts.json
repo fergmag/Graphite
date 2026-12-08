@@ -10864,6 +10864,22 @@
     "created_at": "2026-11-21T04:59:17.170765+00:00"
   },
   {
+    "id": 4215,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Vintage Carhartt J06 DTL Dark Teal Hooded Active Jacket - Medium",
+    "price": 185.0,
+    "url": "https://www.ebay.com/itm/840200713677",
+    "photo": "https://i.ebayimg.com/images/g/ZgcAAeSwlBprFwLP/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-08T02:03:08.786112+00:00"
+  },
+  {
     "id": 4207,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -42302,6 +42318,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-01T02:02:50.985160+00:00"
+  },
+  {
+    "id": 4214,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket Full Zip J76 CMT Cement USA 90s Large Workwear",
+    "price": 999.99,
+    "url": "https://www.ebay.com/itm/177526399979",
+    "photo": "https://i.ebayimg.com/images/g/rcAAAeSwWZlo-8FZ/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-08T02:03:08.690093+00:00"
   },
   {
     "id": 4074,
