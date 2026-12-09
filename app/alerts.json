@@ -27424,6 +27424,22 @@
     "created_at": "2026-11-13T22:57:18.880379+00:00"
   },
   {
+    "id": 4438,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J01 BLK Black Full Zip Lined Collared Work Jacket 38 Regular",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/147720107643",
+    "photo": "https://i.ebayimg.com/images/g/VAkAAeSwceFrGETF/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T08:01:02.188490+00:00"
+  },
+  {
     "id": 4364,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -27774,6 +27790,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T16:56:18.780515+00:00"
+  },
+  {
+    "id": 4440,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J97 MTL Gray Canvas Lined Full Zip Work Jacket Men’s S Regular",
+    "price": 365.0,
+    "url": "https://www.ebay.com/itm/860217403649",
+    "photo": "https://i.ebayimg.com/images/g/MDUAAeSwrYFrGOHG/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T08:01:02.580904+00:00"
   },
   {
     "id": 4430,
@@ -29838,6 +29870,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T22:57:15.975790+00:00"
+  },
+  {
+    "id": 4441,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket Dark Gray Blanket Lined J97 PTL-Size large",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/920234579685",
+    "photo": "https://i.ebayimg.com/images/g/wYMAAeSw3RNrGOMl/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T08:01:02.780509+00:00"
   },
   {
     "id": 3756,
@@ -36206,6 +36254,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T10:57:08.374930+00:00"
+  },
+  {
+    "id": 4439,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage Carhartt Blanket-Lined Detroit Jacket “Petrol” J64 PTL Sz X-Large faded",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/920234568894",
+    "photo": "https://i.ebayimg.com/images/g/qZkAAeSw2OdrGOFT/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T08:01:02.385413+00:00"
   },
   {
     "id": 4398,
