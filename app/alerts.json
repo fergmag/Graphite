@@ -21776,6 +21776,22 @@
     "created_at": "2026-11-11T10:58:29.582177+00:00"
   },
   {
+    "id": 4410,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt 1994 Santa Fe Jacket Quilt Lined Men’s L JQ2081 Ruby Red Maroon",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/407403106536",
+    "photo": "https://i.ebayimg.com/images/g/WdcAAeSw50hrD1DC/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T02:01:53.577078+00:00"
+  },
+  {
     "id": 4342,
     "query": "jq2472",
     "source": "ebay",
@@ -23214,6 +23230,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T10:53:31.423207+00:00"
+  },
+  {
+    "id": 4411,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Carhartt J01 BLK Black Full Zip Lined Collared Work Jacket 38 Regular",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/147720107643",
+    "photo": "https://i.ebayimg.com/images/g/VAkAAeSwceFrGETF/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T02:01:53.676386+00:00"
   },
   {
     "id": 4371,
@@ -27534,6 +27566,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-11T22:56:25.670150+00:00"
+  },
+  {
+    "id": 4409,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage 1996 Carhartt JQ2246 Santa Fe Jacket Mens Large Burgundy Wine Tan Collar",
+    "price": 376.82,
+    "url": "https://www.ebay.com/itm/377671645824",
+    "photo": "https://i.ebayimg.com/images/g/PDMAAeSw6V5rBJJK/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T02:01:53.551357+00:00"
   },
   {
     "id": 1752,
@@ -43102,6 +43150,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:53:04.162917+00:00"
+  },
+  {
+    "id": 4408,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Carhartt Men’s Burgundy Canvas Cotton Lined Full Zip Work Jacket L 44 J43BRG",
+    "price": 800.0,
+    "url": "https://www.ebay.com/itm/860216842963",
+    "photo": "https://i.ebayimg.com/images/g/KDEAAeSwvSZrGKfy/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T02:01:53.541332+00:00"
   },
   {
     "id": 4066,
