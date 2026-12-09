@@ -32992,6 +32992,22 @@
     "created_at": "2026-11-10T04:54:56.973529+00:00"
   },
   {
+    "id": 4444,
+    "query": "j43 onyx",
+    "source": "ebay",
+    "title": "Vintage Carhartt Quilted Hooded Active Jacket “Onyx Black” J06 ONX Men’s XL",
+    "price": 379.99,
+    "url": "https://www.ebay.com/itm/327499468952",
+    "photo": "https://i.ebayimg.com/images/g/rkEAAeSwpJBrGORb/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T08:02:00.880181+00:00"
+  },
+  {
     "id": 3354,
     "query": "j43 onyx",
     "source": "grailed",
