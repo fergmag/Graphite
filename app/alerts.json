@@ -6880,6 +6880,22 @@
     "created_at": "2026-11-11T22:55:12.832425+00:00"
   },
   {
+    "id": 4391,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Vintage Carhartt J97 CRI Carhartt Detroit Jacket Crimson Workwear",
+    "price": 135.0,
+    "url": "https://www.etsy.com/listing/4635589940/vintage-carhartt-j97-cri-carhartt",
+    "photo": "https://i.etsystatic.com/69537203/r/il/407dc0/9054123267/il_570xN.9054123267_f1fg.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T01:59:42.689630+00:00"
+  },
+  {
     "id": 4303,
     "query": "js1235",
     "source": "ebay",
@@ -11246,6 +11262,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-13T10:57:49.382902+00:00"
+  },
+  {
+    "id": 4390,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Vintage Carhartt J97 Detroit Jacket Faded Sandstone Duck Canvas Corduroy Collar Quilted Lined Cropped Workwear Bomber Coat Y2K",
+    "price": 179.99,
+    "url": "https://www.etsy.com/listing/4634823252/carhartt-detroit-reworked-jacket-men",
+    "photo": "https://i.etsystatic.com/60092298/r/il/708e89/9048401285/il_570xN.9048401285_4acz.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T01:59:42.590129+00:00"
   },
   {
     "id": 4147,
