@@ -36944,6 +36944,22 @@
     "created_at": "2026-11-17T16:57:20.669633+00:00"
   },
   {
+    "id": 4451,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Vtg 90s Carhartt Jacket Detroit J76 CMT Large Made In USA Blanket Lined XL Reg",
+    "price": 349.0,
+    "url": "https://www.ebay.com/itm/137995077237",
+    "photo": "https://i.ebayimg.com/images/g/2~0AAeSwtoxrF2dq/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T08:03:05.367764+00:00"
+  },
+  {
     "id": 2403,
     "query": "j97 petrol",
     "source": "ebay",
@@ -41374,6 +41390,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-13T10:58:40.471073+00:00"
+  },
+  {
+    "id": 4450,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Mens XL Cement Blanket Lined Workwear J76 CMT USA VTG",
+    "price": 600.0,
+    "url": "https://www.ebay.com/itm/206757116945",
+    "photo": "https://i.ebayimg.com/images/g/VFgAAeSwlZtq3oXT/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-09T08:03:05.357296+00:00"
   },
   {
     "id": 3938,
