@@ -18128,6 +18128,22 @@
     "created_at": "2026-11-21T04:55:43.877483+00:00"
   },
   {
+    "id": 4567,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Carhartt JQ185 Men's Black Canvas size M Workwear Jacket Full Zip Lined Size 44",
+    "price": 249.99,
+    "url": "https://www.ebay.com/itm/800874227187",
+    "photo": "https://i.ebayimg.com/images/g/oIwAAeSwOFZq6rUn/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T02:03:08.390190+00:00"
+  },
+  {
     "id": 4460,
     "query": "j97 moss",
     "source": "etsy",
@@ -46030,6 +46046,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:56:20.276990+00:00"
+  },
+  {
+    "id": 4566,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "CarHartt Detroit Jacket J76CMT XL Gray",
+    "price": 1144.0,
+    "url": "https://www.ebay.com/itm/880186870877",
+    "photo": "https://i.ebayimg.com/images/g/8WEAAeSwlCxrFsFP/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T02:03:08.380216+00:00"
   },
   {
     "id": 2961,
