@@ -3712,6 +3712,22 @@
     "created_at": "2026-11-12T04:54:59.069052+00:00"
   },
   {
+    "id": 4721,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit J01 Men's XL Green Canvas Quilted Lined Zip Work Jacket",
+    "price": 97.13,
+    "url": "https://www.ebay.com/itm/940128260282",
+    "photo": "https://i.ebayimg.com/images/g/LiYAAeSwLjJrCjmq/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T14:02:28.384944+00:00"
+  },
+  {
     "id": 4167,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -5182,6 +5198,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-01T01:59:35.884093+00:00"
+  },
+  {
+    "id": 4720,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Detroit Workwear Canvas Carhartt like Men’s XL red wine jacket",
+    "price": 110.0,
+    "url": "https://www.ebay.com/itm/227654724497",
+    "photo": "https://i.ebayimg.com/images/g/1iAAAeSwcQBrGb~i/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T14:02:28.080785+00:00"
   },
   {
     "id": 4553,
@@ -24510,6 +24542,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-10T22:55:52.877928+00:00"
+  },
+  {
+    "id": 4722,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt J97HTG Green Canvas Lined Zip Work Jacket Point Collar Men’s M",
+    "price": 314.0,
+    "url": "https://www.ebay.com/itm/287789839910",
+    "photo": "https://i.ebayimg.com/images/g/SpcAAeSwFAxrGcaR/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T14:02:28.481608+00:00"
   },
   {
     "id": 4538,
