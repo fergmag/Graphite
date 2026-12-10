@@ -12032,6 +12032,22 @@
     "created_at": "2026-12-01T01:58:54.481992+00:00"
   },
   {
+    "id": 4568,
+    "query": "jb0817",
+    "source": "ebay",
+    "title": "Carhartt blue active hooded work wear jacket",
+    "price": 184.98000000000002,
+    "url": "https://www.ebay.com/itm/407423499625",
+    "photo": "https://i.ebayimg.com/images/g/Vh4AAeSw5shrGi6t/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T07:56:43.235102+00:00"
+  },
+  {
     "id": 710,
     "query": "j76 cement",
     "source": "ebay",
