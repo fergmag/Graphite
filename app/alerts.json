@@ -29216,6 +29216,22 @@
     "created_at": "2026-12-10T02:01:08.192171+00:00"
   },
   {
+    "id": 4718,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Carhartt J14 BLK black Santa Fe work wear jacket",
+    "price": 314.98,
+    "url": "https://www.ebay.com/itm/407406175669",
+    "photo": "https://i.ebayimg.com/images/g/lqAAAeSw-ONrEK0F/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T14:01:44.887760+00:00"
+  },
+  {
     "id": 3994,
     "query": "j97 petrol",
     "source": "ebay",
