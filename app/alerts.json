@@ -432,6 +432,22 @@
     "created_at": "2026-12-01T02:00:33.705674+00:00"
   },
   {
+    "id": 4733,
+    "query": "ju1005",
+    "source": "ebay",
+    "title": "Carhartt Men's C003 Loose Fit Duck Insulated Traditional Coat Brown Size M",
+    "price": 54.95,
+    "url": "https://www.ebay.com/itm/267868938621",
+    "photo": "https://i.ebayimg.com/images/g/l6kAAeSwNr5rEIUk/s-l225.jpg",
+    "casp": 1500.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T19:59:20.647805+00:00"
+  },
+  {
     "id": 3791,
     "query": "jb0866",
     "source": "ebay",
