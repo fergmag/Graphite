@@ -24720,6 +24720,22 @@
     "created_at": "2026-12-01T01:59:35.781247+00:00"
   },
   {
+    "id": 4557,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage 90s J43HTG Carhartt Detroit Jacket Hunter Green Colorway",
+    "price": 413.37,
+    "url": "https://www.ebay.com/itm/920123473191",
+    "photo": "https://i.ebayimg.com/images/g/RIQAAeSw9aVq8k2h/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T02:02:19.979132+00:00"
+  },
+  {
     "id": 3166,
     "query": "j97 crimson",
     "source": "ebay",
@@ -28126,6 +28142,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-10T04:56:30.881969+00:00"
+  },
+  {
+    "id": 4558,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage Carhartt J06 HTG Hooded Jacket Large Hunter Green USA Made Distressed ",
+    "price": 364.94,
+    "url": "https://www.ebay.com/itm/287790159261",
+    "photo": "https://i.ebayimg.com/images/g/l7MAAeSwFAxrGfxg/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T02:02:19.987959+00:00"
   },
   {
     "id": 3740,
@@ -42944,6 +42976,22 @@
     "created_at": "2026-12-06T02:03:03.382873+00:00"
   },
   {
+    "id": 4559,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage 90s J43 HTG CARHARTT Detroit Workwear Jacket XL Hunter Green",
+    "price": 675.0,
+    "url": "https://www.ebay.com/itm/920120927659",
+    "photo": "https://i.ebayimg.com/images/g/2XUAAeSwaTdq8Zcl/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T02:02:20.185668+00:00"
+  },
+  {
     "id": 4192,
     "query": "j97 moss",
     "source": "ebay",
@@ -44368,6 +44416,22 @@
     "created_at": "2026-11-24T04:58:37.857253+00:00"
   },
   {
+    "id": 4560,
+    "query": "j43 hunter green",
+    "source": "etsy",
+    "title": "Vintage RARE Carhartt J43 HTG Hunter Green Tall Detroit Jacket Workwear 2XL Men",
+    "price": 830.0,
+    "url": "https://www.etsy.com/listing/4636558007/vintage-rare-carhartt-j43-htg-hunter",
+    "photo": "https://i.etsystatic.com/22109973/r/il/c1cc11/9013158208/il_570xN.9013158208_3wb2.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T02:02:20.380278+00:00"
+  },
+  {
     "id": 2856,
     "query": "j97 petrol",
     "source": "ebay",
@@ -44670,6 +44734,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:53:18.147285+00:00"
+  },
+  {
+    "id": 4561,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt Detroit J43HTG Vintage 90s Green Canvas Lined Zip Work Jacket Mens XL",
+    "price": 900.0,
+    "url": "https://www.ebay.com/itm/860128493844",
+    "photo": "https://i.ebayimg.com/images/g/7CMAAeSwdV1q8gPk/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T02:02:20.684687+00:00"
   },
   {
     "id": 4228,
