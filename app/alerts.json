@@ -7440,6 +7440,22 @@
     "created_at": "2026-11-21T04:53:33.007984+00:00"
   },
   {
+    "id": 4743,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt Jacket Mens Medium Timber Brown J102TMB Y2K",
+    "price": 130.0,
+    "url": "https://www.ebay.com/itm/227656036515",
+    "photo": "https://i.ebayimg.com/images/g/fkAAAeSw9w9rGtdU/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T20:01:29.473844+00:00"
+  },
+  {
     "id": 4233,
     "query": "j76 cement",
     "source": "ebay",
@@ -30718,6 +30734,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:57:23.173161+00:00"
+  },
+  {
+    "id": 4744,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Brown Detroit Jacket J01 size 48 Reg. 09/2008 Pristine Condition",
+    "price": 397.55,
+    "url": "https://www.ebay.com/itm/237240027270",
+    "photo": "https://i.ebayimg.com/images/g/mIAAAeSwmaVrGrR6/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T20:01:29.490396+00:00"
   },
   {
     "id": 4739,
