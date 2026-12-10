@@ -1728,6 +1728,22 @@
     "created_at": "2026-12-04T19:57:03.680475+00:00"
   },
   {
+    "id": 4635,
+    "query": "jb0817",
+    "source": "ebay",
+    "title": "Vintage Carhartt J03 BRN Active Jacket Thermal Lined Sun Faded Distressed USA XL",
+    "price": 79.0,
+    "url": "https://www.ebay.com/itm/287769665635",
+    "photo": "https://i.ebayimg.com/images/g/IB4AAeSwIFxrDYrD/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T13:56:43.885870+00:00"
+  },
+  {
     "id": 4383,
     "query": "jb0866",
     "source": "ebay",
@@ -3422,6 +3438,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-08T01:58:46.192352+00:00"
+  },
+  {
+    "id": 4634,
+    "query": "jb0817",
+    "source": "ebay",
+    "title": "Vintage Carhartt Jacket Mens XL Brown J03 Made USA Thermal Duck Canvas Workwear",
+    "price": 95.0,
+    "url": "https://www.ebay.com/itm/800180014919",
+    "photo": "https://i.ebayimg.com/images/g/U84AAeSwXQNqLxVR/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T13:56:43.877107+00:00"
   },
   {
     "id": 4574,
@@ -7534,6 +7566,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-04T19:57:03.382309+00:00"
+  },
+  {
+    "id": 4633,
+    "query": "jb0817",
+    "source": "ebay",
+    "title": "Carhartt Jacket Men XL Brown Excellent Sherpa Lined Hooded Canvas FRS003 2013",
+    "price": 138.0,
+    "url": "https://www.ebay.com/itm/860188895883",
+    "photo": "https://i.ebayimg.com/images/g/NOsAAeSw~9lrDOSV/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-10T13:56:43.542366+00:00"
   },
   {
     "id": 3718,
