@@ -29328,6 +29328,22 @@
     "created_at": "2026-12-05T14:02:14.686126+00:00"
   },
   {
+    "id": 4901,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "carhartt detroit jacket j97 large",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/307326970640",
+    "photo": "https://i.ebayimg.com/images/g/tI8AAeSwvh9rGbw2/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T14:01:13.181430+00:00"
+  },
+  {
     "id": 4781,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -29694,6 +29710,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T22:57:14.479067+00:00"
+  },
+  {
+    "id": 4900,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J22 Faded Petrol Gray Arctic Jacket Size Large Regular",
+    "price": 271.2,
+    "url": "https://www.ebay.com/itm/206640299227",
+    "photo": "https://i.ebayimg.com/images/g/H68AAeSw8MFqtWvX/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T14:01:13.079192+00:00"
   },
   {
     "id": 4082,
@@ -41056,6 +41088,22 @@
     "created_at": "2026-12-09T19:59:17.410250+00:00"
   },
   {
+    "id": 4902,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage Y2K Carhartt Detroit Canvas Blanket Lined Jacket Men’s XL J97 PTL Blue ",
+    "price": 315.0,
+    "url": "https://www.ebay.com/itm/318942777612",
+    "photo": "https://i.ebayimg.com/images/g/kQEAAeSwcWhqvmqT/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T14:01:13.489683+00:00"
+  },
+  {
     "id": 4683,
     "query": "j110 darkstone",
     "source": "etsy",
@@ -43854,6 +43902,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-02T02:00:08.379369+00:00"
+  },
+  {
+    "id": 4899,
+    "query": "j97 petrol",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Mens 2XL Tall Detroit J97 PTL USA Faded Blue Workwear",
+    "price": 485.0,
+    "url": "https://www.grailed.com/listings/114955227",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/03ef422420f5481ebaa56057fa0f3a81",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T14:01:12.577760+00:00"
   },
   {
     "id": 3650,
