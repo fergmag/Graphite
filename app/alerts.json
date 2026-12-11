@@ -7376,6 +7376,22 @@
     "created_at": "2026-11-17T04:57:04.689625+00:00"
   },
   {
+    "id": 4912,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 MDT Navy Duck Canvas Lined Hooded Full Zip Work Jacket Men’s L",
+    "price": 129.99,
+    "url": "https://www.ebay.com/itm/840210596612",
+    "photo": "https://i.ebayimg.com/images/g/tCMAAeSwJgFrG0in/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T19:58:51.080426+00:00"
+  },
+  {
     "id": 4910,
     "query": "j65 blue",
     "source": "ebay",
