@@ -1216,6 +1216,22 @@
     "created_at": "2026-11-12T22:53:16.963451+00:00"
   },
   {
+    "id": 4887,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 Brown Duck Canvas Hooded Quilted Lined Full Zip Jacket Men's XL",
+    "price": 70.0,
+    "url": "https://www.ebay.com/itm/366845750326",
+    "photo": "https://i.ebayimg.com/images/g/5WkAAeSwGRlrCzqE/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T13:58:51.493621+00:00"
+  },
+  {
     "id": 4466,
     "query": "js1237",
     "source": "ebay",
@@ -5358,6 +5374,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-08T19:59:00.304172+00:00"
+  },
+  {
+    "id": 4886,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Jacket Mens M Tall Black J140 Firm Duck Flannel Lined Hooded OJ0140-M",
+    "price": 109.99,
+    "url": "https://www.ebay.com/itm/407400749519",
+    "photo": "https://i.ebayimg.com/images/g/hKAAAeSwCARrDh3r/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T13:58:51.477273+00:00"
   },
   {
     "id": 4473,
@@ -25840,6 +25872,22 @@
     "created_at": "2026-12-09T07:59:38.883728+00:00"
   },
   {
+    "id": 4888,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vtg Carhartt J130 CLY Quilted Lined Sandstone Active Jacket Clay Red Medium",
+    "price": 315.0,
+    "url": "https://www.ebay.com/itm/377721770050",
+    "photo": "https://i.ebayimg.com/images/g/9jgAAeSw0MNrGvZ-/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T13:58:51.684003+00:00"
+  },
+  {
     "id": 4865,
     "query": "j97 crimson",
     "source": "ebay",
@@ -28718,6 +28766,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-01T01:58:44.578166+00:00"
+  },
+  {
+    "id": 4889,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Mens Hooded Jacket Sz XL Mushroom Workwear Quilted Lined J130 DES",
+    "price": 213.98000000000002,
+    "url": "https://www.ebay.com/itm/900155768053",
+    "photo": "https://i.ebayimg.com/images/g/JdwAAeSwLmdrEJzj/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T13:58:51.789352+00:00"
   },
   {
     "id": 4300,
