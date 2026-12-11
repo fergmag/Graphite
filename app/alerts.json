@@ -17648,6 +17648,22 @@
     "created_at": "2026-11-14T22:56:46.833891+00:00"
   },
   {
+    "id": 4866,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 Detroit Jacket Men's L Wash Black Canvas Workwear",
+    "price": 220.0,
+    "url": "https://www.ebay.com/itm/168919344370",
+    "photo": "https://i.ebayimg.com/images/g/sQUAAeSwXf9rG3Ka/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T08:00:20.189887+00:00"
+  },
+  {
     "id": 4165,
     "query": "j65 brick",
     "source": "ebay",
@@ -31376,6 +31392,22 @@
     "created_at": "2026-11-15T04:56:19.208841+00:00"
   },
   {
+    "id": 4868,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vtg 2005 Carhartt J97 MOS Green Blanket Lined Detroit Jacket  Alaska Oil Driller",
+    "price": 395.0,
+    "url": "https://www.ebay.com/itm/117247481049",
+    "photo": "https://i.ebayimg.com/images/g/-3YAAeSwtZFqLerm/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T08:00:21.091837+00:00"
+  },
+  {
     "id": 1757,
     "query": "j97 timber",
     "source": "etsy",
@@ -40926,6 +40958,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T04:57:04.680816+00:00"
+  },
+  {
+    "id": 4867,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket Moss Green J97 MOS Blanket Lined Coat Mens XL",
+    "price": 349.99,
+    "url": "https://www.ebay.com/itm/840210772826",
+    "photo": "https://i.ebayimg.com/images/g/pqMAAeSwJF9rG13i/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T08:00:20.876622+00:00"
   },
   {
     "id": 4603,
