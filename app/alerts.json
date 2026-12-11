@@ -8400,6 +8400,22 @@
     "created_at": "2026-11-16T04:58:51.697769+00:00"
   },
   {
+    "id": 4801,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Vtg 90s Carhartt Detroit Jacket 6BLJ Blanket Lined Size 46 XL Thrashed USA 1994",
+    "price": 145.0,
+    "url": "https://www.ebay.com/itm/940004311060",
+    "photo": "https://i.ebayimg.com/images/g/ziIAAeSwCFxqwWnY/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T02:03:01.685855+00:00"
+  },
+  {
     "id": 4799,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -24990,6 +25006,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-11T01:59:41.977852+00:00"
+  },
+  {
+    "id": 4800,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "VTG Carhartt Jacket J14 MOS Santa Fe Bomber Moss Green Size M Made in USA",
+    "price": 319.99,
+    "url": "https://www.ebay.com/itm/840198428036",
+    "photo": "https://i.ebayimg.com/images/g/plEAAeSwXVNrFgO~/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T02:03:01.578600+00:00"
   },
   {
     "id": 1434,
