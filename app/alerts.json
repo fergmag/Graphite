@@ -17808,6 +17808,22 @@
     "created_at": "2026-11-12T16:59:19.470258+00:00"
   },
   {
+    "id": 4870,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Carhartt J01 BRN Detroit Jacket Size 40",
+    "price": 221.0,
+    "url": "https://www.ebay.com/itm/198860871692",
+    "photo": "https://i.ebayimg.com/images/g/dAkAAeSwC~xrG4ew/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T08:00:43.277393+00:00"
+  },
+  {
     "id": 4864,
     "query": "j97 crimson",
     "source": "ebay",
@@ -49182,6 +49198,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T22:56:28.877706+00:00"
+  },
+  {
+    "id": 4869,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt j43 brg sandstone Detroit jacket in burgundy size Large",
+    "price": 1000.0,
+    "url": "https://www.ebay.com/itm/286754061692",
+    "photo": "https://i.ebayimg.com/images/g/RkMAAeSwTPholU6~/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T08:00:42.885374+00:00"
   },
   {
     "id": 4464,
