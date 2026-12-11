@@ -1152,6 +1152,22 @@
     "created_at": "2026-12-02T01:57:29.179597+00:00"
   },
   {
+    "id": 4930,
+    "query": "jb1236",
+    "source": "ebay",
+    "title": "Carhartt Jacket Mens XL Black Thermal-Lined Duck Active Loose Fit Work LOGO NEW",
+    "price": 69.78999999999999,
+    "url": "https://www.ebay.com/itm/397888082408",
+    "photo": "https://i.ebayimg.com/images/g/bB4AAeSwkuZp8Id0/s-l225.jpg",
+    "casp": 1000.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-11T20:02:33.550734+00:00"
+  },
+  {
     "id": 4265,
     "query": "js1237",
     "source": "ebay",
