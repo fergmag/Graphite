@@ -4400,6 +4400,22 @@
     "created_at": "2026-12-12T01:39:25.969693+00:00"
   },
   {
+    "id": 4038,
+    "query": "jb1236",
+    "source": "ebay",
+    "title": "Carhartt Mens Navy Blue Duck Canvas Quilted Flannel Lined Active Jacket Large L",
+    "price": 117.32,
+    "url": "https://www.ebay.com/itm/327467704013",
+    "photo": "https://i.ebayimg.com/images/g/MGgAAeSwollqsIsJ/s-l225.jpg",
+    "casp": 1000.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T07:43:32.221622+00:00"
+  },
+  {
     "id": 3176,
     "query": "jb0866",
     "source": "ebay",
