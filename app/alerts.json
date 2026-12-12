@@ -4080,6 +4080,22 @@
     "created_at": "2026-12-12T01:40:22.601791+00:00"
   },
   {
+    "id": 4063,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 BRN Detroit Canvas Work Jacket Brown USA Size XL2XL G2U",
+    "price": 110.93,
+    "url": "https://www.ebay.com/itm/880041060897",
+    "photo": "https://i.ebayimg.com/images/g/JH8AAeSwQTtoE7F-/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T13:40:50.571671+00:00"
+  },
+  {
     "id": 3157,
     "query": "jb0866",
     "source": "ebay",
@@ -12272,6 +12288,22 @@
     "created_at": "2026-11-18T04:55:53.660168+00:00"
   },
   {
+    "id": 4061,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt Jacket Mens XL Red Hooded Workwear J04 RED Active Duck Canvas",
+    "price": 207.99,
+    "url": "https://www.ebay.com/itm/336843804306",
+    "photo": "https://i.ebayimg.com/images/g/XP8AAeSwpLlqzygP/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T13:40:50.170853+00:00"
+  },
+  {
     "id": 3815,
     "query": "j97 timber",
     "source": "ebay",
@@ -13502,6 +13534,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:01.298042+00:00"
+  },
+  {
+    "id": 4062,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt Santa Fe Jacket JQ2100 Red Quilted Lined Work Size Large",
+    "price": 223.0,
+    "url": "https://www.ebay.com/itm/227632627051",
+    "photo": "https://i.ebayimg.com/images/g/UJoAAeSwyIRqlZ-4/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T13:40:50.266225+00:00"
   },
   {
     "id": 974,
