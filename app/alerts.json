@@ -2512,6 +2512,22 @@
     "created_at": "2026-11-12T22:53:03.529661+00:00"
   },
   {
+    "id": 4031,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Washed Canvas Heavyweight Blanket Lined Winter Warm Mens",
+    "price": 90.99,
+    "url": "https://www.ebay.com/itm/206741181768",
+    "photo": "https://i.ebayimg.com/images/g/TtEAAeSw88VrD-XG/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T07:42:54.266695+00:00"
+  },
+  {
     "id": 4025,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -13054,6 +13070,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T22:56:46.833891+00:00"
+  },
+  {
+    "id": 4030,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt Men's M Burgundy Canvas Workwear Jacket Lined Button Front",
+    "price": 220.0,
+    "url": "https://www.ebay.com/itm/267869729385",
+    "photo": "https://i.ebayimg.com/images/g/YVcAAeSwbRdrG9Ez/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T07:42:54.252394+00:00"
   },
   {
     "id": 3791,
