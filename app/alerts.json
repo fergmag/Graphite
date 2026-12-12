@@ -784,6 +784,22 @@
     "created_at": "2026-12-12T01:39:06.290998+00:00"
   },
   {
+    "id": 3429,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 Black Hooded Active Jacket XL Regular Quilted Lined Made in USA",
+    "price": 71.99,
+    "url": "https://www.ebay.com/itm/168887008169",
+    "photo": "https://i.ebayimg.com/images/g/TpUAAeSwf85rB1iZ/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.665021+00:00"
+  },
+  {
     "id": 3135,
     "query": "jb0817",
     "source": "ebay",
@@ -926,6 +942,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:01.240910+00:00"
+  },
+  {
+    "id": 3416,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 Gray Hooded Quilted Duck Jacket Zip Loose Fit Mens Large USA Made",
+    "price": 77.0,
+    "url": "https://www.ebay.com/itm/128234342690",
+    "photo": "https://i.ebayimg.com/images/g/yc4AAeSwDi1rE58E/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.370443+00:00"
   },
   {
     "id": 103,
@@ -1744,6 +1776,22 @@
     "created_at": "2026-11-17T10:54:52.035981+00:00"
   },
   {
+    "id": 3424,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 BLK Quilted Hooded Jacket Mens XL Reg Black Made in USA",
+    "price": 89.99,
+    "url": "https://www.ebay.com/itm/227611492723",
+    "photo": "https://i.ebayimg.com/images/g/Ka0AAeSwEQFq9gGq/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.564652+00:00"
+  },
+  {
     "id": 3356,
     "query": "js1207",
     "source": "ebay",
@@ -1806,6 +1854,54 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:54:21.805565+00:00"
+  },
+  {
+    "id": 3405,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt Active Jacket Quilt Lined Mens J130 Sandstone Hooded Work Wear",
+    "price": 90.0,
+    "url": "https://www.ebay.com/itm/880109021642",
+    "photo": "https://i.ebayimg.com/images/g/6TkAAeSwv9NpFrtO/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.202983+00:00"
+  },
+  {
+    "id": 3404,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Men's Brown J140 Firm Duck Active Jacket",
+    "price": 90.0,
+    "url": "https://www.ebay.com/itm/820406068072",
+    "photo": "https://i.ebayimg.com/images/g/qz4AAeSwYLdrCcXW/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.196665+00:00"
+  },
+  {
+    "id": 3398,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 Canvas Insulated Hooded Duck Active Jacket | Brown | Worn In Style",
+    "price": 90.0,
+    "url": "https://www.ebay.com/itm/407423507169",
+    "photo": "https://i.ebayimg.com/images/g/WmoAAeSwMzxrGjDt/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.158179+00:00"
   },
   {
     "id": 3350,
@@ -1950,6 +2046,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:58:22.276172+00:00"
+  },
+  {
+    "id": 3421,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Faded Carhartt J140 Duck Canvas Active Jacket Men's Large Quilted Made in USA",
+    "price": 94.0,
+    "url": "https://www.ebay.com/itm/206764152943",
+    "photo": "https://i.ebayimg.com/images/g/qyEAAeSwmDdrHJxo/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.476394+00:00"
+  },
+  {
+    "id": 3428,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 Brown Duck Active Jacket Mens XL Made in USA Quilted Lined Hooded",
+    "price": 94.99,
+    "url": "https://www.ebay.com/itm/307282553288",
+    "photo": "https://i.ebayimg.com/images/g/mz4AAeSwcM9qBhBv/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.657157+00:00"
   },
   {
     "id": 3190,
@@ -2158,6 +2286,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:00.163132+00:00"
+  },
+  {
+    "id": 3400,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 Brn Duck Jacket Hooded Canvas Sz L. Guilford CT, Ye Old Stonehouse",
+    "price": 99.99,
+    "url": "https://www.ebay.com/itm/257847415296",
+    "photo": "https://i.ebayimg.com/images/g/qscAAeSwKkpq9HxH/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.170820+00:00"
   },
   {
     "id": 3386,
@@ -2656,6 +2800,22 @@
     "created_at": "2026-12-12T01:38:00.026246+00:00"
   },
   {
+    "id": 3407,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Sandstone Active Jacket Quilt Lined Mens XL J140 BRN Brown NWT",
+    "price": 103.55,
+    "url": "https://www.ebay.com/itm/880173473117",
+    "photo": "https://i.ebayimg.com/images/g/cA8AAeSwgrhqwIdI/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.215505+00:00"
+  },
+  {
     "id": 3214,
     "query": "js1237",
     "source": "ebay",
@@ -2816,6 +2976,22 @@
     "created_at": "2026-11-17T16:53:34.447629+00:00"
   },
   {
+    "id": 3411,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 Active Jacket Mens L Brown USA Made Duck Quilted Hooded Loose Fit",
+    "price": 109.0,
+    "url": "https://www.ebay.com/itm/168890697335",
+    "photo": "https://i.ebayimg.com/images/g/g0sAAeSwHC1rCdaL/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.282263+00:00"
+  },
+  {
     "id": 258,
     "query": "jb0866",
     "source": "ebay",
@@ -2846,6 +3022,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-23T10:57:11.973200+00:00"
+  },
+  {
+    "id": 3403,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Jacket Mens M Tall Black J140 Firm Duck Flannel Lined Hooded OJ0140-M",
+    "price": 109.99,
+    "url": "https://www.ebay.com/itm/407400749519",
+    "photo": "https://i.ebayimg.com/images/g/hKAAAeSwCARrDh3r/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.190216+00:00"
   },
   {
     "id": 3333,
@@ -3088,6 +3280,22 @@
     "created_at": "2026-12-12T01:38:00.032486+00:00"
   },
   {
+    "id": 3406,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Sandstone Active Jacket Quilt Lined Mens XL J140 BRN Brown NWT",
+    "price": 113.05,
+    "url": "https://www.ebay.com/itm/880175106957",
+    "photo": "https://i.ebayimg.com/images/g/KicAAeSw0LNqwSf-/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.209332+00:00"
+  },
+  {
     "id": 3312,
     "query": "js1235",
     "source": "ebay",
@@ -3134,6 +3342,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-16T04:55:50.482398+00:00"
+  },
+  {
+    "id": 3408,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 BLK USA Made Hooded Jacket Black Faded Distressed Mens Medium",
+    "price": 114.99,
+    "url": "https://www.ebay.com/itm/366747911619",
+    "photo": "https://i.ebayimg.com/images/g/hYgAAeSw~rlq~wmo/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.261586+00:00"
+  },
+  {
+    "id": 3402,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 Flannel-Lined Sandstone Duck Active Jacket L",
+    "price": 115.0,
+    "url": "https://www.ebay.com/itm/377538611365",
+    "photo": "https://i.ebayimg.com/images/g/KuMAAeSwB9hquq7Z/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.183628+00:00"
   },
   {
     "id": 3388,
@@ -3230,6 +3470,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T04:53:32.381219+00:00"
+  },
+  {
+    "id": 3426,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 DNY XL Regular Quilted Hooded Loose Fit Jacket “Dark Navy”",
+    "price": 116.97999999999999,
+    "url": "https://www.ebay.com/itm/820214654187",
+    "photo": "https://i.ebayimg.com/images/g/2FEAAeSwGNRqxpcx/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.578478+00:00"
   },
   {
     "id": 3360,
@@ -4000,6 +4256,22 @@
     "created_at": "2026-12-12T01:38:55.913546+00:00"
   },
   {
+    "id": 3435,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Vintage 90s Carhartt J12DST Denim Trucker Jacket Men&#39;s Large Blue Made in USA",
+    "price": 129.0,
+    "url": "https://www.etsy.com/listing/4637110021/vintage-90s-carhartt-j12dst-denim",
+    "photo": "https://i.etsystatic.com/39055433/r/il/4b3f48/9065114013/il_570xN.9065114013_6il8.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.705474+00:00"
+  },
+  {
     "id": 354,
     "query": "j97 petrol",
     "source": "ebay",
@@ -4014,6 +4286,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T04:57:04.689625+00:00"
+  },
+  {
+    "id": 3427,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 Men's Active Duck Quilted Hooded jacket Faded BLK Size Med Adult",
+    "price": 129.99,
+    "url": "https://www.ebay.com/itm/168726366600",
+    "photo": "https://i.ebayimg.com/images/g/8doAAeSw0WBquJfW/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.589527+00:00"
   },
   {
     "id": 3253,
@@ -4144,6 +4432,22 @@
     "created_at": "2026-11-13T10:53:32.869311+00:00"
   },
   {
+    "id": 3409,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 Sandstone Active Jacket Quilted Flannel Lined Brown Medium",
+    "price": 131.98,
+    "url": "https://www.ebay.com/itm/366825691781",
+    "photo": "https://i.ebayimg.com/images/g/1BoAAeSwDTBqWRjW/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.268353+00:00"
+  },
+  {
     "id": 3323,
     "query": "js1235",
     "source": "ebay",
@@ -4190,6 +4494,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:55.882430+00:00"
+  },
+  {
+    "id": 3432,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Vintage 1990s CARHARTT J11DST Denim Jean Work JACKET Coat Size Extra Large Hipster Detroit Flannel Lined USA Made",
+    "price": 132.0,
+    "url": "https://www.etsy.com/listing/4613507775/vintage-1990s-carhartt-j11dst-denim-jean",
+    "photo": "https://i.etsystatic.com/9522940/r/il/c02eba/8875000281/il_570xN.8875000281_klbp.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.685927+00:00"
   },
   {
     "id": 368,
@@ -4510,6 +4830,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:00.081796+00:00"
+  },
+  {
+    "id": 3413,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J-130-M Black Hooded Jacket — Size L (Loose Fit) — New Condition",
+    "price": 140.0,
+    "url": "https://www.ebay.com/itm/117214918916",
+    "photo": "https://i.ebayimg.com/images/g/U18AAeSwGTpqFKtp/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.297719+00:00"
   },
   {
     "id": 3258,
@@ -5056,6 +5392,22 @@
     "created_at": "2026-11-17T22:56:28.992604+00:00"
   },
   {
+    "id": 3401,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Sandstone Active Jacket Quilt Lined Mens Large J130 MUS Mushroom Brown",
+    "price": 149.0,
+    "url": "https://www.ebay.com/itm/880111033181",
+    "photo": "https://i.ebayimg.com/images/g/mh4AAeSw76Rq9pOt/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.177301+00:00"
+  },
+  {
     "id": 3389,
     "query": "js1207",
     "source": "ebay",
@@ -5360,6 +5712,22 @@
     "created_at": "2026-11-14T16:58:37.979457+00:00"
   },
   {
+    "id": 3410,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "NWT Carhartt J140 OJ0140-M Firm Duck Flannel Lined Active Jacket Black Men’s L",
+    "price": 149.99,
+    "url": "https://www.ebay.com/itm/377542530214",
+    "photo": "https://i.ebayimg.com/images/g/h6EAAeSwOJ1qwd7-/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.275027+00:00"
+  },
+  {
     "id": 3247,
     "query": "js1237",
     "source": "ebay",
@@ -5470,6 +5838,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-13T04:54:55.655302+00:00"
+  },
+  {
+    "id": 3415,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "90s Beautiful Faded J140 Sandstone Active Carhartt Jacket",
+    "price": 150.0,
+    "url": "https://www.ebay.com/itm/377555738870",
+    "photo": "https://i.ebayimg.com/images/g/yVMAAeSwE69qyDz3/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.363983+00:00"
   },
   {
     "id": 3391,
@@ -5870,6 +6254,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:01.286672+00:00"
+  },
+  {
+    "id": 3417,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "2006 J140 Black Green Faded Mens Carhartt Jacket With Hood Size X-Large XL",
+    "price": 155.0,
+    "url": "https://www.ebay.com/itm/336406187546",
+    "photo": "https://i.ebayimg.com/images/g/4ikAAeSwqxhpdpkV/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.377122+00:00"
   },
   {
     "id": 528,
@@ -6400,6 +6800,22 @@
     "created_at": "2026-11-15T22:57:15.685430+00:00"
   },
   {
+    "id": 3422,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Quilted Hooded Active Jacket Dark Navy J140 DNY Men’s Large Faded",
+    "price": 169.86,
+    "url": "https://www.ebay.com/itm/327405616721",
+    "photo": "https://i.ebayimg.com/images/g/wDUAAeSwSg5q0EUF/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.483225+00:00"
+  },
+  {
     "id": 589,
     "query": "j76 moss",
     "source": "ebay",
@@ -6478,6 +6894,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:53:31.644579+00:00"
+  },
+  {
+    "id": 3412,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140-BLK Hooded Men's Jacket Size M (Loose Fit)",
+    "price": 169.99,
+    "url": "https://www.ebay.com/itm/206735293575",
+    "photo": "https://i.ebayimg.com/images/g/PgEAAeSwNJ9rDIh6/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.290578+00:00"
   },
   {
     "id": 597,
@@ -7550,6 +7982,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T22:56:42.571804+00:00"
+  },
+  {
+    "id": 3423,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Quilted Active Jacket Black J140 BLK Men’s Medium Regular USA Made",
+    "price": 189.49,
+    "url": "https://www.ebay.com/itm/206657361285",
+    "photo": "https://i.ebayimg.com/images/g/yLEAAeSwnTpquSvQ/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.491924+00:00"
   },
   {
     "id": 3322,
@@ -10384,6 +10832,38 @@
     "created_at": "2026-11-15T04:54:50.812106+00:00"
   },
   {
+    "id": 3425,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Active Jacket Quilt Lined Mens Small J140 BLK Black NWT NOS",
+    "price": 229.0,
+    "url": "https://www.ebay.com/itm/880121604627",
+    "photo": "https://i.ebayimg.com/images/g/CxoAAeSwXwlqqf4r/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.571490+00:00"
+  },
+  {
+    "id": 3399,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "NWT-Carhartt Washed Duck Active Jacket J130-M, -DARK CEDAR- *Discontinued Color*",
+    "price": 229.0,
+    "url": "https://www.ebay.com/itm/860206910374",
+    "photo": "https://i.ebayimg.com/images/g/VZQAAeSwSbxrFFLC/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.164595+00:00"
+  },
+  {
     "id": 1010,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -11006,6 +11486,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:54:50.805901+00:00"
+  },
+  {
+    "id": 3397,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 BLK black hooded work wear jacket",
+    "price": 244.98000000000002,
+    "url": "https://www.ebay.com/itm/407347959359",
+    "photo": "https://i.ebayimg.com/images/g/FdAAAeSw6A1q7-LR/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.151124+00:00"
   },
   {
     "id": 1086,
@@ -12400,6 +12896,22 @@
     "created_at": "2026-11-17T10:58:49.824358+00:00"
   },
   {
+    "id": 3430,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt Quilted Hooded Active Jacket “Dark Navy” J140 DNY Men’s Medium",
+    "price": 269.99,
+    "url": "https://www.ebay.com/itm/327449144571",
+    "photo": "https://i.ebayimg.com/images/g/Q4kAAeSwsYZq8tYM/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.672272+00:00"
+  },
+  {
     "id": 1252,
     "query": "j65 blue",
     "source": "ebay",
@@ -12446,6 +12958,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-16T10:58:37.783413+00:00"
+  },
+  {
+    "id": 3414,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Sandstone Quilted Hooded Active Jacket “Brown” J130 BRN Men’s Medium",
+    "price": 270.0,
+    "url": "https://www.ebay.com/itm/267569413002",
+    "photo": "https://i.ebayimg.com/images/g/RusAAeSwZfBphmjJ/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.357685+00:00"
   },
   {
     "id": 1257,
@@ -13376,6 +13904,22 @@
     "created_at": "2026-11-13T16:56:30.481924+00:00"
   },
   {
+    "id": 3431,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt J130 DTL Hooded Active Jacket 90s Workwear Dark Teal Size L",
+    "price": 296.99,
+    "url": "https://www.ebay.com/itm/307034799885",
+    "photo": "https://i.ebayimg.com/images/g/20QAAeSw08BqQ99G/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.679103+00:00"
+  },
+  {
     "id": 3154,
     "query": "jb0866",
     "source": "ebay",
@@ -13550,6 +14094,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T16:58:28.779971+00:00"
+  },
+  {
+    "id": 3434,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Vintage Carhartt J08-DST Blanket Lined Denim Jacket ASAP ROCKY Grunge",
+    "price": 300.0,
+    "url": "https://www.etsy.com/listing/4627253619/vintage-carhartt-j08-dst-blanket-lined",
+    "photo": "https://i.etsystatic.com/15856693/r/il/d40832/8988346635/il_570xN.8988346635_mu2c.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.699176+00:00"
   },
   {
     "id": 1368,
@@ -18208,6 +18768,22 @@
     "created_at": "2026-11-15T04:56:19.161809+00:00"
   },
   {
+    "id": 3433,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Carhartt J08DST Denim Active Jacket Men&#39;s L Tall Blue Cotton USA Blanket Lined",
+    "price": 429.99,
+    "url": "https://www.etsy.com/listing/4610899174/carhartt-j08dst-denim-active-jacket-mens",
+    "photo": "https://i.etsystatic.com/11269086/r/il/7e6909/8853515443/il_570xN.8853515443_ba0u.jpg",
+    "casp": 800.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.692761+00:00"
+  },
+  {
     "id": 3271,
     "query": "js1236",
     "source": "ebay",
@@ -20816,6 +21392,22 @@
     "created_at": "2026-11-22T10:57:05.173177+00:00"
   },
   {
+    "id": 3436,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Vintage Carhartt J139 DST Denim Jacket Mens 2XL Blue Blanket Lined ASAP Rocky",
+    "price": 249.99,
+    "url": "https://www.etsy.com/listing/4634046519/vintage-carhartt-j139-dst-denim-jacket",
+    "photo": "https://i.etsystatic.com/69491653/r/il/ce8ae7/8994711324/il_570xN.8994711324_sniz.jpg",
+    "casp": 800.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.757673+00:00"
+  },
+  {
     "id": 2315,
     "query": "j97 petrol",
     "source": "ebay",
@@ -21294,6 +21886,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:57:38.494700+00:00"
+  },
+  {
+    "id": 3418,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Vintage 1990s Carhartt J08 DST Darkstone Denim Active Jacket Blanket Lined Hooded Mens 2XL Tall",
+    "price": 315.0,
+    "url": "https://www.etsy.com/listing/4636810628/vintage-1990s-carhartt-j08-dst-darkstone",
+    "photo": "https://i.etsystatic.com/62954719/r/il/728146/9062805925/il_570xN.9062805925_a02n.jpg",
+    "casp": 800.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.383894+00:00"
   },
   {
     "id": 2386,
@@ -25184,6 +25792,22 @@
     "created_at": "2026-11-14T22:57:17.775295+00:00"
   },
   {
+    "id": 3419,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "RARE VINTAGE Carhartt J110 DST Detroit Jacket Size L/XL Harley Patch On Back",
+    "price": 840.0,
+    "url": "https://www.ebay.com/itm/227653453694",
+    "photo": "https://i.ebayimg.com/images/g/G7oAAeSwB1ZrGL5~/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.394556+00:00"
+  },
+  {
     "id": 2858,
     "query": "j97 petrol",
     "source": "ebay",
@@ -25278,6 +25902,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:33.953476+00:00"
+  },
+  {
+    "id": 3420,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "RARE GRAIL Vtg 2000 Carhartt Denim Detroit Blue Jacket XL J110DST Made in USA ",
+    "price": 865.0,
+    "url": "https://www.ebay.com/itm/267600484443",
+    "photo": "https://i.ebayimg.com/images/g/-FMAAeSwAHNpsM6Y/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.465536+00:00"
   },
   {
     "id": 2871,
@@ -25870,6 +26510,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:54:50.749066+00:00"
+  },
+  {
+    "id": 3396,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J110 DST Darkstone Denim Detroit Jacket Vintage Large USA ",
+    "price": 1013.89,
+    "url": "https://www.ebay.com/itm/137982193017",
+    "photo": "https://i.ebayimg.com/images/g/ywIAAeSwqeNrEHRU/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:40:02.143522+00:00"
   },
   {
     "id": 2953,
