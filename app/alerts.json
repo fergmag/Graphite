@@ -15664,6 +15664,22 @@
     "created_at": "2026-11-20T10:57:07.969792+00:00"
   },
   {
+    "id": 3395,
+    "query": "jr0115",
+    "source": "ebay",
+    "title": "Brown Carhartt Cotton Polyester",
+    "price": 258.0,
+    "url": "https://www.ebay.com/itm/168901834423",
+    "photo": "https://i.ebayimg.com/images/g/ix0AAeSwfLRrEQCX/s-l225.jpg",
+    "casp": 500.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:35.526870+00:00"
+  },
+  {
     "id": 3379,
     "query": "js1207",
     "source": "ebay",
@@ -22798,6 +22814,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:58:22.386066+00:00"
+  },
+  {
+    "id": 3394,
+    "query": "jr0115",
+    "source": "ebay",
+    "title": "Vintage 1995 Carhartt Aztec Jacket JR0115 Workwear Coat Southwest Rare Blue L",
+    "price": 500.0,
+    "url": "https://www.ebay.com/itm/377710200803",
+    "photo": "https://i.ebayimg.com/images/g/1O4AAeSwQ8prFdzn/s-l225.jpg",
+    "casp": 500.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:35.518857+00:00"
   },
   {
     "id": 2586,
