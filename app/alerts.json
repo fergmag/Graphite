@@ -11136,6 +11136,22 @@
     "created_at": "2026-11-13T16:56:31.171790+00:00"
   },
   {
+    "id": 4005,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Vintage Carhartt Men's Jacket With Hood In RARE green Color Size large",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/298630340865",
+    "photo": "https://i.ebayimg.com/images/g/GwcAAeSwM6BqlJtC/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T07:40:15.865044+00:00"
+  },
+  {
     "id": 3959,
     "query": "j76 moss",
     "source": "ebay",
