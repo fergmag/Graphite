@@ -496,6 +496,22 @@
     "created_at": "2026-12-12T01:42:29.699634+00:00"
   },
   {
+    "id": 4094,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt Adult's Size 3X-Large Black Canvas Warm Red Lined Coat Jacket",
+    "price": 57.09,
+    "url": "https://www.ebay.com/itm/389361027534",
+    "photo": "https://i.ebayimg.com/images/g/Or0AAeSwGE5pOcrp/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T19:40:57.557898+00:00"
+  },
+  {
     "id": 3239,
     "query": "js1237",
     "source": "ebay",
@@ -1950,6 +1966,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:35.304138+00:00"
+  },
+  {
+    "id": 4093,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt WIP Terrace Jacket Mens Medium Red Navy White Nylon Windbreaker Track",
+    "price": 84.99,
+    "url": "https://www.ebay.com/itm/820471686596",
+    "photo": "https://i.ebayimg.com/images/g/cHsAAeSwJOdrHYtA/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T19:40:57.470187+00:00"
   },
   {
     "id": 3134,
@@ -20046,6 +20078,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:43.407959+00:00"
+  },
+  {
+    "id": 4095,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt J97 BRN Detroit Jacket Blanket Size large Regular",
+    "price": 420.0,
+    "url": "https://www.ebay.com/itm/801016960345",
+    "photo": "https://i.ebayimg.com/images/g/1UwAAeSwePFq-lYA/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T19:40:57.862455+00:00"
   },
   {
     "id": 3549,
@@ -38254,6 +38302,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:43.288352+00:00"
+  },
+  {
+    "id": 4092,
+    "query": "j97 crimson",
+    "source": "grailed",
+    "title": "Vintage Carhartt Detroit Jacket J97-CRI Fadedd Crimson",
+    "price": 4300.0,
+    "url": "https://www.grailed.com/listings/114978339",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/b9dd52b3f0974e6896bc8425970b00aa",
+    "casp": 2700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T19:40:57.333562+00:00"
   },
   {
     "id": 3557,
