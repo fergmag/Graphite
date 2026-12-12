@@ -4624,6 +4624,22 @@
     "created_at": "2026-11-18T16:55:20.222175+00:00"
   },
   {
+    "id": 4048,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt J03 NVY Jacket USA Blue Navy Thermal Lined Canvas Zip Hooded Large2X L",
+    "price": 119.99,
+    "url": "https://www.ebay.com/itm/128243274098",
+    "photo": "https://i.ebayimg.com/images/g/bUsAAeSw0s1rGh9N/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T13:38:45.369677+00:00"
+  },
+  {
     "id": 300,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -9646,6 +9662,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-20T04:57:50.673221+00:00"
+  },
+  {
+    "id": 4047,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Navy Blue Carhartt Jacket Workwear",
+    "price": 183.0,
+    "url": "https://www.ebay.com/itm/168901983838",
+    "photo": "https://i.ebayimg.com/images/g/jSwAAeSw3v1rERve/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T13:38:45.357628+00:00"
   },
   {
     "id": 3463,
