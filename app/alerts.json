@@ -7072,6 +7072,22 @@
     "created_at": "2026-11-17T22:59:05.924047+00:00"
   },
   {
+    "id": 3830,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Black J97 Carhartt Detroit Work Jacket",
+    "price": 150.5,
+    "url": "https://www.ebay.com/itm/198724016908",
+    "photo": "https://i.ebayimg.com/images/g/q1AAAeSw~0pq4Qrz/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.078792+00:00"
+  },
+  {
     "id": 3497,
     "query": "jp1017",
     "source": "ebay",
@@ -10528,6 +10544,38 @@
     "created_at": "2026-11-13T16:56:31.171790+00:00"
   },
   {
+    "id": 3834,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Detroit J97 Mens  Tan Canvas Blanket Lined Zip Front Work Jacket",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/820298185456",
+    "photo": "https://i.ebayimg.com/images/g/UR8AAeSwUbtq5UjC/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.125782+00:00"
+  },
+  {
+    "id": 3828,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Detroit J97 Men’s Large Brown Canvas Zip Front Lined Jacket 42\"",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/900145760244",
+    "photo": "https://i.ebayimg.com/images/g/42AAAeSwBLVrEuKj/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.054410+00:00"
+  },
+  {
     "id": 3806,
     "query": "j97 petrol",
     "source": "etsy",
@@ -11182,6 +11230,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T04:55:53.660168+00:00"
+  },
+  {
+    "id": 3815,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt J97 BRN Brown Canvas Blanket Lined Detroit Jacket-Size Large/Distressed",
+    "price": 208.99,
+    "url": "https://www.ebay.com/itm/147723975726",
+    "photo": "https://i.ebayimg.com/images/g/PSsAAeSwzPNrFv7M/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.431690+00:00"
   },
   {
     "id": 3705,
@@ -12944,6 +13008,22 @@
     "created_at": "2026-12-12T01:41:35.274412+00:00"
   },
   {
+    "id": 3820,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt J97 Detroit Jacket Mens Large Regular (Cottonwood) Tan AUTHENTIC!",
+    "price": 235.0,
+    "url": "https://www.ebay.com/itm/206693104629",
+    "photo": "https://i.ebayimg.com/images/g/ueYAAeSwwuVq9OEE/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.691993+00:00"
+  },
+  {
     "id": 3630,
     "query": "j97 moss",
     "source": "ebay",
@@ -13806,6 +13886,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T22:58:32.270132+00:00"
+  },
+  {
+    "id": 3824,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket J97 Large",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/358748298214",
+    "photo": "https://i.ebayimg.com/images/g/QMcAAeSw0PVqRpqO/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.989136+00:00"
+  },
+  {
+    "id": 3811,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "carhartt detroit jacket j97 large",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/307326970640",
+    "photo": "https://i.ebayimg.com/images/g/tI8AAeSwvh9rGbw2/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.240531+00:00"
   },
   {
     "id": 3659,
@@ -16832,6 +16944,22 @@
     "created_at": "2026-11-14T22:55:52.576723+00:00"
   },
   {
+    "id": 3838,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "VTG Carhartt Detroit Jacket Mens 42 Black Blanket Lined Duck Canvas Made USA",
+    "price": 313.49,
+    "url": "https://www.ebay.com/itm/257879545429",
+    "photo": "https://i.ebayimg.com/images/g/~GcAAeSwPk9rDbXZ/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.180580+00:00"
+  },
+  {
     "id": 3632,
     "query": "j97 moss",
     "source": "ebay",
@@ -16846,6 +16974,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:35.074802+00:00"
+  },
+  {
+    "id": 3826,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt J97 BRN brown detroit work wear jacket",
+    "price": 314.98,
+    "url": "https://www.ebay.com/itm/407044631488",
+    "photo": "https://i.ebayimg.com/images/g/gUwAAeSwTidqRx~0/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.009814+00:00"
+  },
+  {
+    "id": 3817,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt J97 BRN brown Detroit work wear jacket",
+    "price": 314.98,
+    "url": "https://www.ebay.com/itm/407418284212",
+    "photo": "https://i.ebayimg.com/images/g/SBUAAeSwzbdrF01K/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.545364+00:00"
   },
   {
     "id": 3718,
@@ -17438,6 +17598,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T10:53:31.423207+00:00"
+  },
+  {
+    "id": 3835,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Detroit J97 Grail🔥",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/158266020458",
+    "photo": "https://i.ebayimg.com/images/g/9TQAAeSw2Ztqniga/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.146942+00:00"
   },
   {
     "id": 3697,
@@ -19776,6 +19952,22 @@
     "created_at": "2026-11-15T04:55:11.248915+00:00"
   },
   {
+    "id": 3836,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket J97 CML Blanket Lined Brown Mens Large ",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/860166474081",
+    "photo": "https://i.ebayimg.com/images/g/F6UAAeSw6OxrAmDa/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.157467+00:00"
+  },
+  {
     "id": 3531,
     "query": "j97 crimson",
     "source": "ebay",
@@ -20512,6 +20704,22 @@
     "created_at": "2026-11-17T16:57:20.387921+00:00"
   },
   {
+    "id": 3827,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Blanket Lined Mens Large J97 BRN Brown",
+    "price": 359.0,
+    "url": "https://www.ebay.com/itm/880169932933",
+    "photo": "https://i.ebayimg.com/images/g/mRwAAeSwGlVrD3cE/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.043785+00:00"
+  },
+  {
     "id": 3643,
     "query": "j97 moss",
     "source": "ebay",
@@ -20878,6 +21086,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:54:50.786337+00:00"
+  },
+  {
+    "id": 3814,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt J97 Blanket Lined Detroit Jacket",
+    "price": 450.0,
+    "url": "https://www.ebay.com/itm/960281154462",
+    "photo": "https://i.ebayimg.com/images/g/p8cAAeSweThrFa4w/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.369654+00:00"
   },
   {
     "id": 3623,
@@ -21456,6 +21680,38 @@
     "created_at": "2026-11-18T04:56:33.180930+00:00"
   },
   {
+    "id": 3842,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket J97 Interstellar Grail XL Mathew McConaughey Thrash Fade",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/358196176300",
+    "photo": "https://i.ebayimg.com/images/g/-9cAAeSw6UtphpF9/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.508213+00:00"
+  },
+  {
+    "id": 3839,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage CARHARTT J97 CML Detroit Jacket Camel Size XL",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/840125009955",
+    "photo": "https://i.ebayimg.com/images/g/5MIAAeSwuxBq90RI/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.198931+00:00"
+  },
+  {
     "id": 1851,
     "query": "j97 moss",
     "source": "ebay",
@@ -21502,6 +21758,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-24T04:59:11.973251+00:00"
+  },
+  {
+    "id": 3841,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt J97 CML Detroit Jacket Mens XL Camel Tan Distressed Thrashed Madein USA",
+    "price": 275.0,
+    "url": "https://www.ebay.com/itm/920150042207",
+    "photo": "https://i.ebayimg.com/images/g/Jq0AAeSwYaxqWU~Z/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.421875+00:00"
   },
   {
     "id": 3338,
@@ -21968,6 +22240,22 @@
     "created_at": "2026-12-12T01:42:29.000392+00:00"
   },
   {
+    "id": 3818,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 BRN Brown Detroit Blanket Lined Jacket Size L Large",
+    "price": 367.0,
+    "url": "https://www.ebay.com/itm/206735725117",
+    "photo": "https://i.ebayimg.com/images/g/57MAAeSwDJNrDM6R/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.608908+00:00"
+  },
+  {
     "id": 1921,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -21982,6 +22270,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-19T22:57:46.358051+00:00"
+  },
+  {
+    "id": 3840,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "2008 Carhartt J97 Detroit Jacket in camel color size large regular",
+    "price": 375.0,
+    "url": "https://www.ebay.com/itm/940120794007",
+    "photo": "https://i.ebayimg.com/images/g/dggAAeSw2NhrBjJA/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.277691+00:00"
   },
   {
     "id": 1922,
@@ -22142,6 +22446,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:57:38.502679+00:00"
+  },
+  {
+    "id": 3829,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Blanket Lined Mens Large J97 BRN Brown",
+    "price": 399.99,
+    "url": "https://www.ebay.com/itm/168919130420",
+    "photo": "https://i.ebayimg.com/images/g/aw4AAeSwirRrG1TE/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.068016+00:00"
   },
   {
     "id": 1942,
@@ -23696,6 +24016,22 @@
     "created_at": "2026-11-17T16:57:36.079138+00:00"
   },
   {
+    "id": 3832,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 Jacket Mens X-Large Blanket Lined Detroit Firewood?",
+    "price": 288.0,
+    "url": "https://www.ebay.com/itm/168360700548",
+    "photo": "https://i.ebayimg.com/images/g/LcgAAeSwGjRp~TD9/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.100797+00:00"
+  },
+  {
     "id": 2086,
     "query": "j97 moss",
     "source": "ebay",
@@ -23870,6 +24206,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-16T22:56:21.889585+00:00"
+  },
+  {
+    "id": 3810,
+    "query": "j97 timber",
+    "source": "grailed",
+    "title": "Carhartt Detroit Jacket J97 TMB Carhartt Jacket XL",
+    "price": 315.0,
+    "url": "https://www.grailed.com/listings/107557656",
+    "photo": "https://media-assets.grailed.com/prd/listing/45296537/0e62c493c32040519381c13339584290",
+    "casp": 700.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.172385+00:00"
   },
   {
     "id": 2112,
@@ -25536,6 +25888,22 @@
     "created_at": "2026-11-16T04:56:27.777912+00:00"
   },
   {
+    "id": 3813,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt j97 BLK 2xl/Xl with added on patch read description please .Great Condo",
+    "price": 225.0,
+    "url": "https://www.ebay.com/itm/820459719338",
+    "photo": "https://i.ebayimg.com/images/g/qtAAAeSw1ARrFHUa/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.307848+00:00"
+  },
+  {
     "id": 3767,
     "query": "j97 petrol",
     "source": "ebay",
@@ -26096,6 +26464,22 @@
     "created_at": "2026-11-23T22:57:11.171001+00:00"
   },
   {
+    "id": 3819,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97TMB Blanket Lined Detroit Jacket USA Made Workwear Timber 2X",
+    "price": 299.91,
+    "url": "https://www.ebay.com/itm/407267926642",
+    "photo": "https://i.ebayimg.com/images/g/UAUAAeSwXvtqw7GU/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.636387+00:00"
+  },
+  {
     "id": 3437,
     "query": "jq2472",
     "source": "ebay",
@@ -26640,6 +27024,22 @@
     "created_at": "2026-11-17T04:57:04.680816+00:00"
   },
   {
+    "id": 3821,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97TMB Detroit Jacket Timber Blanket Lined USA Union Made 2XL",
+    "price": 349.99,
+    "url": "https://www.ebay.com/itm/197339983412",
+    "photo": "https://i.ebayimg.com/images/g/s3oAAeSwlZpoLVnJ/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.792039+00:00"
+  },
+  {
     "id": 2405,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -26654,6 +27054,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T04:57:39.878485+00:00"
+  },
+  {
+    "id": 3812,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97TMB Detroit Jacket Timber Blanket Lined Size XXL USA made",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/287783719875",
+    "photo": "https://i.ebayimg.com/images/g/WtwAAeSwzPNrFbxl/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.261562+00:00"
   },
   {
     "id": 3593,
@@ -26958,6 +27374,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-23T04:56:24.381188+00:00"
+  },
+  {
+    "id": 3816,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 Blanket Lined Detroit Jacket Men's XL Timber Brown Union",
+    "price": 369.95,
+    "url": "https://www.ebay.com/itm/800762677995",
+    "photo": "https://i.ebayimg.com/images/g/IdAAAeSwqrZqxFxp/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.478523+00:00"
   },
   {
     "id": 3752,
@@ -27310,6 +27742,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:58:56.785860+00:00"
+  },
+  {
+    "id": 3831,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt Men's J97 Detroit Sandstone jacket Blanket Lined XL Reg Saddle Tan",
+    "price": 399.95,
+    "url": "https://www.ebay.com/itm/389156556659",
+    "photo": "https://i.ebayimg.com/images/g/vOMAAeSwCIxo~-C~/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.090966+00:00"
+  },
+  {
+    "id": 3823,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt Blanket-Lined Detroit Jacket “Timber” J97 TMB Men’s 2XL",
+    "price": 399.99,
+    "url": "https://www.ebay.com/itm/327380419807",
+    "photo": "https://i.ebayimg.com/images/g/QMsAAeSwaclqhA0Z/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.971967+00:00"
   },
   {
     "id": 2479,
@@ -29152,6 +29616,22 @@
     "created_at": "2026-12-12T01:41:31.574364+00:00"
   },
   {
+    "id": 3833,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97TMB Detroit Jacket Timber Blanket Lined Size XXL Brown USA",
+    "price": 574.0,
+    "url": "https://www.ebay.com/itm/375905595289",
+    "photo": "https://i.ebayimg.com/images/g/nSUAAOSwkJBnefVP/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.114737+00:00"
+  },
+  {
     "id": 2658,
     "query": "j97 timber",
     "source": "grailed",
@@ -29230,6 +29710,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T22:56:22.882448+00:00"
+  },
+  {
+    "id": 3837,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "CarHartt Detroit Jacket J97 BRN Large Brown",
+    "price": 583.0,
+    "url": "https://www.ebay.com/itm/880186870556",
+    "photo": "https://i.ebayimg.com/images/g/5s0AAeSwAANrFsHH/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:46.167707+00:00"
   },
   {
     "id": 2667,
@@ -30768,6 +31264,22 @@
     "created_at": "2026-11-20T22:56:30.381518+00:00"
   },
   {
+    "id": 3809,
+    "query": "j97 timber",
+    "source": "grailed",
+    "title": "Carhartt J97 TMB Detroit Jacket Vintage",
+    "price": 739.0,
+    "url": "https://www.grailed.com/listings/107592494",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/b6202dc4c24b4090a26762a76a8f63e4",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:44.974748+00:00"
+  },
+  {
     "id": 3783,
     "query": "j97 petrol",
     "source": "etsy",
@@ -31456,6 +31968,22 @@
     "created_at": "2026-11-15T04:56:38.372970+00:00"
   },
   {
+    "id": 3825,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 BLK Detroit Jacket Black Blanket Lined Large NWT",
+    "price": 899.88,
+    "url": "https://www.ebay.com/itm/327463669143",
+    "photo": "https://i.ebayimg.com/images/g/oB8AAeSw2HRq~fya/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.999631+00:00"
+  },
+  {
     "id": 2875,
     "query": "j65 brick",
     "source": "ebay",
@@ -32014,6 +32542,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T22:56:28.877706+00:00"
+  },
+  {
+    "id": 3808,
+    "query": "j97 timber",
+    "source": "grailed",
+    "title": "RARE Vintage Carhartt J97 TMB Detroit Jacket",
+    "price": 1000.0,
+    "url": "https://www.grailed.com/listings/111744822",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/1121e406e4ec44f792fc452761e49766",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:44.857809+00:00"
   },
   {
     "id": 3780,
@@ -33182,6 +33726,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T04:58:34.727027+00:00"
+  },
+  {
+    "id": 3822,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt J97 Detroit Jacket Men's Olive Blanket Lined Workwear Size L",
+    "price": 1679.0,
+    "url": "https://www.ebay.com/itm/880194889588",
+    "photo": "https://i.ebayimg.com/images/g/TqIAAeSwFuprGpfZ/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:42:45.864525+00:00"
   },
   {
     "id": 3044,
