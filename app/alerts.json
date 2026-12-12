@@ -10640,6 +10640,22 @@
     "created_at": "2026-11-22T16:55:51.577104+00:00"
   },
   {
+    "id": 3991,
+    "query": "j65 brick",
+    "source": "ebay",
+    "title": "Carhartt J001 BRN Detroit Jacket Helmets to Hardhats Made In USA Men's XL Tall",
+    "price": 199.99,
+    "url": "https://www.ebay.com/itm/407391461623",
+    "photo": "https://i.ebayimg.com/images/g/pasAAeSwZmJrD0g7/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T07:38:31.143600+00:00"
+  },
+  {
     "id": 3926,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -18190,6 +18206,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:56:38.078244+00:00"
+  },
+  {
+    "id": 3992,
+    "query": "j65 brick",
+    "source": "ebay",
+    "title": "Carhartt Duck Active Jacket XL Brown Black Quilted Lined Distressed",
+    "price": 337.15,
+    "url": "https://www.ebay.com/itm/407355784679",
+    "photo": "https://i.ebayimg.com/images/g/WzkAAeSwEclq9IZP/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T07:38:31.154625+00:00"
   },
   {
     "id": 3187,
