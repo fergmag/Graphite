@@ -3616,6 +3616,22 @@
     "created_at": "2026-12-12T01:39:16.158194+00:00"
   },
   {
+    "id": 3877,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Detroit Workwear Canvas Carhartt like Men’s XL red wine jacket faded distressed",
+    "price": 110.0,
+    "url": "https://www.ebay.com/itm/227658136649",
+    "photo": "https://i.ebayimg.com/images/g/1iAAAeSwcQBrGb~i/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.182812+00:00"
+  },
+  {
     "id": 3847,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -10608,6 +10624,38 @@
     "created_at": "2026-11-13T16:56:31.171790+00:00"
   },
   {
+    "id": 3885,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Carhartt J14 BRG Men's Green Canvas Lined Bomber Zip Jacket LT",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/168919149516",
+    "photo": "https://i.ebayimg.com/images/g/AAMAAeSwV1drG1h7/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.570936+00:00"
+  },
+  {
+    "id": 3884,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Faded Vintage J04 Navy Carhartt Jacket",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/147670967771",
+    "photo": "https://i.ebayimg.com/images/g/uz8AAeSwiVBq750H/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.529141+00:00"
+  },
+  {
     "id": 3851,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -16640,6 +16688,22 @@
     "created_at": "2026-11-21T16:58:28.779971+00:00"
   },
   {
+    "id": 3878,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt 1994 Santa Fe Jacket Quilt Lined Men’s L JQ2081 Ruby Red Maroon",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/407403106536",
+    "photo": "https://i.ebayimg.com/images/g/WdcAAeSw50hrD1DC/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.228251+00:00"
+  },
+  {
     "id": 3807,
     "query": "j97 petrol",
     "source": "etsy",
@@ -22158,6 +22222,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:42:28.814211+00:00"
+  },
+  {
+    "id": 3879,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage 90s USA Carhartt J14 BRG Burgundy Santa Fe Sandstone Jacket XL",
+    "price": 324.99,
+    "url": "https://www.ebay.com/itm/801012446277",
+    "photo": "https://i.ebayimg.com/images/g/KFsAAeSwqhZrFfXX/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.276108+00:00"
   },
   {
     "id": 1891,
@@ -32624,6 +32704,22 @@
     "created_at": "2026-11-14T04:57:08.450453+00:00"
   },
   {
+    "id": 3882,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Carhartt Sandstone Duck Blanket-Lined Detroit Jacket Size Mens 2XL Style J43 BRG",
+    "price": 949.99,
+    "url": "https://www.ebay.com/itm/407243341597",
+    "photo": "https://i.ebayimg.com/images/g/k4YAAeSwp05qtaUl/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.418929+00:00"
+  },
+  {
     "id": 2893,
     "query": "j97 timber",
     "source": "grailed",
@@ -33008,6 +33104,22 @@
     "created_at": "2026-11-14T22:56:28.877706+00:00"
   },
   {
+    "id": 3876,
+    "query": "j43 burgundy",
+    "source": "grailed",
+    "title": "RARE! 98’s Carhartt J43 BRG Detroit Jacket",
+    "price": 1000.0,
+    "url": "https://www.grailed.com/listings/114765129",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/7aa524172ff14997b72d7412d9950c0d",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.038439+00:00"
+  },
+  {
     "id": 3808,
     "query": "j97 timber",
     "source": "grailed",
@@ -33182,6 +33294,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:54:50.749066+00:00"
+  },
+  {
+    "id": 3880,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket J43 BRG Burgundy Purple Blanket Lined  Mens XL",
+    "price": 1012.0,
+    "url": "https://www.ebay.com/itm/206658430123",
+    "photo": "https://i.ebayimg.com/images/g/CloAAeSwtgxq4Sgq/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.325029+00:00"
   },
   {
     "id": 3690,
@@ -33422,6 +33550,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:01.249197+00:00"
+  },
+  {
+    "id": 3883,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket J43 BRG Purple Blanket Lined Full Zip Mens XL",
+    "price": 1200.0,
+    "url": "https://www.ebay.com/itm/398443500115",
+    "photo": "https://i.ebayimg.com/images/g/dUgAAeSwYi9qu7Nw/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.479501+00:00"
   },
   {
     "id": 3716,
@@ -34000,6 +34144,22 @@
     "created_at": "2026-11-21T22:58:50.706029+00:00"
   },
   {
+    "id": 3874,
+    "query": "j43 burgundy",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Detroit Jacket XL Burgundy Work Jacket Mens J43 BRG J97",
+    "price": 1464.0,
+    "url": "https://www.grailed.com/listings/110267317",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/2c1d89f824c6456d9ec2cd83dcfa0b0b",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:14.529502+00:00"
+  },
+  {
     "id": 3680,
     "query": "j97 burgundy",
     "source": "grailed",
@@ -34224,6 +34384,22 @@
     "created_at": "2026-11-14T04:58:34.727027+00:00"
   },
   {
+    "id": 3875,
+    "query": "j43 burgundy",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Mens Large Burgundy Detroit Blanket Lined J43 BRG",
+    "price": 1666.0,
+    "url": "https://www.grailed.com/listings/109890914",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/9715384e58bd499da0414572a46b1432",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:14.775473+00:00"
+  },
+  {
     "id": 3822,
     "query": "j97 timber",
     "source": "ebay",
@@ -34238,6 +34414,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:42:45.864525+00:00"
+  },
+  {
+    "id": 3881,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket J43 BRG Burgundy USA Made Union XL Rare VTG",
+    "price": 1699.0,
+    "url": "https://www.ebay.com/itm/267795675502",
+    "photo": "https://i.ebayimg.com/images/g/IkAAAeSwdi1qOYJo/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:43:15.378202+00:00"
   },
   {
     "id": 3044,
