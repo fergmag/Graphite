@@ -752,6 +752,22 @@
     "created_at": "2026-11-15T04:55:21.068782+00:00"
   },
   {
+    "id": 3276,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Quilt Lined Arctic Jacket Size 46 Brown Stained CQ186 Vintage Union",
+    "price": 70.24000000000001,
+    "url": "https://www.ebay.com/itm/307285102522",
+    "photo": "https://i.ebayimg.com/images/g/ZT4AAOSwWGdmC3UM/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.290998+00:00"
+  },
+  {
     "id": 3135,
     "query": "jb0817",
     "source": "ebay",
@@ -766,6 +782,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:00.283232+00:00"
+  },
+  {
+    "id": 3279,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "CARHARTT C03 BRN - Men's Vintage Jacket - Arctic Quilt Lined Work Coat - Size 46",
+    "price": 74.94,
+    "url": "https://www.ebay.com/itm/840154891358",
+    "photo": "https://i.ebayimg.com/images/g/vbMAAeSwhitq~0KL/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.315537+00:00"
   },
   {
     "id": 88,
@@ -1022,6 +1054,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T16:54:58.950684+00:00"
+  },
+  {
+    "id": 3285,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "VTG  Carhartt Sherpa neck Quilt Lined Work Jacket Large 12/14",
+    "price": 79.98,
+    "url": "https://www.ebay.com/itm/356867832639",
+    "photo": "https://i.ebayimg.com/images/g/aQkAAeSwrdtoGrfS/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.389353+00:00"
   },
   {
     "id": 3236,
@@ -1694,6 +1742,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:54:21.805565+00:00"
+  },
+  {
+    "id": 3294,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Hooded Jacket Sherpa Lined Faded Blue Duck Canvas Size L 14 Vintage",
+    "price": 90.0,
+    "url": "https://www.ebay.com/itm/197948194770",
+    "photo": "https://i.ebayimg.com/images/g/TboAAeSwFDlpPvrS/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.473906+00:00"
   },
   {
     "id": 3244,
@@ -2446,6 +2510,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:20.910492+00:00"
+  },
+  {
+    "id": 3284,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "VTG Carhartt C26 Jacket Coat MOS Moss Green Detroit Canvas Quilt Distressed XL",
+    "price": 105.0,
+    "url": "https://www.ebay.com/itm/318141711027",
+    "photo": "https://i.ebayimg.com/images/g/1DgAAeSwWz1p3DbS/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.381356+00:00"
+  },
+  {
+    "id": 3268,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vtg Carhartt J284 Sandstone Hooded Jacket Sherpa Lined Work Coat Mens XL EUC",
+    "price": 105.0,
+    "url": "https://www.ebay.com/itm/801004398217",
+    "photo": "https://i.ebayimg.com/images/g/q6sAAeSwK5JrE3zg/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.206709+00:00"
   },
   {
     "id": 3216,
@@ -3520,6 +3616,22 @@
     "created_at": "2026-11-15T04:55:01.375922+00:00"
   },
   {
+    "id": 3264,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt C26 MOS Arctic Jacket Moss Green Quilt Lined XL Regular USA",
+    "price": 127.49,
+    "url": "https://www.ebay.com/itm/366698318029",
+    "photo": "https://i.ebayimg.com/images/g/maIAAeSwEVFquwLB/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.173370+00:00"
+  },
+  {
     "id": 3211,
     "query": "js1237",
     "source": "ebay",
@@ -3534,6 +3646,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:55.821753+00:00"
+  },
+  {
+    "id": 3286,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "VTG Carhartt C26 Arctic Jacket MOS Moss Green Canvas Quilt Lined XL USA Made",
+    "price": 127.94,
+    "url": "https://www.ebay.com/itm/178538495345",
+    "photo": "https://i.ebayimg.com/images/g/5FcAAeSw~hNqu4gh/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.397726+00:00"
   },
   {
     "id": 3225,
@@ -3680,6 +3808,22 @@
     "created_at": "2026-11-13T10:53:32.869311+00:00"
   },
   {
+    "id": 3275,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt C61 DKB Y2K Sherpa Lined Brown Duck Canvas Work Jacket XL USA Flag",
+    "price": 131.99,
+    "url": "https://www.ebay.com/itm/237166138055",
+    "photo": "https://i.ebayimg.com/images/g/0YAAAeSwy25q7PFo/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.282983+00:00"
+  },
+  {
     "id": 3220,
     "query": "js1237",
     "source": "ebay",
@@ -3792,6 +3936,22 @@
     "created_at": "2026-11-14T22:57:33.269991+00:00"
   },
   {
+    "id": 3280,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Sandstone Jacket Thermal Lined Mens XL J25 DKB Distressed Brown",
+    "price": 136.85,
+    "url": "https://www.ebay.com/itm/177993074335",
+    "photo": "https://i.ebayimg.com/images/g/XFgAAeSwnXZpxH5P/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.323837+00:00"
+  },
+  {
     "id": 3164,
     "query": "jb0866",
     "source": "ebay",
@@ -3854,6 +4014,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:00.087868+00:00"
+  },
+  {
+    "id": 3263,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "VTG Carhartt Jacket Mens MT Brown Sandstone Duck Arctic Quilt-Lined Coat C26 DKB",
+    "price": 138.49,
+    "url": "https://www.ebay.com/itm/407298629542",
+    "photo": "https://i.ebayimg.com/images/g/bsQAAeSw3h9qhDtD/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.164881+00:00"
   },
   {
     "id": 386,
@@ -3950,6 +4126,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:00.081796+00:00"
+  },
+  {
+    "id": 3258,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt C26 Vintage Green Moss Coat Jacket, Arctic Quilt Lining",
+    "price": 140.0,
+    "url": "https://www.ebay.com/itm/206759340675",
+    "photo": "https://i.ebayimg.com/images/g/GmQAAeSw7tRrGfFy/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.120278+00:00"
   },
   {
     "id": 394,
@@ -4320,6 +4512,22 @@
     "created_at": "2026-12-12T01:38:46.357417+00:00"
   },
   {
+    "id": 3266,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Men Vintage Carhartt Moss Green Sandstone Arctic Quilt Lined Coat Jacket c26 mos",
+    "price": 148.95,
+    "url": "https://www.ebay.com/itm/318767738224",
+    "photo": "https://i.ebayimg.com/images/g/zoMAAeSwDqFqiRxS/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.190347+00:00"
+  },
+  {
     "id": 3218,
     "query": "js1237",
     "source": "ebay",
@@ -4640,6 +4848,22 @@
     "created_at": "2026-11-17T04:56:16.870598+00:00"
   },
   {
+    "id": 3269,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "1997 Vintage CARHARTT JB143 Blanket Lined Men Jacket Hunter Green size Large",
+    "price": 149.95,
+    "url": "https://www.ebay.com/itm/376976658914",
+    "photo": "https://i.ebayimg.com/images/g/gjkAAeSwj~Vpl31s/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.214766+00:00"
+  },
+  {
     "id": 3219,
     "query": "js1237",
     "source": "ebay",
@@ -4798,6 +5022,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-13T04:54:55.655302+00:00"
+  },
+  {
+    "id": 3303,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage 2004 Carhartt J14 BRN Brown Duck Active Jacket Quilted Lined Men’s Mediu",
+    "price": 150.0,
+    "url": "https://www.ebay.com/itm/820113080744",
+    "photo": "https://i.ebayimg.com/images/g/COgAAeSw5DRqo4F9/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.565516+00:00"
   },
   {
     "id": 3228,
@@ -5216,6 +5456,22 @@
     "created_at": "2026-11-23T16:55:53.570417+00:00"
   },
   {
+    "id": 3270,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "VTG Carhartt C26 DK8 Jacket Men's Medium Brown Arctic Quilted Lined Full-Zipper",
+    "price": 160.0,
+    "url": "https://www.ebay.com/itm/800997023874",
+    "photo": "https://i.ebayimg.com/images/g/qDMAAeSwctlrDg9c/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.222751+00:00"
+  },
+  {
     "id": 544,
     "query": "j110 darkstone",
     "source": "etsy",
@@ -5264,6 +5520,22 @@
     "created_at": "2026-11-23T04:57:58.230385+00:00"
   },
   {
+    "id": 3301,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt C26 MOS Quilt-Lined Arctic Traditional Work Jacket",
+    "price": 160.5,
+    "url": "https://www.ebay.com/itm/407295869456",
+    "photo": "https://i.ebayimg.com/images/g/KYAAAeSw1yJqRerX/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.530149+00:00"
+  },
+  {
     "id": 551,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -5278,6 +5550,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-20T16:54:55.183898+00:00"
+  },
+  {
+    "id": 3261,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt C26 MOS MOSS GREEN traditional duck cotton arctic jacket coat L",
+    "price": 161.14999999999998,
+    "url": "https://www.ebay.com/itm/880199067632",
+    "photo": "https://i.ebayimg.com/images/g/kZQAAeSwS2hrHKLi/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.147743+00:00"
   },
   {
     "id": 558,
@@ -5390,6 +5678,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:56:20.077576+00:00"
+  },
+  {
+    "id": 3297,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "VTG 2003 Carhartt C26 MOS Moss Green Arctic Quilt Lined Jacket Mens Large USA",
+    "price": 164.99,
+    "url": "https://www.ebay.com/itm/407425308241",
+    "photo": "https://i.ebayimg.com/images/g/1DwAAeSwQJJrGyJa/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.497621+00:00"
   },
   {
     "id": 3250,
@@ -6112,6 +6416,22 @@
     "created_at": "2026-11-15T22:54:52.554951+00:00"
   },
   {
+    "id": 3289,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "vintage Carhartt Sandstone Traditional Arctic Jacket (Model J22",
+    "price": 179.0,
+    "url": "https://www.ebay.com/itm/377500581958",
+    "photo": "https://i.ebayimg.com/images/g/s4wAAeSwGClqqtXQ/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.422382+00:00"
+  },
+  {
     "id": 3252,
     "query": "js1237",
     "source": "ebay",
@@ -6318,6 +6638,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T16:58:44.176821+00:00"
+  },
+  {
+    "id": 3295,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Hooded Detroit Canvas Sherpa Lined Jacket ",
+    "price": 180.0,
+    "url": "https://www.ebay.com/itm/277017525287",
+    "photo": "https://i.ebayimg.com/images/g/kjsAAeSwSUln9TaI/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.481891+00:00"
   },
   {
     "id": 689,
@@ -7088,6 +7424,22 @@
     "created_at": "2026-11-15T04:56:19.589346+00:00"
   },
   {
+    "id": 3292,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket -Forest Green Duck Canvas Sherpa Lined Work Coat",
+    "price": 199.0,
+    "url": "https://www.ebay.com/itm/146997411823",
+    "photo": "https://i.ebayimg.com/images/g/d8UAAeSwdxdpK0Bi/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.447042+00:00"
+  },
+  {
     "id": 3246,
     "query": "js1237",
     "source": "ebay",
@@ -7278,6 +7630,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-22T16:55:51.577104+00:00"
+  },
+  {
+    "id": 3299,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt J25 MOS Large Moss Green Faded Active Jacket Thermal Lined",
+    "price": 199.99,
+    "url": "https://www.ebay.com/itm/287770426444",
+    "photo": "https://i.ebayimg.com/images/g/YrAAAeSwoGVrDfYr/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.513904+00:00"
+  },
+  {
+    "id": 3278,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt Detroit Jacket J43 WET Sandstone Plaid Blanket Lined-24”",
+    "price": 199.99,
+    "url": "https://www.ebay.com/itm/198751926835",
+    "photo": "https://i.ebayimg.com/images/g/0RkAAeSwfNpqyako/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.307495+00:00"
   },
   {
     "id": 3251,
@@ -7534,6 +7918,70 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-13T16:56:31.171790+00:00"
+  },
+  {
+    "id": 3300,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt VTG J25 DKB Brown Hooded Work Wear Jacket",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/189062620452",
+    "photo": "https://i.ebayimg.com/images/g/CDgAAeSwSVlqyAov/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.521941+00:00"
+  },
+  {
+    "id": 3298,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt sandstone Sherpa lined jacket model number J164PTL ￼",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/406815584924",
+    "photo": "https://i.ebayimg.com/images/g/Lt8AAeSwLTxpyv~9/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.505728+00:00"
+  },
+  {
+    "id": 3293,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Hooded Sandstone Duck Canvas Sherpa Lined Work Jacket J284 Blk",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/366824992302",
+    "photo": "https://i.ebayimg.com/images/g/MhUAAeSwdHtrAEnz/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.465505+00:00"
+  },
+  {
+    "id": 3283,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt ‘J25 MOS’ Moss Green Thermal Lined Active Jacket",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/860069717580",
+    "photo": "https://i.ebayimg.com/images/g/ZREAAeSwFtRq2P1G/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.373215+00:00"
   },
   {
     "id": 3249,
@@ -8288,6 +8736,22 @@
     "created_at": "2026-11-15T04:56:38.286868+00:00"
   },
   {
+    "id": 3274,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt J06 TMB brown hooded work wear jacket",
+    "price": 214.46,
+    "url": "https://www.ebay.com/itm/406909774952",
+    "photo": "https://i.ebayimg.com/images/g/3ZgAAeSwSeRp-~Fm/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.274936+00:00"
+  },
+  {
     "id": 3230,
     "query": "js1237",
     "source": "ebay",
@@ -8302,6 +8766,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:55.972677+00:00"
+  },
+  {
+    "id": 3265,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "VTG Carhartt C26 MOS Sandstone Arctic Traditional Quilt Lined Coat Mens M  ",
+    "price": 214.98000000000002,
+    "url": "https://www.ebay.com/itm/840057260641",
+    "photo": "https://i.ebayimg.com/images/g/LvUAAeSwUnNq3Yl5/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.181786+00:00"
   },
   {
     "id": 3142,
@@ -8992,6 +9472,22 @@
     "created_at": "2026-11-17T04:55:41.092201+00:00"
   },
   {
+    "id": 3291,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt J22 MOS Arctic Quilt Lined Work Jacket Moss Green Men's Large",
+    "price": 225.0,
+    "url": "https://www.ebay.com/itm/336908206221",
+    "photo": "https://i.ebayimg.com/images/g/ZR0AAeSwB5drAPwu/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.438750+00:00"
+  },
+  {
     "id": 3241,
     "query": "js1237",
     "source": "ebay",
@@ -9118,6 +9614,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-19T04:53:20.295633+00:00"
+  },
+  {
+    "id": 3305,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "carhartt JR100 size M",
+    "price": 230.0,
+    "url": "https://www.ebay.com/itm/227643814865",
+    "photo": "https://i.ebayimg.com/images/g/~asAAeSw-HxrEKDt/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.581798+00:00"
   },
   {
     "id": 1016,
@@ -9968,6 +10480,22 @@
     "created_at": "2026-11-17T22:58:32.270132+00:00"
   },
   {
+    "id": 3302,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "1990s vintage J164 Carhartt Brown Sherpa Lined Work Jacket",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/147631165071",
+    "photo": "https://i.ebayimg.com/images/g/mEIAAeSwLWBqy85E/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.557284+00:00"
+  },
+  {
     "id": 1115,
     "query": "j97 moss",
     "source": "ebay",
@@ -10304,6 +10832,22 @@
     "created_at": "2026-11-15T04:57:07.181558+00:00"
   },
   {
+    "id": 3277,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt C26 MOS Moss Green Arctic Quilt Lined Work Jacket Coat Small S",
+    "price": 254.98000000000002,
+    "url": "https://www.ebay.com/itm/117292365707",
+    "photo": "https://i.ebayimg.com/images/g/LbUAAeSwg9dqTtIc/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.299187+00:00"
+  },
+  {
     "id": 3231,
     "query": "js1237",
     "source": "ebay",
@@ -10414,6 +10958,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T22:58:30.380198+00:00"
+  },
+  {
+    "id": 3272,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Brown Carhartt Cotton Polyester",
+    "price": 258.0,
+    "url": "https://www.ebay.com/itm/168901834423",
+    "photo": "https://i.ebayimg.com/images/g/ix0AAeSwfLRrEQCX/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.257909+00:00"
   },
   {
     "id": 3199,
@@ -10862,6 +11422,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-12T16:58:26.468807+00:00"
+  },
+  {
+    "id": 3267,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt J25 CHT brown hooded work wear jacket",
+    "price": 264.99,
+    "url": "https://www.ebay.com/itm/406904672145",
+    "photo": "https://i.ebayimg.com/images/g/0gcAAeSw7T5p-T6D/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.198583+00:00"
   },
   {
     "id": 3221,
@@ -11568,6 +12144,22 @@
     "created_at": "2026-11-15T04:55:43.097626+00:00"
   },
   {
+    "id": 3288,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt/ Carhartt Duck Active Jacket F163 Fuyu No.ch1351",
+    "price": 280.55,
+    "url": "https://www.ebay.com/itm/147704963239",
+    "photo": "https://i.ebayimg.com/images/g/u9oAAeSwTaVrDUIJ/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.414300+00:00"
+  },
+  {
     "id": 1312,
     "query": "jq2472",
     "source": "ebay",
@@ -11648,6 +12240,22 @@
     "created_at": "2026-11-17T16:55:51.573917+00:00"
   },
   {
+    "id": 3287,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Men'S Outer Jacket No.ch2583",
+    "price": 287.15,
+    "url": "https://www.ebay.com/itm/147706536082",
+    "photo": "https://i.ebayimg.com/images/g/-kMAAeSwLfxrDpRy/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.405997+00:00"
+  },
+  {
     "id": 1318,
     "query": "j97 crimson",
     "source": "ebay",
@@ -11662,6 +12270,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T22:55:46.957351+00:00"
+  },
+  {
+    "id": 3273,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Condition Good Carhartt Carhartt Choa Coat L Black Engraved Button No.ch285",
+    "price": 289.23,
+    "url": "https://www.ebay.com/itm/147704817114",
+    "photo": "https://i.ebayimg.com/images/g/j5kAAeSwiTtrDRjL/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.266661+00:00"
   },
   {
     "id": 1323,
@@ -11902,6 +12526,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-16T04:56:27.680731+00:00"
+  },
+  {
+    "id": 3296,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Quilted Hooded Active Jacket “Chestnut” J25 CHT Men’s Small",
+    "price": 299.0,
+    "url": "https://www.ebay.com/itm/147715811776",
+    "photo": "https://i.ebayimg.com/images/g/7PAAAeSw8o5rFHda/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.489896+00:00"
   },
   {
     "id": 3254,
@@ -13712,6 +14352,22 @@
     "created_at": "2026-11-18T16:59:32.785230+00:00"
   },
   {
+    "id": 3262,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Sandstone Quilt-Lined Artic Jacket “Blue” C26 BLU Mens XL RARE",
+    "price": 209.89999999999998,
+    "url": "https://www.ebay.com/itm/237191200530",
+    "photo": "https://i.ebayimg.com/images/g/-18AAeSw9FFq~jCv/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.156098+00:00"
+  },
+  {
     "id": 1589,
     "query": "j76 cement",
     "source": "ebay",
@@ -13742,6 +14398,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-23T04:59:20.479378+00:00"
+  },
+  {
+    "id": 3290,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt J25 MOS Thermal Lined Active Jacket Moss Green Mens XL",
+    "price": 222.0,
+    "url": "https://www.ebay.com/itm/206672261853",
+    "photo": "https://i.ebayimg.com/images/g/EMUAAeSwp8tq6ZyD/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.430405+00:00"
+  },
+  {
+    "id": 3281,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "VTG Carhartt C26 MOS Sandstone Canvas Lined Arctic Jacket Mens XL Moss Green",
+    "price": 225.0,
+    "url": "https://www.ebay.com/itm/840069422617",
+    "photo": "https://i.ebayimg.com/images/g/hvIAAeSwTJFq4le9/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.331994+00:00"
   },
   {
     "id": 1596,
@@ -14768,6 +15456,22 @@
     "created_at": "2026-11-17T22:56:28.978328+00:00"
   },
   {
+    "id": 3260,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Sandstone Quilt-Lined Artic Jacket “Blue” C26 BLU Men's Large",
+    "price": 349.99,
+    "url": "https://www.ebay.com/itm/327462592857",
+    "photo": "https://i.ebayimg.com/images/g/Wz4AAeSwWoZq~Uju/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.138334+00:00"
+  },
+  {
     "id": 1716,
     "query": "j97 moss",
     "source": "ebay",
@@ -14942,6 +15646,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T16:57:20.387921+00:00"
+  },
+  {
+    "id": 3259,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vtg Carhartt C26 MOS Moss Green Sandstone Arctic Quilt Coat Mens Large FADED",
+    "price": 364.2,
+    "url": "https://www.ebay.com/itm/257838742557",
+    "photo": "https://i.ebayimg.com/images/g/1jkAAeSwm9Bq7Vnw/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.129512+00:00"
   },
   {
     "id": 1741,
@@ -15280,6 +16000,22 @@
     "created_at": "2026-11-12T10:58:20.344985+00:00"
   },
   {
+    "id": 3282,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "RARE Vintage Carhartt JB143 Blanket Lined Men's Jackets ",
+    "price": 499.99,
+    "url": "https://www.ebay.com/itm/206169707294",
+    "photo": "https://i.ebayimg.com/images/g/kDwAAeSwcVRpxaBS/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.365032+00:00"
+  },
+  {
     "id": 3130,
     "query": "jb0817",
     "source": "ebay",
@@ -15614,6 +16350,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T10:54:51.376656+00:00"
+  },
+  {
+    "id": 3304,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Faded Carhartt J25 Sandstone Active Jacket Hooded Thermal Chestnut XL",
+    "price": 299.0,
+    "url": "https://www.ebay.com/itm/227653115287",
+    "photo": "https://i.ebayimg.com/images/g/v4UAAeSwCQVrGG6~/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.573703+00:00"
   },
   {
     "id": 1877,
@@ -16176,6 +16928,22 @@
     "created_at": "2026-11-13T04:57:21.876829+00:00"
   },
   {
+    "id": 3306,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Polar Carhartt Carhartt Active Jacket L Size Duck Ground Brown J140 No.ch262",
+    "price": 419.86,
+    "url": "https://www.ebay.com/itm/147704817092",
+    "photo": "https://i.ebayimg.com/images/g/b6UAAeSwpj9rDRjK/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.589897+00:00"
+  },
+  {
     "id": 1959,
     "query": "j97 moss",
     "source": "ebay",
@@ -16206,6 +16974,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:56:19.161809+00:00"
+  },
+  {
+    "id": 3271,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt Carhartt Active Jacket Moss Green L Used Clothes Fade Short Length",
+    "price": 445.23,
+    "url": "https://www.ebay.com/itm/147704817005",
+    "photo": "https://i.ebayimg.com/images/g/rgMAAeSwuF9rDRjI/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-12T01:39:06.231243+00:00"
   },
   {
     "id": 3161,
