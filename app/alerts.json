@@ -5936,6 +5936,22 @@
     "created_at": "2026-12-12T01:38:00.187018+00:00"
   },
   {
+    "id": 4124,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 Washed Duck Active Jacket Men S Brown Quilted Flannel Lined Hooded",
+    "price": 136.98,
+    "url": "https://www.ebay.com/itm/227659284322",
+    "photo": "https://i.ebayimg.com/images/g/~gMAAeSwS-drHbio/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T01:39:59.346492+00:00"
+  },
+  {
     "id": 3160,
     "query": "jb0866",
     "source": "ebay",
@@ -8334,6 +8350,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-14T04:53:31.269610+00:00"
+  },
+  {
+    "id": 4123,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 Active Jacket Duck Hooded Quilted Made in USA Loose Fit M Black",
+    "price": 162.99,
+    "url": "https://www.ebay.com/itm/168923436372",
+    "photo": "https://i.ebayimg.com/images/g/lNEAAeSwI2FrHdFh/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T01:39:59.338601+00:00"
   },
   {
     "id": 3444,
@@ -12718,6 +12750,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:55.657620+00:00"
+  },
+  {
+    "id": 4122,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 BLK black hooded work wear jacket",
+    "price": 214.98000000000002,
+    "url": "https://www.ebay.com/itm/407425941603",
+    "photo": "https://i.ebayimg.com/images/g/zN0AAeSw0llrG3et/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T01:39:59.331385+00:00"
   },
   {
     "id": 4080,
