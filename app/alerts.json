@@ -6832,6 +6832,22 @@
     "created_at": "2026-11-17T22:56:28.992604+00:00"
   },
   {
+    "id": 4127,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt Vintage Red Distressed Coat. Size Small. Unisex Fit",
+    "price": 149.0,
+    "url": "https://www.ebay.com/itm/267837976178",
+    "photo": "https://i.ebayimg.com/images/g/Q-IAAeSwZwBq8PXs/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T01:40:52.160562+00:00"
+  },
+  {
     "id": 4102,
     "query": "j97 moss",
     "source": "etsy",
@@ -15774,6 +15790,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:33.978292+00:00"
+  },
+  {
+    "id": 4128,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Vintage Carhartt J97 CRI Carhartt Detroit Jacket Crimson Workwear",
+    "price": 259.0,
+    "url": "https://www.etsy.com/listing/4614631365/vintage-carhartt-j97-cri-carhartt",
+    "photo": "https://i.etsystatic.com/64766938/r/il/4646db/8836090016/il_570xN.8836090016_ssly.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T01:40:52.264477+00:00"
   },
   {
     "id": 3869,
@@ -37566,6 +37598,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:43.276114+00:00"
+  },
+  {
+    "id": 4126,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 CRI Crimson Red - RARE - Size Large - USA Made",
+    "price": 4999.0,
+    "url": "https://www.ebay.com/itm/227610269402",
+    "photo": "https://i.ebayimg.com/images/g/-BUAAeSwLDpq9QuY/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T01:40:52.063580+00:00"
   },
   {
     "id": 3524,
