@@ -5296,6 +5296,22 @@
     "created_at": "2026-11-17T04:57:04.689625+00:00"
   },
   {
+    "id": 4157,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "2000s Distressed Faded Carhartt Artic Quilted Lined Jacket Workwear Men’s XL ",
+    "price": 129.99,
+    "url": "https://www.ebay.com/itm/840210575557",
+    "photo": "https://i.ebayimg.com/images/g/pTIAAeSwr1prG0TM/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T01:42:52.557757+00:00"
+  },
+  {
     "id": 4142,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -12398,6 +12414,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T04:55:53.660168+00:00"
+  },
+  {
+    "id": 4156,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Santa Fe Jacket Mens XL Brown 90s Red Quilted Lined USA JQ2106",
+    "price": 207.98000000000002,
+    "url": "https://www.ebay.com/itm/407428153158",
+    "photo": "https://i.ebayimg.com/images/g/39MAAeSwVXhrHMig/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T01:42:52.525043+00:00"
   },
   {
     "id": 4061,
