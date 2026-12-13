@@ -464,6 +464,22 @@
     "created_at": "2026-12-13T01:44:05.861502+00:00"
   },
   {
+    "id": 4205,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt J110 CHK Jacket Mens XL Regular Tan Duck Canvas Black Lined",
+    "price": 59.99,
+    "url": "https://www.ebay.com/itm/168905487566",
+    "photo": "https://i.ebayimg.com/images/g/tT4AAeSwnkFqryYO/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T13:40:00.864909+00:00"
+  },
+  {
     "id": 3239,
     "query": "js1237",
     "source": "ebay",
@@ -7998,6 +8014,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:40:22.682596+00:00"
+  },
+  {
+    "id": 4204,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Men's J130 Active Jacket Quilted Canvas Coat Faded Red Size L Tall",
+    "price": 152.55,
+    "url": "https://www.ebay.com/itm/920233074653",
+    "photo": "https://i.ebayimg.com/images/g/HN0AAeSwkhZrGFdj/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T13:40:00.842221+00:00"
   },
   {
     "id": 513,
