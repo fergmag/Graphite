@@ -9344,6 +9344,22 @@
     "created_at": "2026-12-12T01:40:02.290578+00:00"
   },
   {
+    "id": 4241,
+    "query": "j97 timber",
+    "source": "etsy",
+    "title": "Carhartt J97 Detroit Jacket TMB",
+    "price": 170.0,
+    "url": "https://www.etsy.com/listing/4639384974/carhartt-j97-detroit-jacket-tmb",
+    "photo": "https://i.etsystatic.com/66497610/r/il/864f3a/9033920938/il_570xN.9033920938_8tqz.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-13T19:42:41.068735+00:00"
+  },
+  {
     "id": 4151,
     "query": "j97 petrol",
     "source": "etsy",
