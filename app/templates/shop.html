@@ -456,7 +456,7 @@
       let currentSize = '';
 
       const SHIPPING_USD = 50;
-      const PROCESSING_RATE = 0.04;
+      const PROCESSING_RATE = 0.06;
       let currentListing = null;
 
       function calcFee(subtotal) {
@@ -612,7 +612,7 @@
         el.innerHTML = `
           <div class="bk-row"><span class="bk-label">Subtotal</span><span class="bk-val">${fmt(p)}</span></div>
           <div class="bk-row"><span class="bk-label">Shipping</span><span class="bk-val">${fmt(SHIPPING_USD)}</span></div>
-          <div class="bk-row"><span class="bk-label">Payment processing (4%)</span><span class="bk-val">${fmt(fee)}</span></div>
+          <div class="bk-row"><span class="bk-label">Payment processing (6%)</span><span class="bk-val">${fmt(fee)}</span></div>
           <div class="bk-row bk-total"><span class="bk-label">Total</span><span class="bk-val">${fmt(total)}</span></div>
         `;
       }
