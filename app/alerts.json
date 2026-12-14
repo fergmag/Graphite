@@ -5664,6 +5664,22 @@
     "created_at": "2026-12-12T01:40:12.279036+00:00"
   },
   {
+    "id": 4334,
+    "query": "j97 moss",
+    "source": "etsy",
+    "title": "Handmade Carhartt J97 Detroit Jacket, Black Canvas Hooded Workwear Jacket, Zip Up Utility Coat, Vintage Inspired Streetwear Jacket",
+    "price": 129.0,
+    "url": "https://www.etsy.com/listing/4639865167/handmade-carhartt-j97-detroit-jacket",
+    "photo": "https://i.etsystatic.com/69309013/r/il/e10d72/9085220821/il_570xN.9085220821_7j0p.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T13:41:28.966547+00:00"
+  },
+  {
     "id": 3435,
     "query": "j110 darkstone",
     "source": "etsy",
@@ -32158,6 +32174,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T16:56:25.469223+00:00"
+  },
+  {
+    "id": 4333,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt Blanket Lined Detroit Jacket Black  Men’s xl ",
+    "price": 414.0,
+    "url": "https://www.ebay.com/itm/920252301708",
+    "photo": "https://i.ebayimg.com/images/g/chsAAeSwgeNrH1e4/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T13:41:28.367431+00:00"
   },
   {
     "id": 2516,
