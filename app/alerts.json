@@ -15248,6 +15248,22 @@
     "created_at": "2026-12-12T01:41:35.274412+00:00"
   },
   {
+    "id": 4359,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J97 CML Men's L Detroit Jacket Blanket Lined Camel Brown w/ Logo Rugged",
+    "price": 233.99,
+    "url": "https://www.ebay.com/itm/407433572475",
+    "photo": "https://i.ebayimg.com/images/g/zkgAAeSwX4trIDy8/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:42:33.857799+00:00"
+  },
+  {
     "id": 4353,
     "query": "j97 moss",
     "source": "ebay",
@@ -16142,6 +16158,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T04:55:43.877483+00:00"
+  },
+  {
+    "id": 4360,
+    "query": "j97 petrol",
+    "source": "etsy",
+    "title": "Carhartt J97 Detroit Jacket PTL Vintage Washed Charcoal Workwear Jacket | Black Quilted Lining",
+    "price": 249.99,
+    "url": "https://www.etsy.com/listing/4640044803/carhartt-j97-detroit-jacket-ptl-vintage",
+    "photo": "https://i.etsystatic.com/68415697/r/il/d32be4/9086614863/il_570xN.9086614863_cynj.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:42:34.070460+00:00"
   },
   {
     "id": 3677,
