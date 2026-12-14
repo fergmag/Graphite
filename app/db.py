@@ -715,6 +715,21 @@ def db_toggle_sold(listing_id: str) -> None:
         con.close()
 
 
+def db_mark_sold(listing_id: str) -> bool:
+    """Set sold=1 (idempotent — safe if a payment notification arrives twice).
+    Returns True if the listing was previously available."""
+    con = _connect()
+    try:
+        cur = con.execute(
+            "UPDATE listings SET sold = 1 WHERE id=? AND sold = 0",
+            (listing_id,),
+        )
+        con.commit()
+        return cur.rowcount > 0
+    finally:
+        con.close()
+
+
 def db_set_listing_photos(listing_id: str, photos: List[str]) -> None:
     con = _connect()
     try:

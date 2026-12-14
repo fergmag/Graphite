@@ -38,6 +38,7 @@ from app.db import (
     db_insert_listing,
     db_update_listing,
     db_toggle_sold,
+    db_mark_sold,
     db_delete_listing,
     db_set_listing_photos,
     db_load_archive,
@@ -811,11 +812,38 @@ def create_app() -> Flask:
                 },
             ],
             mode="payment",
+            metadata={"listing_id": str(listing["id"])},
             success_url=f"{base_url}/shop?success=1",
             cancel_url=f"{base_url}/shop?cancelled=1",
         )
 
         return jsonify({"ok": True, "url": session_obj.url}), 200
+
+    @app.post("/stripe/webhook")
+    def stripe_webhook():
+        """Stripe calls this after a payment completes — marks the listing sold."""
+        secret = os.environ.get("STRIPE_WEBHOOK_SECRET", "")
+        if not secret:
+            logging.error("STRIPE_WEBHOOK_SECRET not set — cannot verify webhook")
+            return jsonify({"ok": False}), 500
+        try:
+            event = stripe.Webhook.construct_event(
+                request.get_data(), request.headers.get("Stripe-Signature", ""), secret
+            )
+        except (ValueError, stripe.SignatureVerificationError):
+            return jsonify({"ok": False, "error": "Invalid signature"}), 400
+
+        if event["type"] in ("checkout.session.completed", "checkout.session.async_payment_succeeded"):
+            sess = event["data"]["object"]
+            if sess["payment_status"] == "paid":
+                try:
+                    listing_id = sess["metadata"]["listing_id"]
+                except KeyError:
+                    listing_id = None
+                if listing_id and db_mark_sold(listing_id):
+                    logging.info("Stripe: marked listing %s sold", listing_id)
+                    _persist_listings()
+        return jsonify({"ok": True}), 200
 
     # -----------------------
     # PayPal Checkout
@@ -859,6 +887,7 @@ def create_app() -> Flask:
                 "intent": "CAPTURE",
                 "purchase_units": [{
                     "description": listing["title"],
+                    "custom_id": str(listing["id"]),
                     "amount": {
                         "currency_code": "USD",
                         "value": total,
@@ -888,6 +917,14 @@ def create_app() -> Flask:
             timeout=10,
         )
         r.raise_for_status()
+        order = r.json()
+        if order.get("status") == "COMPLETED":
+            for pu in order.get("purchase_units", []):
+                for cap in (pu.get("payments") or {}).get("captures", []):
+                    listing_id = cap.get("custom_id") or pu.get("custom_id")
+                    if listing_id and db_mark_sold(listing_id):
+                        logging.info("PayPal: marked listing %s sold", listing_id)
+                        _persist_listings()
         return jsonify({"ok": True}), 200
 
     # -----------------------
