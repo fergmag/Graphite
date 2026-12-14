@@ -21664,6 +21664,22 @@
     "created_at": "2026-12-12T01:39:25.915785+00:00"
   },
   {
+    "id": 4347,
+    "query": "js1207",
+    "source": "ebay",
+    "title": "Vintage Carhartt J130 STM Storm Gray Hooded Jacket Flannel Lining Men’s Size XL",
+    "price": 140.49,
+    "url": "https://www.ebay.com/itm/138007771223",
+    "photo": "https://i.ebayimg.com/images/g/f6AAAeSwi9prH1Zc/s-l225.jpg",
+    "casp": 500.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:39:35.214545+00:00"
+  },
+  {
     "id": 3381,
     "query": "js1207",
     "source": "ebay",
@@ -21678,6 +21694,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:39:26.169472+00:00"
+  },
+  {
+    "id": 4346,
+    "query": "js1207",
+    "source": "ebay",
+    "title": "Vintage Carhartt Jacket Mens XL Green Hooded Firm Sherpa Lined Canvas J141 MOS",
+    "price": 150.49,
+    "url": "https://www.ebay.com/itm/138007770984",
+    "photo": "https://i.ebayimg.com/images/g/fAQAAeSwReBrH1fO/s-l225.jpg",
+    "casp": 500.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:39:35.207367+00:00"
   },
   {
     "id": 1564,
