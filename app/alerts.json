@@ -1008,6 +1008,22 @@
     "created_at": "2026-12-12T01:40:02.665021+00:00"
   },
   {
+    "id": 4256,
+    "query": "jq2472",
+    "source": "ebay",
+    "title": "Vintage Carhartt J22 Arctic Traditional Jacket Tan Distressed Men’s Workwear L",
+    "price": 72.0,
+    "url": "https://www.ebay.com/itm/117568012798",
+    "photo": "https://i.ebayimg.com/images/g/onEAAeSwf0lrHvvD/s-l225.jpg",
+    "casp": 850.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T01:40:08.336959+00:00"
+  },
+  {
     "id": 3486,
     "query": "jp1017",
     "source": "ebay",
@@ -1518,6 +1534,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T16:53:16.342099+00:00"
+  },
+  {
+    "id": 4257,
+    "query": "jq2472",
+    "source": "ebay",
+    "title": "Vintage Carhartt Jacket Mens L Brown J03 Made USA Duck Canvas Workwear Thermal",
+    "price": 80.0,
+    "url": "https://www.ebay.com/itm/198866723574",
+    "photo": "https://i.ebayimg.com/images/g/SpwAAeSwtHRrH0d-/s-l225.jpg",
+    "casp": 850.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T01:40:08.345143+00:00"
   },
   {
     "id": 4245,
@@ -17054,6 +17086,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T10:58:49.824358+00:00"
+  },
+  {
+    "id": 4258,
+    "query": "jq2472",
+    "source": "ebay",
+    "title": "Vintage 2006 Carhartt J22 DKB Mens Large Regular Quilted Faded Duck Work Jacket",
+    "price": 269.99,
+    "url": "https://www.ebay.com/itm/257897450326",
+    "photo": "https://i.ebayimg.com/images/g/GdwAAeSwtnBrHzF8/s-l225.jpg",
+    "casp": 850.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T01:40:08.368384+00:00"
   },
   {
     "id": 4056,
