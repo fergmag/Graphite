@@ -10064,6 +10064,22 @@
     "created_at": "2026-12-12T01:41:35.264621+00:00"
   },
   {
+    "id": 4296,
+    "query": "js1235",
+    "source": "ebay",
+    "title": "Carhartt J25 CHT Faded Brown Work Wear Jacket XL Chestnut Thermal Hood Vintage",
+    "price": 179.99,
+    "url": "https://www.ebay.com/itm/267463901230",
+    "photo": "https://i.ebayimg.com/images/g/cV8AAeSwlipo~kcl/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T07:39:16.261632+00:00"
+  },
+  {
     "id": 3989,
     "query": "jb0866",
     "source": "ebay",
