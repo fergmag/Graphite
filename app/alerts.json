@@ -2880,6 +2880,22 @@
     "created_at": "2026-12-12T01:38:00.163132+00:00"
   },
   {
+    "id": 4260,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Vintage Carhartt J25 MOS Moss Green Thermal Jacket Mens Large Large Tall Hooded",
+    "price": 99.99,
+    "url": "https://www.ebay.com/itm/198781373808",
+    "photo": "https://i.ebayimg.com/images/g/p1UAAeSwWutq8HwI/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T01:40:18.761459+00:00"
+  },
+  {
     "id": 3653,
     "query": "j97 moss",
     "source": "etsy",
@@ -8624,6 +8640,22 @@
     "created_at": "2026-12-12T01:39:15.981291+00:00"
   },
   {
+    "id": 4259,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Rare Carhartt J69 TAC Blu Active Jac Jacket - Large, Rugged Work Wear, Outdoors ",
+    "price": 161.0,
+    "url": "https://www.ebay.com/itm/920230183611",
+    "photo": "https://i.ebayimg.com/images/g/QK8AAeSwzmFrG0su/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T01:40:18.723676+00:00"
+  },
+  {
     "id": 4248,
     "query": "j65 blue",
     "source": "ebay",
@@ -10798,6 +10830,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:46.338444+00:00"
+  },
+  {
+    "id": 4261,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt C61 DPB blue work wear jacket Large",
+    "price": 194.98000000000002,
+    "url": "https://www.ebay.com/itm/406991558779",
+    "photo": "https://i.ebayimg.com/images/g/lFkAAeSw1zxqKfSe/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T01:40:18.777406+00:00"
   },
   {
     "id": 3520,
@@ -16638,6 +16686,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T04:55:41.282339+00:00"
+  },
+  {
+    "id": 4262,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt JQ243 green hooded work wear jacket",
+    "price": 264.98,
+    "url": "https://www.ebay.com/itm/407228044018",
+    "photo": "https://i.ebayimg.com/images/g/muoAAeSw9TBqreAy/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T01:40:18.959473+00:00"
   },
   {
     "id": 4033,
