@@ -1920,6 +1920,22 @@
     "created_at": "2026-12-12T01:41:35.304138+00:00"
   },
   {
+    "id": 4288,
+    "query": "jb0817",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt J03 BRN Canvas Thermal Lined Hooded Workwear Jacket - Sz L",
+    "price": 84.95,
+    "url": "https://www.ebay.com/itm/336060095552",
+    "photo": "https://i.ebayimg.com/images/g/CsAAAeSwqg1ocDoa/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T07:37:59.769894+00:00"
+  },
+  {
     "id": 4093,
     "query": "j97 crimson",
     "source": "ebay",
