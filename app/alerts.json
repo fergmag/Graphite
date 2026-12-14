@@ -17808,6 +17808,22 @@
     "created_at": "2026-11-24T04:55:49.873089+00:00"
   },
   {
+    "id": 4363,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt Active Jacket Quilt Lined Mens Large J68 HTG Hunter Green",
+    "price": 265.05,
+    "url": "https://www.ebay.com/itm/880196317971",
+    "photo": "https://i.ebayimg.com/images/g/HDwAAeSwGUZqo1-I/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:43:50.971211+00:00"
+  },
+  {
     "id": 3449,
     "query": "jq2472",
     "source": "ebay",
@@ -28192,6 +28208,22 @@
     "created_at": "2026-12-12T01:40:22.568254+00:00"
   },
   {
+    "id": 4364,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage Carhartt Blanket Lined Detroit Jacket Black  Men’s xl ",
+    "price": 365.0,
+    "url": "https://www.ebay.com/itm/920252301708",
+    "photo": "https://i.ebayimg.com/images/g/chsAAeSwgeNrH1e4/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:43:51.168730+00:00"
+  },
+  {
     "id": 4358,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -37582,6 +37614,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:57:52.492181+00:00"
+  },
+  {
+    "id": 4365,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt J01 Men’s Canvas Work Jacket Green Lined Full Zip 38 Regular",
+    "price": 985.0,
+    "url": "https://www.ebay.com/itm/800773604080",
+    "photo": "https://i.ebayimg.com/images/g/7uMAAeSwdSxqyDBx/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:43:51.357027+00:00"
   },
   {
     "id": 4320,
