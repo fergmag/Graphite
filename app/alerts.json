@@ -19328,6 +19328,22 @@
     "created_at": "2026-11-21T16:58:28.779971+00:00"
   },
   {
+    "id": 4357,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "90s Carhartt hooded burgundy Jacket quilted Duck Canvas Brick Red Men’s Large",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/900170451425",
+    "photo": "https://i.ebayimg.com/images/g/EMwAAeSwm7NrIDFn/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:42:04.139363+00:00"
+  },
+  {
     "id": 4175,
     "query": "j65 blue",
     "source": "ebay",
@@ -28126,6 +28142,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:40:22.568254+00:00"
+  },
+  {
+    "id": 4358,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Blanket Lined Detroit Jacket Black  Men’s xl ",
+    "price": 365.0,
+    "url": "https://www.ebay.com/itm/920252301708",
+    "photo": "https://i.ebayimg.com/images/g/chsAAeSwgeNrH1e4/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T19:42:04.458838+00:00"
   },
   {
     "id": 4220,
