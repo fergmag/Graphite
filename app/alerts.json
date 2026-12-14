@@ -13072,6 +13072,22 @@
     "created_at": "2026-12-12T01:40:22.869553+00:00"
   },
   {
+    "id": 4294,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Sherpa Hooded Detroit Mens Size L Moss Green Jacket J141 MOS",
+    "price": 210.0,
+    "url": "https://www.ebay.com/itm/307195457199",
+    "photo": "https://i.ebayimg.com/images/g/IA4AAeSwoQRqtE0e/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T07:39:05.664260+00:00"
+  },
+  {
     "id": 4035,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -17934,6 +17950,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T04:58:21.036342+00:00"
+  },
+  {
+    "id": 4295,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Thermal-Lined Hooded Active Jacket “Moss” J25 MOS Men’s Large",
+    "price": 279.99,
+    "url": "https://www.ebay.com/itm/147721933843",
+    "photo": "https://i.ebayimg.com/images/g/~NsAAeSwPoJqzrGB/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-14T07:39:05.759930+00:00"
   },
   {
     "id": 3471,
