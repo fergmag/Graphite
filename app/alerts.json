@@ -15024,6 +15024,22 @@
     "created_at": "2026-11-16T22:55:44.276978+00:00"
   },
   {
+    "id": 4427,
+    "query": "jq2472",
+    "source": "ebay",
+    "title": "Vintage Carhartt Sandstone Jacket Arctic Lined Mens Large J22 CHT Brown",
+    "price": 239.0,
+    "url": "https://www.ebay.com/itm/880207283733",
+    "photo": "https://i.ebayimg.com/images/g/4wkAAeSw3V1rIKYz/s-l225.jpg",
+    "casp": 850.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T07:40:16.468003+00:00"
+  },
+  {
     "id": 3217,
     "query": "js1237",
     "source": "ebay",
