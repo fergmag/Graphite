@@ -3536,6 +3536,22 @@
     "created_at": "2026-11-15T04:55:21.045854+00:00"
   },
   {
+    "id": 4376,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Men’s XL Brown Cotton Canvas Hooded Zip Jacket J130-M",
+    "price": 100.5,
+    "url": "https://www.ebay.com/itm/801000849550",
+    "photo": "https://i.ebayimg.com/images/g/StcAAeSwnYRrEmol/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:40:05.067806+00:00"
+  },
+  {
     "id": 4321,
     "query": "jb1236",
     "source": "ebay",
@@ -6750,6 +6766,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:39:26.057046+00:00"
+  },
+  {
+    "id": 4375,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt Mens J130 BRN Dyed PLUM Active Jacket Duck Quilt Fits L / XL",
+    "price": 143.0,
+    "url": "https://www.ebay.com/itm/147729625912",
+    "photo": "https://i.ebayimg.com/images/g/ZxwAAeSwzsVrGwq9/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:40:04.955095+00:00"
   },
   {
     "id": 3255,
