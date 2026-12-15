@@ -3808,6 +3808,22 @@
     "created_at": "2026-12-12T01:38:20.910492+00:00"
   },
   {
+    "id": 4416,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Red Santa Fe Canvas Like Carhartt Detroit jacket work wear XL faded",
+    "price": 105.0,
+    "url": "https://www.ebay.com/itm/227662261034",
+    "photo": "https://i.ebayimg.com/images/g/FqQAAeSws8RrGb88/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:43:37.371677+00:00"
+  },
+  {
     "id": 4412,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -37902,6 +37918,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T10:56:37.446262+00:00"
+  },
+  {
+    "id": 4415,
+    "query": "j43 hunter green",
+    "source": "grailed",
+    "title": "RARE! 90’s Vintage Carhartt J43 HTG Detroit Jacket",
+    "price": 1350.0,
+    "url": "https://www.grailed.com/listings/108360519",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/83682952d0ca4864812ef399cadd03b3",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:43:37.339376+00:00"
   },
   {
     "id": 3686,
