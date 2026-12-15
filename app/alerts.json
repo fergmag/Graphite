@@ -16096,6 +16096,22 @@
     "created_at": "2026-12-12T01:38:55.980797+00:00"
   },
   {
+    "id": 4381,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "VTG 2003 Carhartt C02 CLY Clay Red Chore Coat Jacket USA Blanket Lined XL Reg",
+    "price": 255.0,
+    "url": "https://www.ebay.com/itm/960313355002",
+    "photo": "https://i.ebayimg.com/images/g/jY0AAeSwCNhrIJMy/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:41:01.879500+00:00"
+  },
+  {
     "id": 4153,
     "query": "j97 timber",
     "source": "ebay",
@@ -19150,6 +19166,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:56:20.178267+00:00"
+  },
+  {
+    "id": 4383,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Mens XL Green Canvas Workwear Corduroy Collar J97 ARG",
+    "price": 316.0,
+    "url": "https://www.ebay.com/itm/287798222093",
+    "photo": "https://i.ebayimg.com/images/g/S5gAAeSwAeRq5oyP/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:41:02.371590+00:00"
+  },
+  {
+    "id": 4382,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit J97 Men's XL Black Canvas Lined Zip Workwear Jacket",
+    "price": 320.0,
+    "url": "https://www.ebay.com/itm/801039659525",
+    "photo": "https://i.ebayimg.com/images/g/5hAAAeSw8YBrHzLh/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:41:02.065700+00:00"
   },
   {
     "id": 4120,
@@ -38222,6 +38270,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T04:55:43.003687+00:00"
+  },
+  {
+    "id": 4380,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "RARE Vintage Carhartt J97 CRI Crimson Red Detroit Jacket Mens Size XL USA Made",
+    "price": 2999.99,
+    "url": "https://www.ebay.com/itm/880008663042",
+    "photo": "https://i.ebayimg.com/images/g/pZAAAeSw96NqzAxS/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:41:01.865743+00:00"
   },
   {
     "id": 3078,
