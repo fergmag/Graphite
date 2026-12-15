@@ -14496,6 +14496,22 @@
     "created_at": "2026-11-19T04:53:20.295633+00:00"
   },
   {
+    "id": 4419,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Carhartt Detroit Men’s L/Tall Black Blanket Lined Zip Jacket",
+    "price": 230.0,
+    "url": "https://www.ebay.com/itm/206699521074",
+    "photo": "https://i.ebayimg.com/images/g/NSwAAeSwKhBq97ZE/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T01:44:26.364076+00:00"
+  },
+  {
     "id": 4368,
     "query": "j65 blue",
     "source": "ebay",
