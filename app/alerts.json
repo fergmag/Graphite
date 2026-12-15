@@ -18416,6 +18416,22 @@
     "created_at": "2026-11-17T16:55:51.573917+00:00"
   },
   {
+    "id": 4482,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt Detroit Jacket  54 Tall JB115 Black USA Faded Distressed",
+    "price": 287.0,
+    "url": "https://www.ebay.com/itm/840162276280",
+    "photo": "https://i.ebayimg.com/images/g/CjAAAeSwQslrBa7Y/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T19:42:30.230571+00:00"
+  },
+  {
     "id": 4477,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -19006,6 +19022,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T16:58:28.779971+00:00"
+  },
+  {
+    "id": 4483,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J97 PTL Gray Cotton Duck Canvas Work Jacket Men's Small Regular Lined",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/327509935818",
+    "photo": "https://i.ebayimg.com/images/g/UkAAAeSwam9rIYdx/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T19:42:30.468880+00:00"
   },
   {
     "id": 4431,
@@ -23454,6 +23486,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-15T22:56:22.279192+00:00"
+  },
+  {
+    "id": 4479,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt Detroit J97 PTL Petrol Gray Jacket Blanket Lined Men's XLT - EXCELLENT",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/237250595933",
+    "photo": "https://i.ebayimg.com/images/g/eAgAAeSwrSFrIWbT/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T19:42:29.967761+00:00"
   },
   {
     "id": 3772,
@@ -31072,6 +31120,22 @@
     "created_at": "2026-11-15T04:55:11.269490+00:00"
   },
   {
+    "id": 4481,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vtg 2004 Carhartt J97 PTL Detroit Jacket Mens 2XL Petrol Blanket Lined USA Made",
+    "price": 329.99,
+    "url": "https://www.ebay.com/itm/407386490614",
+    "photo": "https://i.ebayimg.com/images/g/ZnwAAeSwHsRrBgWQ/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T19:42:30.164364+00:00"
+  },
+  {
     "id": 3672,
     "query": "j97 moss",
     "source": "etsy",
@@ -31086,6 +31150,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:35.685285+00:00"
+  },
+  {
+    "id": 4480,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J01 BLK Detroit Jacket Mens XL Black Blanket Lined Cotton Duck Canvas",
+    "price": 334.99,
+    "url": "https://www.ebay.com/itm/920233061073",
+    "photo": "https://i.ebayimg.com/images/g/6GEAAeSwLIVrGFVv/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-15T19:42:30.067495+00:00"
   },
   {
     "id": 3768,
