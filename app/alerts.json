@@ -3952,6 +3952,22 @@
     "created_at": "2026-12-12T01:39:16.158194+00:00"
   },
   {
+    "id": 4522,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Carhartt J02 Arctic Quilt Lined Duck Brown Beige Jacket Men’s Size 46 Vintage",
+    "price": 110.0,
+    "url": "https://www.ebay.com/itm/407395534546",
+    "photo": "https://i.ebayimg.com/images/g/XLYAAeSwGNRq6jtr/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:39:09.558945+00:00"
+  },
+  {
     "id": 3902,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -5086,6 +5102,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:21.178838+00:00"
+  },
+  {
+    "id": 4521,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt Arctic Quilt Lined Jacket Green Work Coat C26 MOS Adult XL",
+    "price": 124.99,
+    "url": "https://www.ebay.com/itm/227584539985",
+    "photo": "https://i.ebayimg.com/images/g/zDwAAeSwCjxq35JH/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:39:09.464470+00:00"
   },
   {
     "id": 3235,
@@ -21856,6 +21888,22 @@
     "created_at": "2026-11-21T04:56:40.876349+00:00"
   },
   {
+    "id": 4520,
+    "query": "js1236",
+    "source": "ebay",
+    "title": "Vintage Carhartt J22 Sandstone Jacket Arctic Quilt, Medium, Moss Green, USA nice",
+    "price": 401.95,
+    "url": "https://www.ebay.com/itm/206715913227",
+    "photo": "https://i.ebayimg.com/images/g/aVAAAeSwRP5rAJ3S/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:39:09.424369+00:00"
+  },
+  {
     "id": 4065,
     "query": "j97 moss",
     "source": "ebay",
@@ -24078,6 +24126,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:21.166097+00:00"
+  },
+  {
+    "id": 4519,
+    "query": "js1236",
+    "source": "grailed",
+    "title": "Carhartt JS1236 Large Detroit",
+    "price": 500.0,
+    "url": "https://www.grailed.com/listings/96146723",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/2ed3bc8c75494b43a22e8c207e970ca6",
+    "casp": 800.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:39:09.411205+00:00"
   },
   {
     "id": 4505,
