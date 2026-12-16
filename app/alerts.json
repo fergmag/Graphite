@@ -2720,6 +2720,22 @@
     "created_at": "2026-12-12T13:38:00.062206+00:00"
   },
   {
+    "id": 4517,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt Mens Navy Hooded Canvas Quilted Lined Full Zip Loose Fit Jacket - M",
+    "price": 98.5,
+    "url": "https://www.ebay.com/itm/366884454232",
+    "photo": "https://i.ebayimg.com/images/g/18QAAeSwSqdrIbo1/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:38:48.283474+00:00"
+  },
+  {
     "id": 4269,
     "query": "j97 moss",
     "source": "etsy",
@@ -14544,6 +14560,22 @@
     "created_at": "2026-11-17T22:58:32.270132+00:00"
   },
   {
+    "id": 4516,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt J02 Black Canvas Cotton Full Zip uJacket Men's 38",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/336942632763",
+    "photo": "https://i.ebayimg.com/images/g/XdcAAeSw-hprIH61/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:38:48.274791+00:00"
+  },
+  {
     "id": 4510,
     "query": "j65 brick",
     "source": "ebay",
@@ -18832,6 +18864,22 @@
     "created_at": "2026-12-12T01:41:55.490161+00:00"
   },
   {
+    "id": 4515,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "vintage carhartt detroit jacket in blue size medium",
+    "price": 370.0,
+    "url": "https://www.ebay.com/itm/397491453578",
+    "photo": "https://i.ebayimg.com/images/g/xKUAAeSwhJtpZl5L/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:38:48.263481+00:00"
+  },
+  {
     "id": 4450,
     "query": "j65 blue",
     "source": "ebay",
@@ -22240,6 +22288,22 @@
     "created_at": "2026-11-24T16:55:50.972035+00:00"
   },
   {
+    "id": 4512,
+    "query": "j65 blue",
+    "source": "grailed",
+    "title": "Carhartt J65 BLU Large",
+    "price": 1250.0,
+    "url": "https://www.grailed.com/listings/91822139",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/b2d17da32c9e45a89fa0ee72b5ffc8e6",
+    "casp": 2500.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:38:48.169229+00:00"
+  },
+  {
     "id": 4509,
     "query": "j65 brick",
     "source": "grailed",
@@ -22270,6 +22334,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T22:53:33.824893+00:00"
+  },
+  {
+    "id": 4513,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket J65 BLU",
+    "price": 1500.0,
+    "url": "https://www.ebay.com/itm/188018993256",
+    "photo": "https://i.ebayimg.com/images/g/QHoAAeSw1WRpgN96/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:38:48.184864+00:00"
   },
   {
     "id": 3693,
@@ -34222,6 +34302,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:43:15.378202+00:00"
+  },
+  {
+    "id": 4514,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "vintage carhartt j65 blu sandstone detroit jacket in blue size xl",
+    "price": 1700.0,
+    "url": "https://www.ebay.com/itm/376782222282",
+    "photo": "https://i.ebayimg.com/images/g/17cAAeSwlfxpQa-M/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:38:48.196840+00:00"
   },
   {
     "id": 4500,
