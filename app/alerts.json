@@ -2160,6 +2160,22 @@
     "created_at": "2026-11-17T10:57:24.976451+00:00"
   },
   {
+    "id": 4731,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Mens J130-M 104050 Washed Duck Insulated Active Jacket M Black Logo",
+    "price": 88.44999999999999,
+    "url": "https://www.ebay.com/itm/128253551079",
+    "photo": "https://i.ebayimg.com/images/g/XuwAAeSwq6lrIenp/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:40:02.253482+00:00"
+  },
+  {
     "id": 3492,
     "query": "jp1017",
     "source": "ebay",
@@ -6478,6 +6494,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-22T22:56:30.570040+00:00"
+  },
+  {
+    "id": 4732,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt Jacket Duck Navy Canvas Hooded Quilt Lined J130 MDT Mens Sz XL",
+    "price": 139.99,
+    "url": "https://www.ebay.com/itm/128251417369",
+    "photo": "https://i.ebayimg.com/images/g/7joAAeSw5zZrIGvc/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:40:02.465783+00:00"
   },
   {
     "id": 3535,
@@ -13342,6 +13374,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-16T01:42:31.561466+00:00"
+  },
+  {
+    "id": 4733,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt Active Jacket Quilt Lined Mens Small J140 BLK Black NWT NOS",
+    "price": 217.55,
+    "url": "https://www.ebay.com/itm/880210261493",
+    "photo": "https://i.ebayimg.com/images/g/CxoAAeSwXwlqqf4r/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:40:02.665619+00:00"
   },
   {
     "id": 3257,
