@@ -3120,6 +3120,22 @@
     "created_at": "2026-11-17T22:56:29.179848+00:00"
   },
   {
+    "id": 4726,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt USA J140 DNY Active Jacket - Large Regular - Navy Blue -original-xlnt..",
+    "price": 100.0,
+    "url": "https://www.ebay.com/itm/960261381210",
+    "photo": "https://i.ebayimg.com/images/g/d0QAAeSwvmNqd1SJ/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:38:44.701565+00:00"
+  },
+  {
     "id": 4463,
     "query": "js1207",
     "source": "ebay",
@@ -8622,6 +8638,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-15T01:40:26.249462+00:00"
+  },
+  {
+    "id": 4727,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Vintage Carhartt J02 BLK Quilted Lined Arctic Jacket Black Size XL? 2XL?",
+    "price": 162.95999999999998,
+    "url": "https://www.ebay.com/itm/336896554928",
+    "photo": "https://i.ebayimg.com/images/g/ElkAAeSwLhRpYJmG/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:38:44.716335+00:00"
   },
   {
     "id": 4123,
