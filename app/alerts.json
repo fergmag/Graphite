@@ -8448,6 +8448,22 @@
     "created_at": "2026-12-14T01:42:43.672623+00:00"
   },
   {
+    "id": 4746,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage USA Carhartt Detroit Jacket  Distressed Tan Sun Faded Tools size L",
+    "price": 159.99,
+    "url": "https://www.ebay.com/itm/206740000652",
+    "photo": "https://i.ebayimg.com/images/g/FDMAAeSwO31rDzXj/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:42:20.170687+00:00"
+  },
+  {
     "id": 3779,
     "query": "j97 petrol",
     "source": "etsy",
@@ -13582,6 +13598,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T16:55:47.380280+00:00"
+  },
+  {
+    "id": 4748,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt 1990s J02 Flannel-Lined Bomber Jacket",
+    "price": 220.0,
+    "url": "https://www.ebay.com/itm/407436336633",
+    "photo": "https://i.ebayimg.com/images/g/P90AAeSwpTFrIdC~/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:42:20.379369+00:00"
   },
   {
     "id": 4739,
@@ -24448,6 +24480,22 @@
     "created_at": "2026-11-17T04:57:36.892887+00:00"
   },
   {
+    "id": 4750,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket J97 PTL Men’s Large Faded Grey Blanket Lined",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/377701737598",
+    "photo": "https://i.ebayimg.com/images/g/mNoAAeSwyoVrEjFs/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:42:20.561956+00:00"
+  },
+  {
     "id": 4084,
     "query": "js1207",
     "source": "ebay",
@@ -27630,6 +27678,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-22T22:56:30.371578+00:00"
+  },
+  {
+    "id": 4749,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Mens rare vintage j97 PTL 90s cement Carhartt Detroit jacket Size M",
+    "price": 499.99,
+    "url": "https://www.ebay.com/itm/860237704914",
+    "photo": "https://i.ebayimg.com/images/g/NkgAAeSw4wxrIhyr/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 2,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:42:20.459470+00:00"
   },
   {
     "id": 4654,
@@ -31966,6 +32030,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-20T04:57:07.183317+00:00"
+  },
+  {
+    "id": 4747,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "VTG Carhartt Detroit Jacket Mens Large Gray J97 PTL Blanket Lined",
+    "price": 499.0,
+    "url": "https://www.ebay.com/itm/407436569336",
+    "photo": "https://i.ebayimg.com/images/g/3cUAAeSwirRrIhnq/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:42:20.368035+00:00"
   },
   {
     "id": 3889,
