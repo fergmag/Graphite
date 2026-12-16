@@ -13232,6 +13232,22 @@
     "created_at": "2026-12-12T01:41:55.657620+00:00"
   },
   {
+    "id": 4780,
+    "query": "j43 onyx",
+    "source": "ebay",
+    "title": "Carhartt J02 black Arctic work wear jacket",
+    "price": 214.98000000000002,
+    "url": "https://www.ebay.com/itm/407434156713",
+    "photo": "https://i.ebayimg.com/images/g/viAAAeSwd7drIKc3/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T13:43:23.251349+00:00"
+  },
+  {
     "id": 4448,
     "query": "j76 moss",
     "source": "ebay",
