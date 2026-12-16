@@ -5664,6 +5664,22 @@
     "created_at": "2026-11-17T04:57:04.689625+00:00"
   },
   {
+    "id": 4752,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Dark Gray Carhartt jacket detroit  Size Medium mens",
+    "price": 129.99,
+    "url": "https://www.ebay.com/itm/407434358399",
+    "photo": "https://i.ebayimg.com/images/g/QGQAAeSwpkprD7R3/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:42:48.763519+00:00"
+  },
+  {
     "id": 4491,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -22352,6 +22368,22 @@
     "created_at": "2026-12-14T07:39:26.663216+00:00"
   },
   {
+    "id": 4753,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Carhartt faded black Detroit work wear jacket",
+    "price": 314.98,
+    "url": "https://www.ebay.com/itm/407434112703",
+    "photo": "https://i.ebayimg.com/images/g/C3cAAeSw0z5rIKFv/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:42:48.868305+00:00"
+  },
+  {
     "id": 3503,
     "query": "jp1017",
     "source": "ebay",
@@ -30366,6 +30398,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:42:45.792039+00:00"
+  },
+  {
+    "id": 4751,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Vintage 90’s Carhartt J13 Black Santa Fe Red Quilted Lining Men Size XL Workwear",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/237251457466",
+    "photo": "https://i.ebayimg.com/images/g/wcEAAeSwIwxrIicT/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T07:42:48.716895+00:00"
   },
   {
     "id": 4354,
