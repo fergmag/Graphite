@@ -22848,6 +22848,22 @@
     "created_at": "2026-12-16T01:40:08.471479+00:00"
   },
   {
+    "id": 4667,
+    "query": "j43 burgundy",
+    "source": "grailed",
+    "title": "Carhartt J43 BRG Large",
+    "price": 450.0,
+    "url": "https://www.grailed.com/listings/91822222",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/f45019651b0140a7bec4c8a60617a91e",
+    "casp": 900.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:43:18.130630+00:00"
+  },
+  {
     "id": 4366,
     "query": "jb1215",
     "source": "ebay",
@@ -34736,6 +34752,22 @@
     "created_at": "2026-12-12T01:43:44.780080+00:00"
   },
   {
+    "id": 4668,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket Blanket Lined Mens Large J43 BRG Burgundy",
+    "price": 960.0,
+    "url": "https://www.ebay.com/itm/257375581724",
+    "photo": "https://i.ebayimg.com/images/g/-BYAAeSwZJxpnOhb/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:43:18.139659+00:00"
+  },
+  {
     "id": 3691,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -35150,6 +35182,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-17T22:56:28.969639+00:00"
+  },
+  {
+    "id": 4670,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt j43 brg sandstone Detroit jacket in burgundy size Large",
+    "price": 1000.0,
+    "url": "https://www.ebay.com/itm/286754061692",
+    "photo": "https://i.ebayimg.com/images/g/RkMAAeSwTPholU6~/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:43:18.157321+00:00"
   },
   {
     "id": 4534,
@@ -35646,6 +35694,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-14T01:42:56.436763+00:00"
+  },
+  {
+    "id": 4672,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Carhartt Men's Jacket J43brg Size XXL Faded purple And Blanket Inline",
+    "price": 1200.0,
+    "url": "https://www.ebay.com/itm/377018800050",
+    "photo": "https://i.ebayimg.com/images/g/uWkAAeSwkt9prd8n/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:43:18.180400+00:00"
+  },
+  {
+    "id": 4666,
+    "query": "j43 burgundy",
+    "source": "grailed",
+    "title": "Carhartt J43 BRG M Detroit",
+    "price": 1200.0,
+    "url": "https://www.grailed.com/listings/96445751",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/d7dcc68a7d4f4013a7292ef8b0d0dead",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:43:18.123364+00:00"
   },
   {
     "id": 3883,
@@ -36208,6 +36288,22 @@
     "created_at": "2026-12-12T01:41:55.355397+00:00"
   },
   {
+    "id": 4669,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket Blanket Lined Mens Medium J43 BRG Burgundy EUC",
+    "price": 1499.0,
+    "url": "https://www.ebay.com/itm/880151154353",
+    "photo": "https://i.ebayimg.com/images/g/3QAAAeSwZ5VrBnEv/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:43:18.149223+00:00"
+  },
+  {
     "id": 4601,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -36526,6 +36622,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-16T01:38:00.363292+00:00"
+  },
+  {
+    "id": 4671,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Carhartt Detroit jacket J43 BRG Flannel Lined Collared Zip Men's Size Large ",
+    "price": 1950.0,
+    "url": "https://www.ebay.com/itm/377155667965",
+    "photo": "https://i.ebayimg.com/images/g/TRgAAeSweDNp9O97/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-16T01:43:18.166425+00:00"
   },
   {
     "id": 4249,
