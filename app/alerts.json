@@ -17616,6 +17616,22 @@
     "created_at": "2026-11-17T16:55:51.573917+00:00"
   },
   {
+    "id": 4823,
+    "query": "j65 brick",
+    "source": "ebay",
+    "title": "Carhartt J68 BRK Faded Hooded Work Wear Jacket Mens XL",
+    "price": 286.98,
+    "url": "https://www.ebay.com/itm/820490697860",
+    "photo": "https://i.ebayimg.com/images/g/hZUAAeSw2J5rIybf/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-17T01:38:33.473989+00:00"
+  },
+  {
     "id": 4493,
     "query": "j76 moss",
     "source": "ebay",
@@ -18254,6 +18270,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T16:58:28.779971+00:00"
+  },
+  {
+    "id": 4822,
+    "query": "j65 brick",
+    "source": "ebay",
+    "title": "Carhartt J01 BLK Black Cotton Canvas Work Jacket Zip Pockets Mens 42",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/267874209210",
+    "photo": "https://i.ebayimg.com/images/g/USsAAeSwt1drIryG/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-17T01:38:33.464293+00:00"
   },
   {
     "id": 4538,
