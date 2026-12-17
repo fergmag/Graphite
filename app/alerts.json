@@ -36384,6 +36384,22 @@
     "created_at": "2026-11-17T22:56:28.969639+00:00"
   },
   {
+    "id": 4847,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket J97 BRG Burgundy Blanket Lined J43 brg Mens M - ",
+    "price": 1000.0,
+    "url": "https://www.ebay.com/itm/820243267173",
+    "photo": "https://i.ebayimg.com/images/g/InYAAeSwL-pq0Ump/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-17T01:41:50.158915+00:00"
+  },
+  {
     "id": 4707,
     "query": "j76 moss",
     "source": "grailed",
