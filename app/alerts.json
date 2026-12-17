@@ -12320,6 +12320,22 @@
     "created_at": "2026-11-17T04:55:41.377508+00:00"
   },
   {
+    "id": 4926,
+    "query": "j97 crimson",
+    "source": "etsy",
+    "title": "Vintage Carhartt Detroit Jacket J97 CRI",
+    "price": 200.0,
+    "url": "https://www.etsy.com/listing/4642748512/vintage-carhartt-detroit-jacket-j97-cri",
+    "photo": "https://i.etsystatic.com/69434105/r/il/81f2c3/9058375702/il_570xN.9058375702_lmj5.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-17T19:41:13.165499+00:00"
+  },
+  {
     "id": 4843,
     "query": "j97 moss",
     "source": "etsy",
@@ -21310,6 +21326,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-14T07:40:57.266179+00:00"
+  },
+  {
+    "id": 4925,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt J001 Jet Black Detroit Jacket",
+    "price": 508.0,
+    "url": "https://www.ebay.com/itm/801051632887",
+    "photo": "https://i.ebayimg.com/images/g/q3wAAeSw3V1rI0n6/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-17T19:41:12.957992+00:00"
   },
   {
     "id": 4229,
@@ -39518,6 +39550,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:40:55.386521+00:00"
+  },
+  {
+    "id": 4924,
+    "query": "j97 crimson",
+    "source": "ebay",
+    "title": "Carhartt J97CRI Men's Medium Regular Crimson Vintage",
+    "price": 4000.0,
+    "url": "https://www.ebay.com/itm/820493304135",
+    "photo": "https://i.ebayimg.com/images/g/JmoAAeSw6K1rI~3c/s-l225.jpg",
+    "casp": 2700.0,
+    "deal_score": 1,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-17T19:41:12.648903+00:00"
   },
   {
     "id": 4559,
