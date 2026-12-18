@@ -18144,6 +18144,22 @@
     "created_at": "2026-12-12T01:39:06.266661+00:00"
   },
   {
+    "id": 5069,
+    "query": "j97 moss",
+    "source": "etsy",
+    "title": "Vintage Carhartt J97 Detroit Jacket MOS Green",
+    "price": 289.99,
+    "url": "https://www.etsy.com/listing/4637299522/vintage-carhartt-j97-detroit-jacket-mos",
+    "photo": "https://i.etsystatic.com/66099995/r/il/db78cc/9018554670/il_570xN.9018554670_v3rv.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T13:41:30.459727+00:00"
+  },
+  {
     "id": 3558,
     "query": "j97 crimson",
     "source": "etsy",
@@ -33422,6 +33438,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-24T04:56:31.876271+00:00"
+  },
+  {
+    "id": 5068,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 MOS Detroit Jacket Moss Green Size XL Blanket Lined 2007",
+    "price": 524.99,
+    "url": "https://www.ebay.com/itm/801057126731",
+    "photo": "https://i.ebayimg.com/images/g/1y0AAeSwyk1qTtba/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T13:41:29.759163+00:00"
   },
   {
     "id": 3796,
