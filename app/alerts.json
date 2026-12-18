@@ -8976,6 +8976,22 @@
     "created_at": "2026-11-19T22:55:47.180508+00:00"
   },
   {
+    "id": 5045,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "Vintage Carhartt J03 JR105 Black Duck Active Jacket Thermal Lined Distressed L",
+    "price": 168.61,
+    "url": "https://www.ebay.com/itm/377742621823",
+    "photo": "https://i.ebayimg.com/images/g/YZkAAeSw9xRrJEx1/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T07:42:50.464533+00:00"
+  },
+  {
     "id": 5016,
     "query": "j65 blue",
     "source": "ebay",
@@ -15214,6 +15230,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-18T04:54:59.974519+00:00"
+  },
+  {
+    "id": 5044,
+    "query": "j43 chestnut",
+    "source": "ebay",
+    "title": "2004 Carhartt Detroit J146 Chestnut blanket-lined Sandstone duck Workwear Jacket",
+    "price": 250.0,
+    "url": "https://www.ebay.com/itm/820495133533",
+    "photo": "https://i.ebayimg.com/images/g/B3gAAeSwl2xrJJsg/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T07:42:50.413545+00:00"
   },
   {
     "id": 5040,
