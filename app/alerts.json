@@ -10800,6 +10800,22 @@
     "created_at": "2026-12-12T01:38:00.057452+00:00"
   },
   {
+    "id": 5099,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt J06 HTG Active Jacket Mens Large Hunter Green Canvas USA",
+    "price": 190.0,
+    "url": "https://www.ebay.com/itm/117571343394",
+    "photo": "https://i.ebayimg.com/images/g/YGkAAeSw0j9rItEO/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T19:43:23.950365+00:00"
+  },
+  {
     "id": 3149,
     "query": "jb0873",
     "source": "ebay",
@@ -25342,6 +25358,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T07:37:59.752029+00:00"
+  },
+  {
+    "id": 5100,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt J01 BLK Detroit Jacket Mens XL Black Blanket Lined Cotton Duck Canvas",
+    "price": 309.99,
+    "url": "https://www.ebay.com/itm/920233061073",
+    "photo": "https://i.ebayimg.com/images/g/6GEAAeSwLIVrGFVv/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T19:43:24.458970+00:00"
   },
   {
     "id": 3713,
