@@ -544,6 +544,22 @@
     "created_at": "2026-12-12T01:38:56.070887+00:00"
   },
   {
+    "id": 5009,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Carhartt J25 CML Brown Canvas Full Zip Hooded Lined Jacket Men’s XL Reg",
+    "price": 60.0,
+    "url": "https://www.ebay.com/itm/920266709696",
+    "photo": "https://i.ebayimg.com/images/g/Yc4AAeSwTbhrJFSi/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T01:44:15.758595+00:00"
+  },
+  {
     "id": 4949,
     "query": "jb0817",
     "source": "ebay",
@@ -12768,6 +12784,22 @@
     "created_at": "2026-12-12T01:41:55.657620+00:00"
   },
   {
+    "id": 5010,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Carhartt J141 BLK black hooded work wear jacket",
+    "price": 214.98000000000002,
+    "url": "https://www.ebay.com/itm/407420676208",
+    "photo": "https://i.ebayimg.com/images/g/~38AAeSw9EJrGKsc/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T01:44:15.774430+00:00"
+  },
+  {
     "id": 4819,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -20750,6 +20782,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:20.943642+00:00"
+  },
+  {
+    "id": 5011,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Vintage Carhartt J14 MDT Men's Navy Full Zip Work Jacket Size XL Corduroy Collar",
+    "price": 200.0,
+    "url": "https://www.ebay.com/itm/801039559095",
+    "photo": "https://i.ebayimg.com/images/g/wwIAAeSwDglrHyQL/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T01:44:15.859930+00:00"
   },
   {
     "id": 1583,
