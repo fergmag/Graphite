@@ -8096,6 +8096,22 @@
     "created_at": "2026-12-12T01:40:12.326459+00:00"
   },
   {
+    "id": 5028,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt green hooded work wear jacket",
+    "price": 154.98000000000002,
+    "url": "https://www.ebay.com/itm/407413853797",
+    "photo": "https://i.ebayimg.com/images/g/rxkAAeSwARhrFKqS/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T07:40:25.269748+00:00"
+  },
+  {
     "id": 4764,
     "query": "jp1017",
     "source": "ebay",
@@ -12910,6 +12926,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:55.657620+00:00"
+  },
+  {
+    "id": 5027,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt blue hooded work wear jacket",
+    "price": 214.98000000000002,
+    "url": "https://www.ebay.com/itm/407196134503",
+    "photo": "https://i.ebayimg.com/images/g/oxQAAeSwJSJqnM1P/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T07:40:25.169307+00:00"
   },
   {
     "id": 5010,
@@ -24590,6 +24622,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:55.868174+00:00"
+  },
+  {
+    "id": 5026,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt JQ1 002 Men's Quilted Flannel Lined Firm Duck Active Jacket Sz L USA",
+    "price": 312.94,
+    "url": "https://www.ebay.com/itm/820495290098",
+    "photo": "https://i.ebayimg.com/images/g/3gQAAeSwQt5rJKme/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T07:40:25.118471+00:00"
   },
   {
     "id": 1882,
