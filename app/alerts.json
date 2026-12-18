@@ -13744,6 +13744,22 @@
     "created_at": "2026-12-12T13:40:50.266225+00:00"
   },
   {
+    "id": 5056,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Vintage Carhartt JQ296 Mens Medium Green Hooded Canvas Work Jacket USA",
+    "price": 223.25,
+    "url": "https://www.ebay.com/itm/206775561428",
+    "photo": "https://i.ebayimg.com/images/g/LWQAAeSw3YZrHJl-/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T07:44:18.080404+00:00"
+  },
+  {
     "id": 4942,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -22638,6 +22654,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-18T01:41:31.665676+00:00"
+  },
+  {
+    "id": 5055,
+    "query": "j76 cement",
+    "source": "ebay",
+    "title": "Carhartt JQ1 002 Men's Quilted Flannel Lined Firm Duck Active Jacket Sz L USA",
+    "price": 312.94,
+    "url": "https://www.ebay.com/itm/820495290098",
+    "photo": "https://i.ebayimg.com/images/g/3gQAAeSwQt5rJKme/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-18T07:44:18.067009+00:00"
   },
   {
     "id": 3793,
