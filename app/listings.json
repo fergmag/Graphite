@@ -5,10 +5,16 @@
     "size": "M",
     "price": 1000.0,
     "description": "1999 J22 Onyx Arctic",
-    "photos": [],
+    "photos": [
+      "https://res.cloudinary.com/dniduygdg/image/upload/v1797645393/graphite/dqgbawaajchlyi7clgxx.jpg",
+      "https://res.cloudinary.com/dniduygdg/image/upload/v1797645394/graphite/puebvi4c9rn0zf1rqbdd.jpg",
+      "https://res.cloudinary.com/dniduygdg/image/upload/v1797645394/graphite/gx3adssovfrqfs3ifvgj.jpg",
+      "https://res.cloudinary.com/dniduygdg/image/upload/v1797645395/graphite/zizgdxhjyfgh1msamfqu.jpg",
+      "https://res.cloudinary.com/dniduygdg/image/upload/v1797645396/graphite/igyuwuegydgzxmxctahd.jpg"
+    ],
     "sold": false,
     "created_at": "2026-12-19",
-    "position": -1,
+    "position": 0,
     "condition": ""
   },
   {
@@ -26,7 +32,7 @@
     ],
     "sold": true,
     "created_at": "2026-11-07",
-    "position": 0,
+    "position": 1,
     "condition": null
   },
   {
@@ -44,8 +50,8 @@
     ],
     "sold": true,
     "created_at": "2026-11-04",
-    "position": 1,
-    "condition": ""
+    "position": 2,
+    "condition": null
   },
   {
     "id": "35c3f62f9e",
@@ -62,7 +68,7 @@
     ],
     "sold": false,
     "created_at": "2026-10-16",
-    "position": 2,
+    "position": 3,
     "condition": null
   },
   {
@@ -80,7 +86,7 @@
     ],
     "sold": true,
     "created_at": "2026-10-15",
-    "position": 3,
+    "position": 4,
     "condition": null
   },
   {
@@ -97,7 +103,7 @@
     ],
     "sold": true,
     "created_at": "2026-10-15",
-    "position": 4,
+    "position": 5,
     "condition": null
   },
   {
@@ -115,7 +121,7 @@
     ],
     "sold": true,
     "created_at": "2026-10-08",
-    "position": 5,
+    "position": 6,
     "condition": null
   },
   {
@@ -133,7 +139,7 @@
     ],
     "sold": true,
     "created_at": "2026-09-24",
-    "position": 6,
+    "position": 7,
     "condition": null
   },
   {
@@ -151,7 +157,7 @@
     ],
     "sold": true,
     "created_at": "2026-09-24",
-    "position": 7,
+    "position": 8,
     "condition": null
   },
   {
@@ -169,7 +175,7 @@
     ],
     "sold": true,
     "created_at": "2026-09-24",
-    "position": 8,
+    "position": 9,
     "condition": null
   },
   {
@@ -188,7 +194,7 @@
     ],
     "sold": true,
     "created_at": "2026-09-06",
-    "position": 9,
+    "position": 10,
     "condition": null
   },
   {
@@ -206,7 +212,7 @@
     ],
     "sold": true,
     "created_at": "2026-08-30",
-    "position": 10,
+    "position": 11,
     "condition": null
   },
   {
@@ -225,7 +231,7 @@
     ],
     "sold": true,
     "created_at": "2026-08-30",
-    "position": 11,
+    "position": 12,
     "condition": null
   },
   {
@@ -243,7 +249,7 @@
     ],
     "sold": true,
     "created_at": "2026-08-12",
-    "position": 12,
+    "position": 13,
     "condition": null
   },
   {
@@ -263,7 +269,7 @@
     ],
     "sold": true,
     "created_at": "2026-07-23",
-    "position": 13,
+    "position": 14,
     "condition": null
   },
   {
@@ -280,7 +286,7 @@
     ],
     "sold": true,
     "created_at": "2026-07-15",
-    "position": 14,
+    "position": 15,
     "condition": null
   },
   {
@@ -298,7 +304,7 @@
     ],
     "sold": true,
     "created_at": "2026-07-09",
-    "position": 15,
+    "position": 16,
     "condition": null
   },
   {
@@ -316,7 +322,7 @@
     ],
     "sold": true,
     "created_at": "2026-07-09",
-    "position": 16,
+    "position": 17,
     "condition": null
   },
   {
@@ -333,7 +339,7 @@
     ],
     "sold": true,
     "created_at": "2026-06-19",
-    "position": 17,
+    "position": 18,
     "condition": null
   },
   {
@@ -354,7 +360,7 @@
     ],
     "sold": true,
     "created_at": "2026-06-19",
-    "position": 18,
+    "position": 19,
     "condition": null
   }
 ]
