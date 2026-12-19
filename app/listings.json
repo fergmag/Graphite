@@ -1,5 +1,17 @@
 [
   {
+    "id": "9c8915b574",
+    "title": "J22 ONX",
+    "size": "M",
+    "price": 1000.0,
+    "description": "1999 J22 Onyx Arctic",
+    "photos": [],
+    "sold": false,
+    "created_at": "2026-12-19",
+    "position": -1,
+    "condition": ""
+  },
+  {
     "id": "bf0eb47b23",
     "title": "J97 MOS",
     "size": "M",
