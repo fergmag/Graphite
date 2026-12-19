@@ -620,6 +620,59 @@
         document.getElementById('arcPhotoCount').textContent = n > 0 ? `${n} photo${n > 1 ? 's' : ''} selected` : '';
       });
 
+      // ── Photo uploads: shrink in the browser, then submit with progress + errors ──
+      const MAX_PHOTO_EDGE = 2000;
+      async function shrinkPhoto(file) {
+        try {
+          const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
+          const scale = Math.min(1, MAX_PHOTO_EDGE / Math.max(bmp.width, bmp.height));
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.round(bmp.width * scale);
+          canvas.height = Math.round(bmp.height * scale);
+          canvas.getContext('2d').drawImage(bmp, 0, 0, canvas.width, canvas.height);
+          const blob = await new Promise(r => canvas.toBlob(r, 'image/jpeg', 0.85));
+          if (!blob || blob.size >= file.size) return file;
+          return new File([blob], file.name.replace(/\.[^.]+$/, '') + '.jpg', { type: 'image/jpeg' });
+        } catch (e) {
+          return file; // browser can't read it (e.g. HEIC in Chrome) — send the original
+        }
+      }
+      document.querySelectorAll('form').forEach(form => {
+        const input = form.querySelector('input[type="file"][name="photos"]');
+        if (!input) return;
+        form.addEventListener('submit', async e => {
+          e.preventDefault();
+          const btn = form.querySelector('button[type="submit"], button:not([type])');
+          const btnText = btn ? btn.textContent : '';
+          const files = Array.from(input.files);
+          if (btn) { btn.disabled = true; btn.textContent = files.length ? `Preparing ${files.length} photo${files.length > 1 ? 's' : ''}…` : 'Saving…'; }
+          try {
+            const fd = new FormData(form);
+            fd.delete('photos');
+            for (const f of files) fd.append('photos', await shrinkPhoto(f));
+            if (btn && files.length) btn.textContent = 'Uploading…';
+            const res = await fetch(form.action, { method: 'POST', body: fd });
+            if (!res.ok) throw new Error(`Server said ${res.status}`);
+            const anchor = form.action.includes('/admin/archive') ? '#archive' : '#listings';
+            const dest = new URL(res.url);
+            if (dest.pathname !== '/admin') { window.location.href = res.url; return; }
+            const target = dest.pathname + dest.search;
+            if (target === location.pathname + location.search) { location.hash = anchor; location.reload(); }
+            else window.location.href = target + anchor;
+          } catch (err) {
+            if (btn) { btn.disabled = false; btn.textContent = btnText; }
+            alert(`Upload didn't go through (${err.message}). Nothing was lost — try again, or try fewer photos at once.`);
+          }
+        });
+      });
+      {
+        const pe = new URLSearchParams(location.search).get('photo_errors');
+        if (pe) {
+          history.replaceState(null, '', '/admin' + location.hash);
+          alert(`Saved, but ${pe} photo${pe > 1 ? 's' : ''} failed to upload. Edit the listing to add ${pe > 1 ? 'them' : 'it'} again.`);
+        }
+      }
+
       // ── Estimator ──
       function setStatus(msg) { $('status').textContent = `Status: ${msg}`; }
 

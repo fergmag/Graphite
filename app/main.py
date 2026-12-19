@@ -352,6 +352,22 @@ def create_app() -> Flask:
             log.error("[local-photo] Save failed: %s", e)
             return None
 
+    def _save_photos(files):
+        """Upload every photo; return (saved_urls, number_that_failed)."""
+        saved, failed = [], 0
+        for f in files:
+            if f and f.filename:
+                p = _save_photo(f)
+                if p:
+                    saved.append(p)
+                else:
+                    failed += 1
+        return saved, failed
+
+    def _admin_redirect(anchor: str, failed: int = 0):
+        q = f"?photo_errors={failed}" if failed else ""
+        return redirect(f"/admin{q}#{anchor}")
+
     @app.template_filter("photo_url")
     def photo_url_filter(photo: str) -> str:
         """Return the correct URL for a photo — Cloudinary URL or local /photos/ path."""
@@ -434,10 +450,7 @@ def create_app() -> Flask:
         condition   = request.form.get("condition", "").strip()
         if not title or not price:
             return redirect("/admin#listings")
-        photos = []
-        for f in request.files.getlist("photos"):
-            if f and f.filename:
-                _p = _save_photo(f); photos.append(_p) if _p else None
+        photos, failed = _save_photos(request.files.getlist("photos"))
         db_insert_listing({
             "id": uuid.uuid4().hex[:10],
             "title": title,
@@ -450,7 +463,7 @@ def create_app() -> Flask:
             "created_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         })
         _persist_listings()
-        return redirect("/admin#listings")
+        return _admin_redirect("listings", failed)
 
     @app.post("/admin/toggle-sold/<listing_id>")
     @_login_required
@@ -474,10 +487,7 @@ def create_app() -> Flask:
         price     = request.form.get("price", "").strip()
         desc      = request.form.get("description", "").strip()
         condition = request.form.get("condition", "").strip()
-        new_photos = []
-        for f in request.files.getlist("photos"):
-            if f and f.filename:
-                _p = _save_photo(f); new_photos.append(_p) if _p else None
+        new_photos, failed = _save_photos(request.files.getlist("photos"))
         fields: Dict[str, Any] = {"title": title, "size": size, "description": desc, "condition": condition}
         if price:
             try: fields["price"] = float(price)
@@ -486,7 +496,7 @@ def create_app() -> Flask:
             fields["photos"] = new_photos
         db_update_listing(listing_id, fields)
         _persist_listings()
-        return redirect("/admin#listings")
+        return _admin_redirect("listings", failed)
 
     @app.post("/admin/remove-photo/<listing_id>/<int:idx>")
     @_login_required
@@ -732,26 +742,20 @@ def create_app() -> Flask:
         if not title:
             return redirect("/admin#archive")
         text = request.form.get("text", "").strip()
-        photos = []
-        for f in request.files.getlist("photos"):
-            if f and f.filename:
-                _p = _save_photo(f); photos.append(_p) if _p else None
+        photos, failed = _save_photos(request.files.getlist("photos"))
         db_add_section(uuid.uuid4().hex[:10], title, text=text, photos=photos)
         _persist_archive()
-        return redirect("/admin#archive")
+        return _admin_redirect("archive", failed)
 
     @app.post("/admin/archive/edit-section/<sid>")
     @_login_required
     def archive_edit_section(sid):
         title = request.form.get("title", "").strip()
         text  = request.form.get("text", "").strip()
-        photos = []
-        for f in request.files.getlist("photos"):
-            if f and f.filename:
-                _p = _save_photo(f); photos.append(_p) if _p else None
+        photos, failed = _save_photos(request.files.getlist("photos"))
         db_update_section(sid, {"title": title, "text": text, "photos": photos or None})
         _persist_archive()
-        return redirect("/admin#archive")
+        return _admin_redirect("archive", failed)
 
     @app.post("/admin/archive/delete-section/<sid>")
     @_login_required
