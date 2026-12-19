@@ -4944,6 +4944,22 @@
     "created_at": "2026-12-12T01:40:02.578478+00:00"
   },
   {
+    "id": 5111,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 BLK USA Made Loose Fit Duck Active Jacket Mens L",
+    "price": 116.99,
+    "url": "https://www.ebay.com/itm/407442821394",
+    "photo": "https://i.ebayimg.com/images/g/oDgAAeSw4RhrJcvW/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-19T01:39:58.875549+00:00"
+  },
+  {
     "id": 4421,
     "query": "j65 blue",
     "source": "ebay",
@@ -15214,6 +15230,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T04:55:43.877483+00:00"
+  },
+  {
+    "id": 5110,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Vintage Carhartt Blanket-Lined Denim Chore Coat “Darkstone” C59 DST Men’s Large",
+    "price": 249.99,
+    "url": "https://www.etsy.com/listing/4619904122/vintage-carhartt-blanket-lined-denim",
+    "photo": "https://i.etsystatic.com/27753259/r/il/483fc9/8927584665/il_570xN.8927584665_cwhu.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-19T01:39:58.866018+00:00"
   },
   {
     "id": 5090,
