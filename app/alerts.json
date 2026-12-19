@@ -4944,6 +4944,22 @@
     "created_at": "2026-12-12T01:40:02.578478+00:00"
   },
   {
+    "id": 2447,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 BLK Black Duck Active Jacket Mens Large Made in USA",
+    "price": 116.99,
+    "url": "https://www.ebay.com/itm/407442820049",
+    "photo": "https://i.ebayimg.com/images/g/lD8AAeSwredrJcup/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-19T07:46:28.364514+00:00"
+  },
+  {
     "id": 310,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -5070,6 +5086,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-21T04:52:44.356211+00:00"
+  },
+  {
+    "id": 2448,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "VTG Carhartt Jacket Mens Large J140 Black Quilted Full Zip Union Workwear USA",
+    "price": 117.64999999999999,
+    "url": "https://www.ebay.com/itm/920204207628",
+    "photo": "https://i.ebayimg.com/images/g/8BwAAeSwQa9q4Yxa/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-19T07:46:28.476000+00:00"
   },
   {
     "id": 318,
@@ -35886,6 +35918,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:00.013149+00:00"
+  },
+  {
+    "id": 2449,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Denim Jacket J110DST Size 2XL Blanket Lined Rare",
+    "price": 799.99,
+    "url": "https://www.ebay.com/itm/407443222026",
+    "photo": "https://i.ebayimg.com/images/g/59kAAeSwEP1rJhmY/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-19T07:46:28.486134+00:00"
   },
   {
     "id": 2243,
