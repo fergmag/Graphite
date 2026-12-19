@@ -1344,6 +1344,22 @@
     "created_at": "2026-12-12T01:38:00.295592+00:00"
   },
   {
+    "id": 5107,
+    "query": "js1237",
+    "source": "ebay",
+    "title": "Vintage Carhartt Moss Green Duck Canvas Sherpa Lined Hooded Jacket Mens XL J141",
+    "price": 76.49,
+    "url": "https://www.ebay.com/itm/168935492083",
+    "photo": "https://i.ebayimg.com/images/g/hJUAAeSwhPJqjj42/s-l225.jpg",
+    "casp": 2000.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-19T01:38:54.490578+00:00"
+  },
+  {
     "id": 3416,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -3870,6 +3886,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:55.842606+00:00"
+  },
+  {
+    "id": 5108,
+    "query": "js1237",
+    "source": "ebay",
+    "title": "Carhartt Mens Iconic J140 Firm Duck Active Jac Gravel Insulated Hooded Jacket",
+    "price": 103.99,
+    "url": "https://www.ebay.com/itm/257903941587",
+    "photo": "https://i.ebayimg.com/images/g/vn0AAeSwHX5rJWt0/s-l225.jpg",
+    "casp": 2000.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-19T01:38:54.660794+00:00"
   },
   {
     "id": 4426,
