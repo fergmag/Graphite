@@ -10256,6 +10256,22 @@
     "created_at": "2026-12-12T01:41:35.264621+00:00"
   },
   {
+    "id": 2523,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Carhartt J97 MOS Green Blanket Lined Work Jacket Men's Size 4XL Tall Detroit",
+    "price": 179.99,
+    "url": "https://www.ebay.com/itm/840234270551",
+    "photo": "https://i.ebayimg.com/images/g/jfQAAeSw35Fq6JlE/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-20T01:48:13.482152+00:00"
+  },
+  {
     "id": 629,
     "query": "js1235",
     "source": "ebay",
@@ -30544,6 +30560,22 @@
     "created_at": "2026-12-12T01:42:29.088315+00:00"
   },
   {
+    "id": 2522,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Carhartt J97 MOS Sandstone Lined Zip Canvas Workwear Jacket 2XL Green",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/407444792752",
+    "photo": "https://i.ebayimg.com/images/g/DWEAAeSwI6FrJyRO/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-20T01:48:12.780951+00:00"
+  },
+  {
     "id": 1900,
     "query": "j97 petrol",
     "source": "ebay",
@@ -34670,6 +34702,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-17T01:43:28.966143+00:00"
+  },
+  {
+    "id": 2524,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt Men’s J97 MOS Moss Green Detroit Blanket Lined Large Jacket",
+    "price": 615.0,
+    "url": "https://www.ebay.com/itm/920218643552",
+    "photo": "https://i.ebayimg.com/images/g/xPoAAeSweXtrEvol/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-20T01:48:13.573720+00:00"
   },
   {
     "id": 2514,
