@@ -31872,6 +31872,22 @@
     "created_at": "2026-12-12T01:40:22.790430+00:00"
   },
   {
+    "id": 2555,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket Size XL USA Made Blue Distressed RARE (J64PTL)",
+    "price": 362.99,
+    "url": "https://www.ebay.com/itm/147706200881",
+    "photo": "https://i.ebayimg.com/images/g/xeQAAeSwE9lrDkNL/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-20T07:49:10.578279+00:00"
+  },
+  {
     "id": 1957,
     "query": "j97 timber",
     "source": "ebay",
