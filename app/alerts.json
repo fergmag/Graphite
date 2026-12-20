@@ -23984,6 +23984,22 @@
     "created_at": "2026-12-19T13:48:14.274435+00:00"
   },
   {
+    "id": 2541,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt Detroit Blanket Lined Jacket J001 BRN USA Sz L Tall Workwear Full Zip",
+    "price": 449.99,
+    "url": "https://www.ebay.com/itm/840231886021",
+    "photo": "https://i.ebayimg.com/images/g/0acAAeSwj2hrJWed/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-20T01:50:29.376178+00:00"
+  },
+  {
     "id": 1485,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -25486,6 +25502,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-23T16:57:53.670197+00:00"
+  },
+  {
+    "id": 2540,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage Carhartt J14 MDT Men's Navy Full Zip Work Jacket Size XL Corduroy Collar",
+    "price": 350.0,
+    "url": "https://www.ebay.com/itm/801062471560",
+    "photo": "https://i.ebayimg.com/images/g/wwIAAeSwDglrHyQL/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-20T01:50:28.871092+00:00"
   },
   {
     "id": 2538,
