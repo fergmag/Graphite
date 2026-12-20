@@ -20448,6 +20448,22 @@
     "created_at": "2026-12-12T01:40:55.799992+00:00"
   },
   {
+    "id": 2593,
+    "query": "j43 burgundy",
+    "source": "ebay",
+    "title": "Carhartt USA Duck Active Jacket M Camel Brown Black Lined Distressed",
+    "price": 337.15,
+    "url": "https://www.ebay.com/itm/407355784303",
+    "photo": "https://i.ebayimg.com/images/g/WR0AAeSwqn9q9IZA/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-20T19:49:55.376999+00:00"
+  },
+  {
     "id": 1236,
     "query": "j65 brick",
     "source": "ebay",
