@@ -20112,6 +20112,22 @@
     "created_at": "2026-12-15T01:41:02.371590+00:00"
   },
   {
+    "id": 2661,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Carhartt J97 BRN Detroit Jacket Mens Medium Brown Duck Canvas Blanket Lined",
+    "price": 319.0,
+    "url": "https://www.ebay.com/itm/920278137563",
+    "photo": "https://i.ebayimg.com/images/g/J2oAAeSwEP1rKMNu/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T07:48:35.182202+00:00"
+  },
+  {
     "id": 1222,
     "query": "j76 moss",
     "source": "ebay",
@@ -33390,6 +33406,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-17T19:41:46.167354+00:00"
+  },
+  {
+    "id": 2662,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Blanket-Lined Detroit Jacket “Brown Tan” J97 BRN Men’s XL New",
+    "price": 449.99,
+    "url": "https://www.ebay.com/itm/327518659212",
+    "photo": "https://i.ebayimg.com/images/g/Hi8AAeSwI5BrKL5m/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T07:48:35.194721+00:00"
   },
   {
     "id": 2024,
