@@ -14240,6 +14240,22 @@
     "created_at": "2026-12-12T01:43:44.598839+00:00"
   },
   {
+    "id": 2618,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Men's J97 BRN Detroit Jacket XL Faded Beige Made In USA",
+    "price": 225.0,
+    "url": "https://www.ebay.com/itm/227670932425",
+    "photo": "https://i.ebayimg.com/images/g/Nn4AAeSwi55qhg9t/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T01:48:34.262560+00:00"
+  },
+  {
     "id": 2608,
     "query": "j97 crimson",
     "source": "ebay",
@@ -15310,6 +15326,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-24T04:57:52.978705+00:00"
+  },
+  {
+    "id": 2619,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Jacket J97 Size Large Men’s 90s Made In USA BRN",
+    "price": 245.0,
+    "url": "https://www.ebay.com/itm/227670932316",
+    "photo": "https://i.ebayimg.com/images/g/tiwAAeSw-hpq7gpa/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T01:48:34.272373+00:00"
   },
   {
     "id": 2616,
@@ -18158,6 +18190,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-14T07:41:30.359495+00:00"
+  },
+  {
+    "id": 2621,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 BRN Men's Brown made in USA Large",
+    "price": 285.0,
+    "url": "https://www.ebay.com/itm/227670932426",
+    "photo": "https://i.ebayimg.com/images/g/R6QAAeSwCrNrKFo-/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T01:48:34.380565+00:00"
   },
   {
     "id": 2610,
@@ -22638,6 +22686,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-21T01:48:10.987649+00:00"
+  },
+  {
+    "id": 2620,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Carhartt J001 BLK Detroit Jacket Mens XL Duck Black Blanket Lined USA 2012",
+    "price": 288.75,
+    "url": "https://www.ebay.com/itm/880221278478",
+    "photo": "https://i.ebayimg.com/images/g/6wMAAeSwfEVrJyNJ/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T01:48:34.287314+00:00"
   },
   {
     "id": 2497,
