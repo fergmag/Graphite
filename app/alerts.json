@@ -8752,6 +8752,22 @@
     "created_at": "2026-12-12T01:40:02.377122+00:00"
   },
   {
+    "id": 2687,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 Detroit jacket coat Size L NWOT all prices includeUStariffs",
+    "price": 155.9,
+    "url": "https://www.ebay.com/itm/168940439270",
+    "photo": "https://i.ebayimg.com/images/g/wSAAAeSwBoRrKNRv/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:16.670087+00:00"
+  },
+  {
     "id": 522,
     "query": "j97 burgundy",
     "source": "etsy",
@@ -13168,6 +13184,22 @@
     "created_at": "2026-11-22T22:56:50.479589+00:00"
   },
   {
+    "id": 2691,
+    "query": "j97 moss",
+    "source": "etsy",
+    "title": "Carhartt J97 Detroit Jacket, Moss Green Duck Canvas Work Jacket, Brown Corduroy Collar Sherpa Lined Winter Coat, Streetwear Workwear",
+    "price": 202.0,
+    "url": "https://www.etsy.com/listing/4645398559/carhartt-j97-detroit-jacket-moss-green",
+    "photo": "https://i.etsystatic.com/67401040/r/il/643af8/9125233357/il_570xN.9125233357_bajj.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:16.707601+00:00"
+  },
+  {
     "id": 790,
     "query": "j97 crimson",
     "source": "ebay",
@@ -13278,6 +13310,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T13:40:50.170853+00:00"
+  },
+  {
+    "id": 2690,
+    "query": "j97 moss",
+    "source": "etsy",
+    "title": "Carhartt J97 Detroit Jacket, Moss Green Duck Canvas Work Jacket, Brown Corduroy Collar Sherpa Lined Winter Coat, Streetwear Workwear",
+    "price": 208.0,
+    "url": "https://www.etsy.com/listing/4645398905/carhartt-j97-detroit-jacket-moss-green",
+    "photo": "https://i.etsystatic.com/67806057/r/il/209183/9125224981/il_570xN.9125224981_occ6.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:16.695468+00:00"
   },
   {
     "id": 2674,
@@ -26656,6 +26704,22 @@
     "created_at": "2026-12-18T13:42:15.572345+00:00"
   },
   {
+    "id": 2685,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage 2008 Carhartt J97 Detroit Jacket Blanket Lined Duck Canvas Brown Sz L",
+    "price": 395.99,
+    "url": "https://www.ebay.com/itm/307346260876",
+    "photo": "https://i.ebayimg.com/images/g/We4AAeSwmONrICYS/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:16.577476+00:00"
+  },
+  {
     "id": 2551,
     "query": "j97 crimson",
     "source": "ebay",
@@ -28782,6 +28846,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-16T01:41:39.584500+00:00"
+  },
+  {
+    "id": 2692,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "VTG Carhartt Detroit Jacket J97 MOS Forest Green Blanket Lined USA XL",
+    "price": 329.99,
+    "url": "https://www.ebay.com/itm/196921858037",
+    "photo": "https://i.ebayimg.com/images/g/udsAAOSwxNZndEGC/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:17.170984+00:00"
   },
   {
     "id": 1725,
@@ -33344,6 +33424,38 @@
     "created_at": "2026-12-12T01:40:22.775455+00:00"
   },
   {
+    "id": 2689,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "XL Grey Carhartt Detroit J97 Plaid Lined Jacket",
+    "price": 402.5,
+    "url": "https://www.ebay.com/itm/377742756999",
+    "photo": "https://i.ebayimg.com/images/g/2HsAAeSwZYVrJGjF/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:16.687766+00:00"
+  },
+  {
+    "id": 2688,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Blanket Lined Mens XL J76 MOS J97 Moss Green Faded",
+    "price": 405.0,
+    "url": "https://www.ebay.com/itm/206745788642",
+    "photo": "https://i.ebayimg.com/images/g/T-0AAeSwxGxpxgc0/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:16.677858+00:00"
+  },
+  {
     "id": 2001,
     "query": "j76 moss",
     "source": "ebay",
@@ -34206,6 +34318,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-22T04:56:20.378942+00:00"
+  },
+  {
+    "id": 2684,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Carhartt J97 MOS Green Canvas Full Zip Jacket Men's 2XL Regular",
+    "price": 500.0,
+    "url": "https://www.ebay.com/itm/820502689577",
+    "photo": "https://i.ebayimg.com/images/g/~GAAAeSw3GFrJwGq/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:16.377127+00:00"
   },
   {
     "id": 2054,
@@ -36862,6 +36990,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:42:29.275704+00:00"
+  },
+  {
+    "id": 2686,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": " Carhartt J97 MOS Detroit Jacket Men’s Large Tall Green Canvas Lined Full Zip",
+    "price": 750.0,
+    "url": "https://www.ebay.com/itm/307319986017",
+    "photo": "https://i.ebayimg.com/images/g/1t4AAeSwKnRrFC~2/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:48:16.588129+00:00"
   },
   {
     "id": 2222,
