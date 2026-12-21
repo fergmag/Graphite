@@ -2288,6 +2288,22 @@
     "created_at": "2026-11-22T22:56:30.278640+00:00"
   },
   {
+    "id": 2654,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 BLK Active Jacket Men's Large Black USA Quilted Duck Distressed",
+    "price": 86.43,
+    "url": "https://www.ebay.com/itm/880224468987",
+    "photo": "https://i.ebayimg.com/images/g/TtAAAeSw2FBrKJZd/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T07:46:27.274220+00:00"
+  },
+  {
     "id": 2487,
     "query": "j97 moss",
     "source": "ebay",
@@ -3566,6 +3582,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-11-23T10:53:05.269710+00:00"
+  },
+  {
+    "id": 2651,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt j130 brown  Hooded Jacket Heavyweight Size L usa comp",
+    "price": 100.0,
+    "url": "https://www.ebay.com/itm/940183627578",
+    "photo": "https://i.ebayimg.com/images/g/gjsAAeSwBmhrJ07s/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T07:46:27.049965+00:00"
   },
   {
     "id": 218,
@@ -4926,6 +4958,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:39:26.189665+00:00"
+  },
+  {
+    "id": 2652,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 BLK Quilt Flannel Lined Mens Medium Loose Jacket USA Made",
+    "price": 114.99,
+    "url": "https://www.ebay.com/itm/366893419844",
+    "photo": "https://i.ebayimg.com/images/g/LbEAAeSwr1Rq-R76/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T07:46:27.077650+00:00"
   },
   {
     "id": 301,
@@ -22126,6 +22174,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-20T13:51:20.472291+00:00"
+  },
+  {
+    "id": 2653,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 CLY Faded Hooded Work Wear Jacket Mens XL",
+    "price": 211.98000000000002,
+    "url": "https://www.ebay.com/itm/820490712078",
+    "photo": "https://i.ebayimg.com/images/g/rp0AAeSwTQVrIyeC/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 4,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T07:46:27.175944+00:00"
   },
   {
     "id": 2647,
