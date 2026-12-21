@@ -6144,6 +6144,22 @@
     "created_at": "2026-12-21T13:46:34.975444+00:00"
   },
   {
+    "id": 2712,
+    "query": "js1235",
+    "source": "ebay",
+    "title": "Vintage Carhartt J25 CHT Chestnut Thermal Lined Hooded Jacket Mens M",
+    "price": 129.99,
+    "url": "https://www.ebay.com/itm/227672132406",
+    "photo": "https://i.ebayimg.com/images/g/C~4AAeSwZ~xrKXT-/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T19:45:41.675582+00:00"
+  },
+  {
     "id": 2710,
     "query": "js1236",
     "source": "ebay",
@@ -11614,6 +11630,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:00.206150+00:00"
+  },
+  {
+    "id": 2713,
+    "query": "js1235",
+    "source": "ebay",
+    "title": "Vintage Carhartt Arctic Sherpa Lined Olive Green Work Jacket J164 LOV Size XL",
+    "price": 195.0,
+    "url": "https://www.ebay.com/itm/880226022462",
+    "photo": "https://i.ebayimg.com/images/g/v1kAAeSwUZlrKWWC/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T19:45:41.688047+00:00"
   },
   {
     "id": 2711,
