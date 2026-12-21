@@ -19104,6 +19104,22 @@
     "created_at": "2026-12-12T01:38:20.929872+00:00"
   },
   {
+    "id": 2696,
+    "query": "j97 petrol",
+    "source": "etsy",
+    "title": "Vintage Carhartt Detroit Jacket J97 Petrol",
+    "price": 299.0,
+    "url": "https://www.etsy.com/listing/4645431438/vintage-carhartt-detroit-jacket-j97",
+    "photo": "https://i.etsystatic.com/69426927/r/il/c78fd4/9125598123/il_570xN.9125598123_qi2x.jpg",
+    "casp": 600.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:49:20.786507+00:00"
+  },
+  {
     "id": 2693,
     "query": "j97 burgundy",
     "source": "ebay",
@@ -28336,6 +28352,22 @@
     "created_at": "2026-12-12T01:39:26.000641+00:00"
   },
   {
+    "id": 2695,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket Mens XL Regular J97 266 Cottonwood Tan Zip Lined Rare",
+    "price": 244.28,
+    "url": "https://www.ebay.com/itm/168826752898",
+    "photo": "https://i.ebayimg.com/images/g/3mQAAeSw5fpqoetj/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:49:20.774990+00:00"
+  },
+  {
     "id": 1692,
     "query": "j97 petrol",
     "source": "ebay",
@@ -33440,6 +33472,22 @@
     "created_at": "2026-12-12T01:40:22.775455+00:00"
   },
   {
+    "id": 2697,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "XL Grey Carhartt Detroit J97 Plaid Lined Jacket",
+    "price": 402.5,
+    "url": "https://www.ebay.com/itm/377742756999",
+    "photo": "https://i.ebayimg.com/images/g/2HsAAeSwZYVrJGjF/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:49:20.984351+00:00"
+  },
+  {
     "id": 2689,
     "query": "j97 moss",
     "source": "ebay",
@@ -37550,6 +37598,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:35.177126+00:00"
+  },
+  {
+    "id": 2694,
+    "query": "j97 petrol",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Mens Medium Petrol Blanket Lined Cotton Canvas Full Zip Workwear J97 PTL",
+    "price": 815.0,
+    "url": "https://www.grailed.com/listings/115835252",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/35b00581340c4e9992e09c97a5f70847",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-21T13:49:20.270119+00:00"
   },
   {
     "id": 2255,
