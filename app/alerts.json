@@ -40942,5 +40942,21 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-16T01:41:05.174545+00:00"
+  },
+  {
+    "id": 2800,
+    "query": "j65 blue",
+    "source": "grailed",
+    "title": "Vintage Carhartt J65 Blue Jacket",
+    "price": 23600.0,
+    "url": "https://www.grailed.com/listings/115849305",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/26d9df9172e24f94bcffe887f01d2af3",
+    "casp": 2500.0,
+    "deal_score": 1,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-22T19:45:11.731428+00:00"
   }
 ]
