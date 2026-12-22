@@ -1,5 +1,21 @@
 [
   {
+    "id": 2801,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Carhartt Mixed Font Embroidery Design, Retro Streetwear Lettering (Digital Download)",
+    "price": 6.4,
+    "url": "https://www.etsy.com/listing/4646342913/carhartt-mixed-font-embroidery-design",
+    "photo": "https://i.etsystatic.com/69330189/r/il/6413a3/9084389900/il_570xN.9084389900_79k0.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-22T19:46:39.273164+00:00"
+  },
+  {
     "id": 1,
     "query": "j97 timber",
     "source": "ebay",
@@ -32398,6 +32414,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-16T01:41:40.563408+00:00"
+  },
+  {
+    "id": 2802,
+    "query": "j110 darkstone",
+    "source": "etsy",
+    "title": "Vintage Carhartt J139 DST Denim Active Jacket Mens 2XL Blue Blanket Lined Y2K",
+    "price": 349.99,
+    "url": "https://www.etsy.com/listing/4646265063/vintage-carhartt-j139-dst-denim-active",
+    "photo": "https://i.etsystatic.com/67242384/r/il/6f05fc/9131673255/il_570xN.9131673255_eayf.jpg",
+    "casp": 800.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-22T19:46:39.277082+00:00"
   },
   {
     "id": 1934,
