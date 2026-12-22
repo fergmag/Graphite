@@ -27424,6 +27424,22 @@
     "created_at": "2026-12-12T01:41:34.884127+00:00"
   },
   {
+    "id": 2779,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "VTG Carhartt Detroit Jacket J97 TMB Timber Brown Made in USA UFCW 2000 Medium",
+    "price": 499.0,
+    "url": "https://www.ebay.com/itm/327520350762",
+    "photo": "https://i.ebayimg.com/images/g/DzIAAeSwiCJrKf~1/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-22T07:49:26.263000+00:00"
+  },
+  {
     "id": 1643,
     "query": "j43 onyx",
     "source": "ebay",
@@ -33374,6 +33390,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:40:22.775455+00:00"
+  },
+  {
+    "id": 2780,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "XL Grey Carhartt Detroit J97 Plaid Lined Jacket",
+    "price": 402.5,
+    "url": "https://www.ebay.com/itm/377742756999",
+    "photo": "https://i.ebayimg.com/images/g/2HsAAeSwZYVrJGjF/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-22T07:49:26.369944+00:00"
   },
   {
     "id": 2697,
