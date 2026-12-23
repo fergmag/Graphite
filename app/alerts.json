@@ -35664,6 +35664,38 @@
     "created_at": "2026-12-12T01:43:29.182010+00:00"
   },
   {
+    "id": 2847,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Vintage Green Canvas Carhartt Detroit Jacket J97 MOS Size XL Naturally Faded",
+    "price": 600.0,
+    "url": "https://www.ebay.com/itm/880229227890",
+    "photo": "https://i.ebayimg.com/images/g/LyMAAeSwERdrKyFO/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T01:51:14.879515+00:00"
+  },
+  {
+    "id": 2846,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Carhartt J76MOS Men's XL Regular Green Canvas Lined Work Jacket Zip Up",
+    "price": 600.0,
+    "url": "https://www.ebay.com/itm/198886110577",
+    "photo": "https://i.ebayimg.com/images/g/IqcAAeSwc51rKuK8/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T01:51:14.780292+00:00"
+  },
+  {
     "id": 2831,
     "query": "j97 moss",
     "source": "ebay",
