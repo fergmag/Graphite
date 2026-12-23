@@ -32208,6 +32208,22 @@
     "created_at": "2026-12-16T01:41:40.563408+00:00"
   },
   {
+    "id": 2841,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J97 PTL Men's XL Regular Detroit Jacket",
+    "price": 349.99,
+    "url": "https://www.ebay.com/itm/287812431008",
+    "photo": "https://i.ebayimg.com/images/g/M38AAeSw3WFrKvJC/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T01:49:14.072951+00:00"
+  },
+  {
     "id": 2802,
     "query": "j110 darkstone",
     "source": "etsy",
@@ -34238,6 +34254,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:42:28.880533+00:00"
+  },
+  {
+    "id": 2842,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Vintage 1998 Carhartt J60 PTL Detroit Work Jacket 2XL Petrol Blue Union Made USA",
+    "price": 500.0,
+    "url": "https://www.ebay.com/itm/147740249480",
+    "photo": "https://i.ebayimg.com/images/g/HLUAAeSwZgdrKIRA/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T01:49:14.086515+00:00"
   },
   {
     "id": 2684,
