@@ -19152,6 +19152,22 @@
     "created_at": "2026-12-12T01:40:12.472482+00:00"
   },
   {
+    "id": 2844,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage Carhartt Mens Detroit jacket",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/327458609687",
+    "photo": "https://i.ebayimg.com/images/g/rMwAAeSw5K5q-lR-/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T01:50:36.670575+00:00"
+  },
+  {
     "id": 2550,
     "query": "j97 crimson",
     "source": "ebay",
@@ -20542,6 +20558,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-21T19:47:39.474989+00:00"
+  },
+  {
+    "id": 2845,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage 2000s Carhartt J01 Blanket Lined Detroit Jacket Size Large 90s USA Japan",
+    "price": 349.99,
+    "url": "https://www.ebay.com/itm/407451379889",
+    "photo": "https://i.ebayimg.com/images/g/2dQAAeSwmv9rKxl9/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T01:50:36.682082+00:00"
   },
   {
     "id": 2539,
