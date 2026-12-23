@@ -1568,6 +1568,22 @@
     "created_at": "2026-12-12T01:44:31.368242+00:00"
   },
   {
+    "id": 2880,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Vintage Carhartt J130 Hooded Jacket Brown Faded Distressed Workwear *READ",
+    "price": 77.97999999999999,
+    "url": "https://www.ebay.com/itm/327437620970",
+    "photo": "https://i.ebayimg.com/images/g/iccAAeSwkYJq6gXZ/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T13:46:41.471370+00:00"
+  },
+  {
     "id": 92,
     "query": "jb0866",
     "source": "ebay",
