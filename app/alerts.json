@@ -24288,6 +24288,22 @@
     "created_at": "2026-12-16T01:42:31.601853+00:00"
   },
   {
+    "id": 2890,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage 2000s Carhartt J01 Blanket Lined Detroit Jacket Size Large 90s USA Japan",
+    "price": 349.99,
+    "url": "https://www.ebay.com/itm/407451379889",
+    "photo": "https://i.ebayimg.com/images/g/2dQAAeSwmv9rKxl9/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T13:49:42.469792+00:00"
+  },
+  {
     "id": 2835,
     "query": "j97 moss",
     "source": "ebay",
@@ -24958,6 +24974,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:55.885114+00:00"
+  },
+  {
+    "id": 2891,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Carhartt J97 BRN Brown Canvas Full Zip Lined Workwear Jacket Men’s M 44\"",
+    "price": 400.0,
+    "url": "https://www.ebay.com/itm/840242825741",
+    "photo": "https://i.ebayimg.com/images/g/59sAAeSwc1hrKwg-/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-23T13:49:42.484229+00:00"
   },
   {
     "id": 2771,
