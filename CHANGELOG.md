@@ -186,7 +186,7 @@ What changed:
    ```
 3. Update `GITHUB_TOKEN` in Render → service → Environment to the same new token.
 
-**Dec 23 rotation** — Regenerated "My Mac Again" (`repo` scope). **New expiry: Mar 24, 2027.** Same token is on the Mac Keychain and in Render `GITHUB_TOKEN`. An old unused classic token named "render" (no expiry, unused for 2 months) was flagged for deletion — Render actually uses the Mac token.
+**Dec 23 rotation** — Regenerated "My Mac Again" (`repo` scope). **New expiry: Mar 23, 2027 (evening, local time).** Same token is on the Mac Keychain and in Render `GITHUB_TOKEN`. An old unused classic token named "render" (no expiry, unused for 2 months) was flagged for deletion — Render actually uses the Mac token.
 - **Gotcha:** `git credential-osxkeychain store` will NOT overwrite an existing entry, and fails silently. Erase the old one first, then run the store command:
   ```bash
   printf "protocol=https\nhost=github.com\nusername=fergmag\n\n" | git credential-osxkeychain erase
