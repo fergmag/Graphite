@@ -3136,6 +3136,22 @@
     "created_at": "2026-12-12T01:40:02.476394+00:00"
   },
   {
+    "id": 2623,
+    "query": "js1207",
+    "source": "ebay",
+    "title": "Carhartt J140 Duck Active Jacket Mens XL Brown Flannel Lined Made in USA READ",
+    "price": 94.5,
+    "url": "https://www.ebay.com/itm/287815298138",
+    "photo": "https://i.ebayimg.com/images/g/3AoAAeSwiOprLU3v/s-l225.jpg",
+    "casp": 500.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-24T19:52:57.659670+00:00"
+  },
+  {
     "id": 195,
     "query": "j110 darkstone",
     "source": "ebay",
