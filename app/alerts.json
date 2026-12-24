@@ -16784,6 +16784,22 @@
     "created_at": "2026-12-12T01:38:55.980797+00:00"
   },
   {
+    "id": 2918,
+    "query": "js1237",
+    "source": "ebay",
+    "title": "Vintage Carhartt Active Thermal Lined Moss Green Hooded Work Jacket J208 MOS XL",
+    "price": 255.0,
+    "url": "https://www.ebay.com/itm/880093062270",
+    "photo": "https://i.ebayimg.com/images/g/tu8AAeSwyeNq6SJZ/s-l225.jpg",
+    "casp": 2000.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-24T01:45:17.580203+00:00"
+  },
+  {
     "id": 1012,
     "query": "j97 crimson",
     "source": "ebay",
