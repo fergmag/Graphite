@@ -186,6 +186,12 @@ What changed:
    ```
 3. Update `GITHUB_TOKEN` in Render → service → Environment to the same new token.
 
+**Dec 23 rotation** — Regenerated "My Mac Again" (`repo` scope). **New expiry: Mar 24, 2027.** Same token is on the Mac Keychain and in Render `GITHUB_TOKEN`. An old unused classic token named "render" (no expiry, unused for 2 months) was flagged for deletion — Render actually uses the Mac token.
+- **Gotcha:** `git credential-osxkeychain store` will NOT overwrite an existing entry, and fails silently. Erase the old one first, then run the store command:
+  ```bash
+  printf "protocol=https\nhost=github.com\nusername=fergmag\n\n" | git credential-osxkeychain erase
+  ```
+
 **Render `GITHUB_TOKEN` updated to the new token** (Nov 24–25). `_github_sync_file()` in `app/main.py` uses it to push alerts, estimates and the refresh log back to the repo. If it expires, the sync fails **silently**: nothing errors, and data is lost on the next redeploy. After any rotation, check that new `sync:` commits keep appearing in `git log origin/main`.
 
 ---
