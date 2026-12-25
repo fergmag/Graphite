@@ -560,6 +560,22 @@
     "created_at": "2026-12-12T01:38:56.070887+00:00"
   },
   {
+    "id": 2686,
+    "query": "jb0866",
+    "source": "ebay",
+    "title": "Carhartt Rugged Flex Men’s Black Work Jacket Relaxed Fit L Collared",
+    "price": 60.0,
+    "url": "https://www.ebay.com/itm/860110299699",
+    "photo": "https://i.ebayimg.com/images/g/YToAAeSwS8Zq6jo2/s-l225.jpg",
+    "casp": 750.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T13:51:52.206557+00:00"
+  },
+  {
     "id": 2667,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -4238,6 +4254,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-21T07:44:16.170297+00:00"
+  },
+  {
+    "id": 2687,
+    "query": "jb0866",
+    "source": "ebay",
+    "title": "Carhartt Men's Navy Loose Fit Insulated Lined Full-Zip Canvas Jacket XL Reg",
+    "price": 102.0,
+    "url": "https://www.ebay.com/itm/820374937816",
+    "photo": "https://i.ebayimg.com/images/g/5qMAAeSw0M1q~7aW/s-l225.jpg",
+    "casp": 750.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T13:51:52.315603+00:00"
   },
   {
     "id": 262,
