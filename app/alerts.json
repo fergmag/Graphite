@@ -8416,6 +8416,22 @@
     "created_at": "2026-12-12T01:38:55.875770+00:00"
   },
   {
+    "id": 2637,
+    "query": "js1235",
+    "source": "ebay",
+    "title": "Vintage 2003 Carhartt J25 MDT Midnight Navy Active Work Jacket Thermal Mens XL",
+    "price": 149.99,
+    "url": "https://www.ebay.com/itm/900195459072",
+    "photo": "https://i.ebayimg.com/images/g/BvkAAeSwfLZrLain/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T01:52:47.508241+00:00"
+  },
+  {
     "id": 2635,
     "query": "jb0817",
     "source": "ebay",
