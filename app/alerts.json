@@ -17680,6 +17680,22 @@
     "created_at": "2026-12-14T07:42:20.176763+00:00"
   },
   {
+    "id": 2645,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Carhartt J97 CML brown Detroit work wear jacket",
+    "price": 264.98,
+    "url": "https://www.ebay.com/itm/407455219405",
+    "photo": "https://i.ebayimg.com/images/g/KzAAAeSwwKRrLba2/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T01:55:05.208820+00:00"
+  },
+  {
     "id": 1091,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -19214,6 +19230,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:20.929872+00:00"
+  },
+  {
+    "id": 2646,
+    "query": "j97 moss",
+    "source": "etsy",
+    "title": "Vintage Carhartt Detroit Jacket J97 Moss Green",
+    "price": 299.0,
+    "url": "https://www.etsy.com/listing/4624517711/vintage-carhartt-detroit-jacket-j97-moss",
+    "photo": "https://i.etsystatic.com/69275386/r/il/1bc3ce/9125665881/il_570xN.9125665881_b9rz.jpg",
+    "casp": 700.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T01:55:05.310289+00:00"
   },
   {
     "id": 1189,
@@ -27808,6 +27840,22 @@
     "created_at": "2026-12-12T01:42:29.483477+00:00"
   },
   {
+    "id": 2644,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Y2K Carhartt J97 MOS Green Detroit Jacket Mens Large Embroidered Jacket",
+    "price": 414.99,
+    "url": "https://www.ebay.com/itm/168946884778",
+    "photo": "https://i.ebayimg.com/images/g/eGAAAeSwHJNrLYn1/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T01:55:05.111605+00:00"
+  },
+  {
     "id": 1734,
     "query": "j97 moss",
     "source": "ebay",
@@ -28142,6 +28190,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-17T13:42:32.626114+00:00"
+  },
+  {
+    "id": 2647,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Carhartt Detroit J01 BLK Black Blanket Lined Jacket Size Medium 38 made in USA",
+    "price": 459.98,
+    "url": "https://www.ebay.com/itm/227628114574",
+    "photo": "https://i.ebayimg.com/images/g/n6sAAeSwb6ZrBHz7/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T01:55:05.608464+00:00"
   },
   {
     "id": 2612,
@@ -33870,6 +33934,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:42:45.971967+00:00"
+  },
+  {
+    "id": 2643,
+    "query": "j97 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit Style Blanket Lined Work Jacket Men’s XL Reg",
+    "price": 400.0,
+    "url": "https://www.ebay.com/itm/377762358068",
+    "photo": "https://i.ebayimg.com/images/g/97QAAeSwiElrLajU/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T01:55:05.014600+00:00"
   },
   {
     "id": 2117,
