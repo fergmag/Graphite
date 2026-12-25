@@ -4688,6 +4688,22 @@
     "created_at": "2026-12-17T13:40:20.323287+00:00"
   },
   {
+    "id": 2682,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt Arctic Quilt Lined Duck Jacket Mens XL Black Workwear J02 BLK",
+    "price": 107.99,
+    "url": "https://www.ebay.com/itm/377739186562",
+    "photo": "https://i.ebayimg.com/images/g/zE8AAeSwWZFq-14b/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T07:56:57.515206+00:00"
+  },
+  {
     "id": 2680,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -8750,6 +8766,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:56.123951+00:00"
+  },
+  {
+    "id": 2683,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage 80s Carhartt Detroit Canvas Jacket 6BLJ Coat Blanket Lined Sz XL G2U",
+    "price": 150.0,
+    "url": "https://www.ebay.com/itm/880218287536",
+    "photo": "https://i.ebayimg.com/images/g/imcAAeSwmJJrJXKI/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T07:56:57.613701+00:00"
   },
   {
     "id": 2622,
@@ -18478,6 +18510,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-14T07:40:02.461697+00:00"
+  },
+  {
+    "id": 2684,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt Black FADEDgray Detroit Unisex Workwear Jacket Coat w/ Multiple Pockets",
+    "price": 275.0,
+    "url": "https://www.ebay.com/itm/366890944343",
+    "photo": "https://i.ebayimg.com/images/g/lHoAAeSw-vJrJWMk/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-25T07:56:57.908961+00:00"
   },
   {
     "id": 2679,
