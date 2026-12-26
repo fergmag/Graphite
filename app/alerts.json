@@ -8192,6 +8192,22 @@
     "created_at": "2026-12-16T07:44:05.461668+00:00"
   },
   {
+    "id": 2725,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt blue hooded work wear jacket",
+    "price": 144.98000000000002,
+    "url": "https://www.ebay.com/itm/407456891637",
+    "photo": "https://i.ebayimg.com/images/g/ClwAAeSw--xrLvW3/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T01:52:17.456373+00:00"
+  },
+  {
     "id": 2600,
     "query": "jb0817",
     "source": "ebay",
@@ -14638,6 +14654,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:55.657620+00:00"
+  },
+  {
+    "id": 2726,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt blue hooded work wear jacket",
+    "price": 214.98000000000002,
+    "url": "https://www.ebay.com/itm/407205724482",
+    "photo": "https://i.ebayimg.com/images/g/9oQAAeSwgyJqohT8/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T01:52:17.509593+00:00"
   },
   {
     "id": 878,
@@ -22238,6 +22270,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:41:55.490161+00:00"
+  },
+  {
+    "id": 2727,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Men's Carhartt Hooded Blue Jacket J06 HTG XL Tall Distressed Thrashed J06HTG",
+    "price": 363.99,
+    "url": "https://www.ebay.com/itm/147744172590",
+    "photo": "https://i.ebayimg.com/images/g/VfsAAeSwl2xrLuLO/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T01:52:17.523250+00:00"
   },
   {
     "id": 1339,
