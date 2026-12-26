@@ -18144,6 +18144,22 @@
     "created_at": "2026-12-12T01:43:01.369491+00:00"
   },
   {
+    "id": 2819,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt J01 BRN Jacket Mens 42R Brown Duck Canvas Blanket-Lined Zip Work",
+    "price": 259.48,
+    "url": "https://www.ebay.com/itm/860212707057",
+    "photo": "https://i.ebayimg.com/images/g/2oUAAeSwgmdrCyOi/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T13:52:16.209623+00:00"
+  },
+  {
     "id": 1073,
     "query": "j76 cement",
     "source": "ebay",
