@@ -6416,6 +6416,22 @@
     "created_at": "2026-12-12T01:38:56.006292+00:00"
   },
   {
+    "id": 2849,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage 1990’s Carhartt Distressed Tan Duck Quilted Arctic Jacket  Large",
+    "price": 125.0,
+    "url": "https://www.ebay.com/itm/117566903296",
+    "photo": "https://i.ebayimg.com/images/g/r1cAAeSw~htrHb-Z/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T13:57:03.716201+00:00"
+  },
+  {
     "id": 374,
     "query": "j76 moss",
     "source": "ebay",
@@ -41440,6 +41456,22 @@
     "created_at": "2026-12-12T01:41:32.673423+00:00"
   },
   {
+    "id": 2848,
+    "query": "j43 hunter green",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Mens XL Green Detroit Hunter Blanket Lined J43 HTG",
+    "price": 924.0,
+    "url": "https://www.grailed.com/listings/116344166",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/474382969c4a4b5f8b1aaa15b6702114",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T13:57:03.306259+00:00"
+  },
+  {
     "id": 2420,
     "query": "j97 moss",
     "source": "grailed",
@@ -43280,6 +43312,22 @@
     "created_at": "2026-12-26T07:55:45.935578+00:00"
   },
   {
+    "id": 2846,
+    "query": "j43 hunter green",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket XL Green Hunter J43 HTG Wool-Lined Detroit Men's",
+    "price": 1396.0,
+    "url": "https://www.grailed.com/listings/116359493",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/d23c7a522812420785039d9577552a04",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T13:57:03.281349+00:00"
+  },
+  {
     "id": 2696,
     "query": "j43 burgundy",
     "source": "grailed",
@@ -43614,6 +43662,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:10.529723+00:00"
+  },
+  {
+    "id": 2847,
+    "query": "j43 hunter green",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket XL Green Wool-Lined Detroit Hunter J43 HTG Men’s",
+    "price": 1532.0,
+    "url": "https://www.grailed.com/listings/116367984",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/8230f45582cb4622addb11548ac625b8",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T13:57:03.294454+00:00"
   },
   {
     "id": 2533,
