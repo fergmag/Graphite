@@ -5376,6 +5376,22 @@
     "created_at": "2026-12-12T01:40:12.271775+00:00"
   },
   {
+    "id": 2793,
+    "query": "j97 burgundy",
+    "source": "etsy",
+    "title": "Carhartt Detroit J97 Classic Detroit Style Jacket: Mix Colors, Workwear Style Jacket",
+    "price": 111.0,
+    "url": "https://www.etsy.com/listing/4648757312/carhartt-detroit-j97-classic-detroit",
+    "photo": "https://i.etsystatic.com/66714609/r/il/d6ef2c/9150872965/il_570xN.9150872965_6z4k.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T07:55:19.406772+00:00"
+  },
+  {
     "id": 316,
     "query": "jb0873",
     "source": "ebay",
@@ -27904,6 +27920,22 @@
     "created_at": "2026-12-12T01:43:29.085463+00:00"
   },
   {
+    "id": 2792,
+    "query": "j97 burgundy",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit J97 CML Canvas Blanket Lined Jacket Brown Men's XL",
+    "price": 299.99,
+    "url": "https://www.ebay.com/itm/801070184190",
+    "photo": "https://i.ebayimg.com/images/g/mwYAAeSwUuRrKeyg/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T07:55:19.311535+00:00"
+  },
+  {
     "id": 1666,
     "query": "js1235",
     "source": "ebay",
@@ -42814,6 +42846,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:44:18.996659+00:00"
+  },
+  {
+    "id": 2791,
+    "query": "j97 burgundy",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Detroit J97 Blanket Lined Duck Canvas Burgundy Mens L",
+    "price": 1570.0,
+    "url": "https://www.grailed.com/listings/116313864",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/ccabf95207c1489188aef674bf4f923f",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T07:55:19.277843+00:00"
   },
   {
     "id": 2534,
