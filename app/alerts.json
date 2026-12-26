@@ -30672,6 +30672,22 @@
     "created_at": "2026-12-16T01:42:48.583682+00:00"
   },
   {
+    "id": 2811,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt Detroit J97 CML Canvas Blanket Lined Jacket Brown Men's XL",
+    "price": 299.99,
+    "url": "https://www.ebay.com/itm/801070184190",
+    "photo": "https://i.ebayimg.com/images/g/mwYAAeSwUuRrKeyg/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T07:56:00.208094+00:00"
+  },
+  {
     "id": 1838,
     "query": "j97 moss",
     "source": "grailed",
@@ -36096,6 +36112,22 @@
     "created_at": "2026-12-16T01:44:34.922238+00:00"
   },
   {
+    "id": 2809,
+    "query": "j97 timber",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket XL Brown Detroit Style J97 TMB Timber Blanket Lined Fit 90s Mens",
+    "price": 450.0,
+    "url": "https://www.grailed.com/listings/116320099",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/55c751cedd3c40719ff2b523d0bf0a8b",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T07:56:00.094503+00:00"
+  },
+  {
     "id": 2156,
     "query": "j97 petrol",
     "source": "etsy",
@@ -37806,6 +37838,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:42:46.167707+00:00"
+  },
+  {
+    "id": 2808,
+    "query": "j97 timber",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Men’s 2XL Brown Blanket-Lined Detroit Timber J97 TMB",
+    "price": 586.0,
+    "url": "https://www.grailed.com/listings/116320153",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/38f26dc820c54eef8765d118455184ea",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T07:56:00.086685+00:00"
   },
   {
     "id": 2799,
@@ -39934,6 +39982,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-22T01:48:25.188238+00:00"
+  },
+  {
+    "id": 2810,
+    "query": "j97 timber",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Mens XXL Brown Detroit Timber Blanket Lined USA J97TMB",
+    "price": 788.0,
+    "url": "https://www.grailed.com/listings/116320063",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/4da115a5a8584fea8974ae531d73b3ae",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-26T07:56:00.106453+00:00"
   },
   {
     "id": 2364,
