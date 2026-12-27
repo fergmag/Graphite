@@ -8176,6 +8176,22 @@
     "created_at": "2026-12-12T01:39:26.006865+00:00"
   },
   {
+    "id": 2916,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J140 Active Jacket Mens Medium Brown Canvas Hooded Quilted USA Made",
+    "price": 139.98000000000002,
+    "url": "https://www.ebay.com/itm/920296496968",
+    "photo": "https://i.ebayimg.com/images/g/9FwAAeSwtkdrMHR5/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T07:53:31.131094+00:00"
+  },
+  {
     "id": 469,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -9342,6 +9358,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:56.123951+00:00"
+  },
+  {
+    "id": 2915,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt 376-20 Active Jacket J130 Mens Medium Regular Faded Navy Hooded Quilted",
+    "price": 150.0,
+    "url": "https://www.ebay.com/itm/407456955033",
+    "photo": "https://i.ebayimg.com/images/g/QyoAAeSwWMdrMDrS/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T07:53:30.917032+00:00"
   },
   {
     "id": 2907,
