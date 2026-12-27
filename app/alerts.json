@@ -2992,6 +2992,22 @@
     "created_at": "2026-12-12T01:38:21.194320+00:00"
   },
   {
+    "id": 2955,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130-M Men's Loose Fit Insulated Hooded Active Jacket XL Brown",
+    "price": 90.0,
+    "url": "https://www.ebay.com/itm/820430065224",
+    "photo": "https://i.ebayimg.com/images/g/yfIAAeSwjBZrIx5d/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T13:53:30.412580+00:00"
+  },
+  {
     "id": 174,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -3630,6 +3646,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-27T13:51:49.408208+00:00"
+  },
+  {
+    "id": 2956,
+    "query": "j110 darkstone",
+    "source": "ebay",
+    "title": "Carhartt J130 Active Jacket Brown Medium Sandstone Duck Workwear Made In Mexico",
+    "price": 95.99,
+    "url": "https://www.ebay.com/itm/880023458796",
+    "photo": "https://i.ebayimg.com/images/g/Je0AAeSw1kBq0ss6/s-l225.jpg",
+    "casp": 800.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T13:53:30.420001+00:00"
   },
   {
     "id": 207,
