@@ -20480,6 +20480,22 @@
     "created_at": "2026-12-12T01:38:20.929872+00:00"
   },
   {
+    "id": 2909,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Carhartt J97 Beige Canvas Lined Zip Work Jacket Point Collar Men’s M",
+    "price": 299.0,
+    "url": "https://www.ebay.com/itm/287800428809",
+    "photo": "https://i.ebayimg.com/images/g/cEYAAeSw8VRrIaW7/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T01:57:02.017750+00:00"
+  },
+  {
     "id": 2908,
     "query": "j43 onyx",
     "source": "ebay",
@@ -31646,6 +31662,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:43:29.175453+00:00"
+  },
+  {
+    "id": 2910,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "J97 Carhartt Detroit Jacket Blanket Lined Size XL Brown Faded Distressed Vintage",
+    "price": 384.99,
+    "url": "https://www.ebay.com/itm/237277904676",
+    "photo": "https://i.ebayimg.com/images/g/sJgAAeSwEBtrJdlo/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 2,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T01:57:02.321299+00:00"
   },
   {
     "id": 2900,
