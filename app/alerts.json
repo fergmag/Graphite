@@ -29824,6 +29824,22 @@
     "created_at": "2026-12-20T07:47:33.987293+00:00"
   },
   {
+    "id": 2964,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": " Carhartt J01 black Detroit work jacket",
+    "price": 399.0,
+    "url": "https://www.ebay.com/itm/860268785556",
+    "photo": "https://i.ebayimg.com/images/g/FV0AAeSwyK1rL42X/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 3,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T13:55:51.910366+00:00"
+  },
+  {
     "id": 1713,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -36304,6 +36320,22 @@
     "created_at": "2026-12-12T01:41:35.006722+00:00"
   },
   {
+    "id": 2962,
+    "query": "j97 petrol",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Detroit J97 PTL Blanket Lined Jacket Men's XXL Regular Distressed",
+    "price": 366.0,
+    "url": "https://www.grailed.com/listings/116471010",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/8fe738489ffc4edf8554f6dc71172a4f",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T13:55:51.617486+00:00"
+  },
+  {
     "id": 2089,
     "query": "j97 moss",
     "source": "grailed",
@@ -39342,6 +39374,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-25T19:54:59.537425+00:00"
+  },
+  {
+    "id": 2963,
+    "query": "j97 petrol",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Detroit J97 PTL Two Tone Blanket Lined Gray XL USA MADE Mens",
+    "price": 553.0,
+    "url": "https://www.grailed.com/listings/116453933",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/2d2a43b49590419297e25ea4221e9ab7",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T13:55:51.627616+00:00"
   },
   {
     "id": 2756,
@@ -44096,6 +44144,22 @@
     "created_at": "2026-12-22T19:48:29.078768+00:00"
   },
   {
+    "id": 2961,
+    "query": "j97 petrol",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket XL TALL Petrol Duck Blanket Lined USA Detroit J97 Mens",
+    "price": 1059.0,
+    "url": "https://www.grailed.com/listings/116464528",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/bd3af34e898942729c173eb3193723a3",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T13:55:51.605451+00:00"
+  },
+  {
     "id": 2825,
     "query": "j97 moss",
     "source": "grailed",
@@ -45806,6 +45870,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-16T01:43:47.048989+00:00"
+  },
+  {
+    "id": 2965,
+    "query": "j97 petrol",
+    "source": "ebay",
+    "title": "Carhartt J97PTL Men's XL Regular Gray Canvas Work Jacket Blanket Lined Bomber",
+    "price": 2000.0,
+    "url": "https://www.ebay.com/itm/840253581115",
+    "photo": "https://i.ebayimg.com/images/g/Gf4AAeSwl5trMNRU/s-l225.jpg",
+    "casp": 600.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T13:55:52.108140+00:00"
   },
   {
     "id": 2551,
