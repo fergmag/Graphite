@@ -6544,6 +6544,22 @@
     "created_at": "2026-12-12T01:38:21.178838+00:00"
   },
   {
+    "id": 2921,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt C61 ARG Green Canvas Sherpa Lined Jacket-Size Large",
+    "price": 124.99,
+    "url": "https://www.ebay.com/itm/147741073478",
+    "photo": "https://i.ebayimg.com/images/g/52wAAeSwdXxrKsUc/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T07:53:51.909564+00:00"
+  },
+  {
     "id": 371,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -9838,6 +9854,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:40:12.326459+00:00"
+  },
+  {
+    "id": 2920,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt blue hooded work wear jacket",
+    "price": 154.98000000000002,
+    "url": "https://www.ebay.com/itm/407459076769",
+    "photo": "https://i.ebayimg.com/images/g/9ysAAeSwFIdrMIyC/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T07:53:51.812335+00:00"
   },
   {
     "id": 2913,
@@ -17278,6 +17310,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:40:12.413658+00:00"
+  },
+  {
+    "id": 2917,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt brown arctic work wear jacket",
+    "price": 244.98000000000002,
+    "url": "https://www.ebay.com/itm/407459082526",
+    "photo": "https://i.ebayimg.com/images/g/JgwAAeSwDUprMI1x/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T07:53:51.544160+00:00"
   },
   {
     "id": 2665,
@@ -25424,6 +25472,22 @@
     "created_at": "2026-12-12T07:42:41.470984+00:00"
   },
   {
+    "id": 2919,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt JQ243 green hooded work wear jacket Large",
+    "price": 264.98,
+    "url": "https://www.ebay.com/itm/407039251585",
+    "photo": "https://i.ebayimg.com/images/g/MIUAAeSw-lpqRHt9/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 4,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T07:53:51.807397+00:00"
+  },
+  {
     "id": 1469,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -25790,6 +25854,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-19T19:48:48.637574+00:00"
+  },
+  {
+    "id": 2918,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt Men's Washed Duck Bartlett Jacket",
+    "price": 293.99,
+    "url": "https://www.ebay.com/itm/860267084938",
+    "photo": "https://i.ebayimg.com/images/g/fnwAAeSwNbZrL9XW/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-27T07:53:51.710155+00:00"
   },
   {
     "id": 1488,
