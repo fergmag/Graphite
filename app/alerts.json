@@ -2112,6 +2112,22 @@
     "created_at": "2026-12-12T01:38:21.060218+00:00"
   },
   {
+    "id": 3032,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage Carhartt J04 Hooded Active Jacket Navy Quilt Lined Union Men XL Tall",
+    "price": 80.32,
+    "url": "https://www.ebay.com/itm/801090883759",
+    "photo": "https://i.ebayimg.com/images/g/ScwAAeSwdRdrMdKf/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-28T07:57:20.829393+00:00"
+  },
+  {
     "id": 3028,
     "query": "j43 burgundy",
     "source": "ebay",
@@ -9614,6 +9630,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:55.875770+00:00"
+  },
+  {
+    "id": 3030,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage Carhartt J06HTG Hooded Active Jacket Hunter Green Distressed Size XL Reg",
+    "price": 149.98,
+    "url": "https://www.ebay.com/itm/920249358491",
+    "photo": "https://i.ebayimg.com/images/g/DxgAAeSwFhRqzqHC/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-28T07:57:20.805196+00:00"
   },
   {
     "id": 3026,
@@ -31824,6 +31856,22 @@
     "created_at": "2026-12-13T07:39:05.357359+00:00"
   },
   {
+    "id": 3031,
+    "query": "j43 hunter green",
+    "source": "ebay",
+    "title": "Vintage 1999 Carhartt C26 HTG Coat Made in USA Hunter Green Mens L Union Made",
+    "price": 529.0,
+    "url": "https://www.ebay.com/itm/377770483557",
+    "photo": "https://i.ebayimg.com/images/g/QrgAAeSwAbtrMe~0/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 3,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-28T07:57:20.813366+00:00"
+  },
+  {
     "id": 1787,
     "query": "j97 moss",
     "source": "etsy",
@@ -45214,6 +45262,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-26T01:57:07.805064+00:00"
+  },
+  {
+    "id": 3029,
+    "query": "j43 hunter green",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Mens Large Green Detroit Hunter 90’s Sandstone J43",
+    "price": 1099.0,
+    "url": "https://www.grailed.com/listings/116535213",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/2d73b5d17d7741439648bf9f143cd24a",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2026-12-28T07:57:20.691817+00:00"
   },
   {
     "id": 2473,
