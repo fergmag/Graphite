@@ -8,6 +8,7 @@ import re
 import threading
 
 import base64
+import hashlib
 import secrets
 import uuid
 import requests as _req
@@ -78,6 +79,10 @@ def _github_sync_file(rel_path: str, content: str, message: str) -> None:
         }
         r = _req.get(url, headers=headers, timeout=8, params={"ref": "main"})
         sha = r.json().get("sha") if r.status_code == 200 else None
+        # Skip the upload if GitHub already has identical content (git blob sha match)
+        raw = content.encode()
+        if sha and sha == hashlib.sha1(b"blob %d\0" % len(raw) + raw).hexdigest():
+            return
         body: Dict[str, Any] = {
             "message": message,
             "content": base64.b64encode(content.encode()).decode(),
@@ -121,7 +126,7 @@ def _persist_alerts() -> None:
     data = get_alerts(limit=5000)
     if not data:
         return  # never overwrite with empty — keeps last known-good file intact
-    content = json.dumps(data, indent=2, ensure_ascii=False)
+    content = json.dumps(data, ensure_ascii=False, separators=(",", ":"))  # compact: big file, synced often
     path = os.path.join(_APP_DATA_DIR, "alerts.json")
     try:
         with open(path, "w") as f:

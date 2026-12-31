@@ -222,12 +222,9 @@ def refresh_all_watchlist(delay_seconds: float = 5.0) -> Dict[str, Any]:
             try:
                 n = scan_platforms_for_query(q, casp)
                 alerts_saved += n
-                if n > 0:
-                    try:
-                        from app.main import _persist_alerts
-                        _persist_alerts()
-                    except Exception:
-                        pass
+                # Alerts are synced to GitHub once at the end of the run (see
+                # _run_refresh_bg in main.py) — syncing per query re-uploaded the
+                # whole 1.4 MB file ~28x per run and burned Render bandwidth.
             except Exception as e:
                 log.warning("[scheduler] platform scan failed for %r: %s", q, e)
         else:
