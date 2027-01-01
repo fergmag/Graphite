@@ -3296,6 +3296,22 @@
     "created_at": "2026-12-15T07:40:05.759505+00:00"
   },
   {
+    "id": 2610,
+    "query": "jb0866",
+    "source": "ebay",
+    "title": "Carhartt Duck Jacket Mens Medium Navy Cotton Flannel Lined Active OJ0140-M NEW",
+    "price": 95.94,
+    "url": "https://www.ebay.com/itm/900196585102",
+    "photo": "https://i.ebayimg.com/images/g/UAwAAeSw61RqkGdQ/s-l225.jpg",
+    "casp": 750.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:18.071763+00:00"
+  },
+  {
     "id": 207,
     "query": "jb0817",
     "source": "ebay",
@@ -5662,6 +5678,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:00.136016+00:00"
+  },
+  {
+    "id": 2608,
+    "query": "jb0866",
+    "source": "ebay",
+    "title": "Carhartt Traditional Coat Men's Large Regular Fit Navy Blue Quilt Lined Full Zip",
+    "price": 119.99,
+    "url": "https://www.ebay.com/itm/960353454496",
+    "photo": "https://i.ebayimg.com/images/g/dG0AAeSwufxrLwHs/s-l225.jpg",
+    "casp": 750.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:17.980556+00:00"
   },
   {
     "id": 2593,
@@ -15374,6 +15406,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-23T19:49:15.974958+00:00"
+  },
+  {
+    "id": 2609,
+    "query": "jb0866",
+    "source": "ebay",
+    "title": "Carhartt JR455 Men’s Active Jacket Thermal Lined Hooded Zip Size L",
+    "price": 235.0,
+    "url": "https://www.ebay.com/itm/377776235064",
+    "photo": "https://i.ebayimg.com/images/g/BdcAAeSwg5ZrNGS9/s-l225.jpg",
+    "casp": 750.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:17.987734+00:00"
   },
   {
     "id": 2597,
@@ -28208,6 +28256,22 @@
     "created_at": "2026-12-12T01:43:44.585966+00:00"
   },
   {
+    "id": 2605,
+    "query": "jb0866",
+    "source": "grailed",
+    "title": "Vintage Carhartt Detroit Jacket JB0866 Faded Dark Olive",
+    "price": 600.0,
+    "url": "https://www.grailed.com/listings/116653029",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/afc248bfb8dd44e7babc61525c712c38",
+    "casp": 750.0,
+    "deal_score": 3,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:17.937672+00:00"
+  },
+  {
     "id": 1797,
     "query": "jb1215",
     "source": "grailed",
@@ -38926,6 +38990,38 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-18T07:41:54.412644+00:00"
+  },
+  {
+    "id": 2607,
+    "query": "jb0866",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket 2XL Dark Olive Blanket Lined Detroit JB0866 USA 1996 Mens",
+    "price": 1126.0,
+    "url": "https://www.grailed.com/listings/116315052",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/8e41d9b654cb4e09923ea4c1d6eb275c",
+    "casp": 750.0,
+    "deal_score": 1,
+    "size": "XXL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:17.956455+00:00"
+  },
+  {
+    "id": 2606,
+    "query": "jb0866",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket XL Green JB0866 Blanket Lined Detroit 90s Mens",
+    "price": 1126.0,
+    "url": "https://www.grailed.com/listings/116317203",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/d29d23d36e634caaa52ab3c1e3c609ee",
+    "casp": 750.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:17.949560+00:00"
   },
   {
     "id": 2592,
