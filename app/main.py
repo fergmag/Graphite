@@ -65,6 +65,30 @@ except Exception:
 _APP_DATA_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
+# ── 10% off Sundays ──
+SUNDAY_SALE_PCT = 10
+
+def _shop_now():
+    from datetime import datetime, timedelta, timezone
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/Vancouver"))  # shop runs on Pacific time
+    except Exception:
+        return datetime.now(timezone(timedelta(hours=-8)))
+
+
+def _sale_pct() -> int:
+    """Percent off right now (10 on Sundays, Pacific time; else 0)."""
+    return SUNDAY_SALE_PCT if _shop_now().weekday() == 6 else 0
+
+
+def _price_now(listing: Dict[str, Any]) -> float:
+    """Item price after any active sale — used by checkout AND the shop page."""
+    price = float(listing["price"])
+    pct = _sale_pct()
+    return round(price * (100 - pct) / 100, 2) if pct else price
+
+
 def _github_sync_file(rel_path: str, content: str, message: str) -> None:
     """Push a file to the GitHub repo via API. No-op if env vars not set."""
     token = os.environ.get("GITHUB_TOKEN", "")
@@ -408,6 +432,7 @@ def create_app() -> Flask:
         return render_template("shop.html",
             listings=[l for l in all_listings if not l.get("sold")],
             page="shop",
+            sale_pct=_sale_pct(),
             paypal_client_id=os.environ.get("PAYPAL_CLIENT_ID", ""))
 
     @app.get("/sold")
@@ -425,6 +450,7 @@ def create_app() -> Flask:
         return render_template("shop.html",
             listings=available,
             page="shop",
+            sale_pct=_sale_pct(),
             open_listing_id=listing_id,
             paypal_client_id=os.environ.get("PAYPAL_CLIENT_ID", ""))
 
@@ -784,7 +810,8 @@ def create_app() -> Flask:
         if not listing or listing.get("sold"):
             return jsonify({"ok": False, "error": "Listing not available"}), 400
 
-        price_cents = int(round(float(listing["price"]) * 100))
+        price_cents = int(round(_price_now(listing) * 100))
+        pct = _sale_pct()
         shipping_cents = 5000
         fee_cents = int(round((price_cents + shipping_cents) * 0.06))
         base_url = request.host_url.rstrip("/")
@@ -796,7 +823,7 @@ def create_app() -> Flask:
                     "price_data": {
                         "currency": "usd",
                         "product_data": {
-                            "name": listing["title"],
+                            "name": listing["title"] + (f" — {pct}% off Sundays" if pct else ""),
                             "description": f"Size: {listing.get('size', '')}",
                         },
                         "unit_amount": price_cents,
@@ -880,7 +907,7 @@ def create_app() -> Flask:
         listing = next((l for l in all_listings if str(l.get("id")) == str(listing_id)), None)
         if not listing or listing.get("sold"):
             return jsonify({"ok": False, "error": "Listing not available"}), 400
-        price_val = float(listing['price'])
+        price_val = _price_now(listing)
         shipping_val = 50.00
         fee_val = round((price_val + shipping_val) * 0.06, 2)
         total_val = price_val + shipping_val + fee_val

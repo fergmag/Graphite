@@ -424,6 +424,9 @@
     </header>
 
     <div class="page-content">
+      {% if sale_pct is defined and sale_pct %}
+      <div style="margin-bottom:20px;padding:14px 18px;border-radius:8px;background:#e1e1e3;color:#3f3d4a;font-size:14px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;text-align:center;">{{ sale_pct }}% off Sundays — today only, prices already reduced</div>
+      {% endif %}
       <div id="flash" style="display:none;margin-bottom:20px;padding:14px 18px;border-radius:8px;font-size:13px;font-weight:700;letter-spacing:0.04em;"></div>
       <div id="sizeFilter" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;"></div>
       <div class="listings-grid" id="grid"></div>
@@ -456,6 +459,13 @@
       let currentSize = '';
 
       const SHIPPING_USD = 50;
+      const SALE_PCT = {{ (sale_pct if sale_pct is defined else 0) | tojson }};
+      // Sale price — same math as _price_now() in main.py, so shown price = charged price
+      function priceNow(l) { return SALE_PCT ? Math.round(l.price * (100 - SALE_PCT)) / 100 : l.price; }
+      function priceHtml(l) {
+        if (!SALE_PCT || l.sold) return fmt(l.price);
+        return `<s style="opacity:0.45;font-weight:600;font-size:0.6em;margin-right:6px;">${fmt(l.price)}</s>${fmt(priceNow(l))}`;
+      }
       const PROCESSING_RATE = 0.06;
       let currentListing = null;
 
@@ -554,7 +564,7 @@
               <div class="listing-title">${esc(l.title)}</div>
               <div class="listing-meta">
                 <span class="listing-size">${esc(l.size)}</span>
-                <span class="listing-price">${fmt(l.price)}</span>
+                <span class="listing-price">${priceHtml(l)}</span>
               </div>
             </div>
           </div>
@@ -606,11 +616,11 @@
       function renderBreakdown() {
         const el = document.getElementById('modalBreakdown');
         if (!el || !currentListing || currentListing.sold) { if(el) el.innerHTML=''; return; }
-        const p = currentListing.price;
+        const p = priceNow(currentListing);
         const fee = calcFee(p + SHIPPING_USD);
         const total = p + SHIPPING_USD + fee;
         el.innerHTML = `
-          <div class="bk-row"><span class="bk-label">Subtotal</span><span class="bk-val">${fmt(p)}</span></div>
+          <div class="bk-row"><span class="bk-label">Subtotal${SALE_PCT ? ` (${SALE_PCT}% off Sundays)` : ''}</span><span class="bk-val">${fmt(p)}</span></div>
           <div class="bk-row"><span class="bk-label">Shipping</span><span class="bk-val">${fmt(SHIPPING_USD)}</span></div>
           <div class="bk-row"><span class="bk-label">Payment processing (6%)</span><span class="bk-val">${fmt(fee)}</span></div>
           <div class="bk-row bk-total"><span class="bk-label">Total</span><span class="bk-val">${fmt(total)}</span></div>
@@ -622,7 +632,7 @@
         history.pushState({ listingId: listing.id }, '', '/shop/item/' + listing.id);
         buildSlider(listing.photos, listing.title);
         document.getElementById('modalTitle').textContent = listing.title;
-        document.getElementById('modalPrice').textContent = fmt(listing.price);
+        document.getElementById('modalPrice').innerHTML = priceHtml(listing);
         document.getElementById('modalSize').textContent  = listing.size;
         const descEl = document.getElementById('modalDesc');
         descEl.textContent   = listing.description || '';
@@ -633,7 +643,7 @@
           actions.innerHTML = `<div style="text-align:center;font-weight:700;color:#3f3d4a;font-size:14px;padding:10px 0;">This item has sold.</div>`;
         } else {
           actions.innerHTML = `
-            <button class="btn-stripe" id="stripeBtn">Buy with card — ${fmt(listing.price + SHIPPING_USD + calcFee(listing.price + SHIPPING_USD))}</button>
+            <button class="btn-stripe" id="stripeBtn">Buy with card — ${fmt(priceNow(listing) + SHIPPING_USD + calcFee(priceNow(listing) + SHIPPING_USD))}</button>
             <div id="paypal-button-container"></div>
           `;
           document.getElementById('stripeBtn').addEventListener('click', () => handleStripe(listing.id));
