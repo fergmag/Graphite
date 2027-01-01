@@ -23680,6 +23680,22 @@
     "created_at": "2026-12-12T01:40:55.778738+00:00"
   },
   {
+    "id": 2959,
+    "query": "j65 brick",
+    "source": "ebay",
+    "title": "Vintage Carhartt J04 NVY Active Jacket Mens XL Navy Duck Canvas 2001",
+    "price": 456.71,
+    "url": "https://www.ebay.com/itm/880231779130",
+    "photo": "https://i.ebayimg.com/images/g/AUcAAeSw2TdrLHju/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T07:46:29.248822+00:00"
+  },
+  {
     "id": 1379,
     "query": "j97 crimson",
     "source": "ebay",
