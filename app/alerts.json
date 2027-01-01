@@ -4224,6 +4224,22 @@
     "created_at": "2026-12-12T01:40:22.768739+00:00"
   },
   {
+    "id": 2613,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt Men's Iconic J01 Duck Detroit Jacket 103828 Blanket Lined Workwear",
+    "price": 102.95,
+    "url": "https://www.ebay.com/itm/860168985279",
+    "photo": "https://i.ebayimg.com/images/g/~c0AAeSwL2NrA6Ry/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:43.372397+00:00"
+  },
+  {
     "id": 264,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -8782,6 +8798,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:38:55.960358+00:00"
+  },
+  {
+    "id": 2612,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt J148 BRN Blanket Lined Trucker Jacket Mens XL Brown Duck Canvas USA",
+    "price": 150.48,
+    "url": "https://www.ebay.com/itm/960370210475",
+    "photo": "https://i.ebayimg.com/images/g/L3kAAeSwa9lrNe6J/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:43.361423+00:00"
   },
   {
     "id": 548,
@@ -17232,6 +17264,22 @@
     "created_at": "2026-12-22T19:48:28.674235+00:00"
   },
   {
+    "id": 2615,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Carhartt Men's Green Canvas Hooded Full Zip Lined Workwear Jacket Size M",
+    "price": 260.5,
+    "url": "https://www.ebay.com/itm/820414353607",
+    "photo": "https://i.ebayimg.com/images/g/18AAAeSwsF5rDJBk/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:43.392023+00:00"
+  },
+  {
     "id": 1083,
     "query": "js1235",
     "source": "ebay",
@@ -17358,6 +17406,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-14T07:42:20.176763+00:00"
+  },
+  {
+    "id": 2614,
+    "query": "j65 blue",
+    "source": "ebay",
+    "title": "Vintage 90s Carhartt JQ283 Hooded Workwear Jacket Large Dark Blue Union Made",
+    "price": 264.98,
+    "url": "https://www.ebay.com/itm/257903806392",
+    "photo": "https://i.ebayimg.com/images/g/7NQAAeSwvH1q9kGf/s-l225.jpg",
+    "casp": 2500.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:43.381532+00:00"
   },
   {
     "id": 1091,
