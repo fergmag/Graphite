@@ -27280,6 +27280,22 @@
     "created_at": "2026-12-12T01:38:00.075803+00:00"
   },
   {
+    "id": 2645,
+    "query": "jr0115",
+    "source": "ebay",
+    "title": "Carhartt Men’s J22 MOS Medium Regular Moss",
+    "price": 360.0,
+    "url": "https://www.ebay.com/itm/840226921122",
+    "photo": "https://i.ebayimg.com/images/g/IzMAAeSwlptrIxjV/s-l225.jpg",
+    "casp": 500.0,
+    "deal_score": 3,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:47:34.046823+00:00"
+  },
+  {
     "id": 1700,
     "query": "j97 petrol",
     "source": "ebay",
