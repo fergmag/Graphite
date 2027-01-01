@@ -7328,6 +7328,22 @@
     "created_at": "2026-12-13T01:39:59.346492+00:00"
   },
   {
+    "id": 2604,
+    "query": "jb0873",
+    "source": "ebay",
+    "title": "Carhartt Jacket Men XL Brown Excellent Sherpa Lined Hooded Canvas FRS003 2013",
+    "price": 138.0,
+    "url": "https://www.ebay.com/itm/860276086889",
+    "photo": "https://i.ebayimg.com/images/g/NOsAAeSw~9lrDOSV/s-l225.jpg",
+    "casp": 1000.0,
+    "deal_score": 5,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:07.761002+00:00"
+  },
+  {
     "id": 460,
     "query": "jb0866",
     "source": "ebay",
@@ -21150,6 +21166,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-16T13:38:59.057512+00:00"
+  },
+  {
+    "id": 2603,
+    "query": "jb0873",
+    "source": "ebay",
+    "title": "Carhartt J268 BRN Quilt-Lined Duck Active (Hooded)  Brown, Size Large Tall, READ",
+    "price": 369.69,
+    "url": "https://www.ebay.com/itm/940138233276",
+    "photo": "https://i.ebayimg.com/images/g/NxQAAeSwba9rD3Ms/s-l225.jpg",
+    "casp": 1000.0,
+    "deal_score": 5,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:07.754335+00:00"
   },
   {
     "id": 1341,
@@ -39566,6 +39598,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-21T01:45:36.221659+00:00"
+  },
+  {
+    "id": 2602,
+    "query": "jb0873",
+    "source": "ebay",
+    "title": "Carhartt Detroit Jacket JB0873 Mocha Blanket Lined Workwear Zip Men's Medium",
+    "price": 1450.0,
+    "url": "https://www.ebay.com/itm/900208457226",
+    "photo": "https://i.ebayimg.com/images/g/TdYAAeSw7Z1rNGt~/s-l225.jpg",
+    "casp": 1000.0,
+    "deal_score": 1,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:46:07.747427+00:00"
   },
   {
     "id": 2519,
