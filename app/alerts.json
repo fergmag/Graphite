@@ -27808,6 +27808,22 @@
     "created_at": "2026-12-12T01:38:00.093883+00:00"
   },
   {
+    "id": 2998,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Men’s VTG Distressed Carhartt J97 Mos Detriot Jacket Sz M",
+    "price": 455.0,
+    "url": "https://www.ebay.com/itm/820529770247",
+    "photo": "https://i.ebayimg.com/images/g/NroAAeSwWPxrMHUG/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T07:51:46.284932+00:00"
+  },
+  {
     "id": 2701,
     "query": "j97 moss",
     "source": "grailed",
@@ -38046,6 +38062,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2027-01-01T01:50:25.202941+00:00"
+  },
+  {
+    "id": 2997,
+    "query": "j76 moss",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 MOS Detroit Jacket Blanket Lined Moss Green Mens Size XL",
+    "price": 459.99,
+    "url": "https://www.ebay.com/itm/880229149297",
+    "photo": "https://i.ebayimg.com/images/g/J78AAeSwlsdrKxag/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T07:51:46.276110+00:00"
   },
   {
     "id": 2164,
