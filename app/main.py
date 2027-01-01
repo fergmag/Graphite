@@ -69,17 +69,26 @@ _APP_DATA_DIR = os.path.dirname(os.path.abspath(__file__))
 SUNDAY_SALE_PCT = 10
 
 def _shop_now():
+    """Current time in Victoria, BC. BC is on UTC-7 year-round, so a fixed offset is
+    used rather than tz data (a server with outdated tz data would be an hour off)."""
     from datetime import datetime, timedelta, timezone
-    try:
-        from zoneinfo import ZoneInfo
-        return datetime.now(ZoneInfo("America/Vancouver"))  # shop runs on Pacific time
-    except Exception:
-        return datetime.now(timezone(timedelta(hours=-8)))
+    return datetime.now(timezone(timedelta(hours=-7)))
 
 
 def _sale_pct() -> int:
-    """Percent off right now (10 on Sundays, Pacific time; else 0)."""
+    """Percent off right now (10 on Sundays, Victoria BC time; else 0)."""
     return SUNDAY_SALE_PCT if _shop_now().weekday() == 6 else 0
+
+
+def _sale_seconds_left() -> Optional[int]:
+    """Seconds until today's sale ends (next midnight, Victoria BC time), for the countdown.
+    Sent as a duration, not a timestamp, so a wrong clock on the visitor's device can't skew it."""
+    if not _sale_pct():
+        return None
+    from datetime import timedelta
+    now = _shop_now()
+    midnight = (now + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    return max(0, int(midnight.timestamp() - now.timestamp()))
 
 
 def _price_now(listing: Dict[str, Any]) -> float:
@@ -433,6 +442,7 @@ def create_app() -> Flask:
             listings=[l for l in all_listings if not l.get("sold")],
             page="shop",
             sale_pct=_sale_pct(),
+            sale_seconds_left=_sale_seconds_left(),
             paypal_client_id=os.environ.get("PAYPAL_CLIENT_ID", ""))
 
     @app.get("/sold")
@@ -451,6 +461,7 @@ def create_app() -> Flask:
             listings=available,
             page="shop",
             sale_pct=_sale_pct(),
+            sale_seconds_left=_sale_seconds_left(),
             open_listing_id=listing_id,
             paypal_client_id=os.environ.get("PAYPAL_CLIENT_ID", ""))
 

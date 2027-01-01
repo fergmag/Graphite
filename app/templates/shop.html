@@ -425,7 +425,21 @@
 
     <div class="page-content">
       {% if sale_pct is defined and sale_pct %}
-      <div style="margin-bottom:20px;padding:14px 18px;border-radius:8px;background:#e1e1e3;color:#3f3d4a;font-size:14px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;text-align:center;">{{ sale_pct }}% off Sundays — today only, prices already reduced</div>
+      <div style="margin-bottom:20px;padding:14px 18px;border-radius:8px;background:#e1e1e3;color:#3f3d4a;font-size:14px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;text-align:center;">{{ sale_pct }}% off Sundays — ends in <span id="saleTimer" style="font-variant-numeric:tabular-nums;">--:--:--</span></div>
+      <script>
+        (function () {
+          const end = Date.now() + {{ sale_seconds_left | tojson }} * 1000;
+          const el = document.getElementById('saleTimer');
+          const pad = n => String(n).padStart(2, '0');
+          function tick() {
+            const left = Math.max(0, Math.floor((end - Date.now()) / 1000));
+            el.textContent = `${pad(Math.floor(left / 3600))}:${pad(Math.floor(left % 3600 / 60))}:${pad(left % 60)}`;
+            if (left === 0) { clearInterval(timer); setTimeout(() => location.reload(), 1500); }
+          }
+          const timer = setInterval(tick, 1000);
+          tick();
+        })();
+      </script>
       {% endif %}
       <div id="flash" style="display:none;margin-bottom:20px;padding:14px 18px;border-radius:8px;font-size:13px;font-weight:700;letter-spacing:0.04em;"></div>
       <div id="sizeFilter" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;"></div>
@@ -470,7 +484,7 @@
       let currentListing = null;
 
       function calcFee(subtotal) {
-        return Math.ceil(subtotal * PROCESSING_RATE * 100) / 100;
+        return Math.round(subtotal * PROCESSING_RATE * 100) / 100;  // same rounding as checkout (main.py)
       }
 
       function fmt(usd) {
@@ -760,7 +774,7 @@
         <div class="footer-label">Shipping Policy</div>
         <div class="footer-accordion">
           <button class="footer-acc-btn" onclick="toggleAccordion(this)">Shipping <span class="footer-acc-arrow">▾</span></button>
-          <div class="footer-acc-body">All orders are shipped with Canada Post, unless contacted for a different shipping arrangement at the buyer's expense. Import duties, taxes, and customs fees at the destination are the sole responsibility of the buyer. We are not responsible for delays or fees imposed by customs. NO DUTIES OR TAX VIA DM.</div>
+          <div class="footer-acc-body">All orders are shipped with Canada Post, unless contacted for a different shipping arrangement at the buyer's expense. Import duties, taxes, and customs fees at the destination are the sole responsibility of the buyer. We are not responsible for delays or fees imposed by customs.</div>
         </div>
       </div>
       <div class="footer-col">
