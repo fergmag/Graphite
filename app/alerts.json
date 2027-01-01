@@ -16384,6 +16384,22 @@
     "created_at": "2026-12-12T01:40:12.413658+00:00"
   },
   {
+    "id": 2661,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt brown arctic work wear jacket",
+    "price": 244.98000000000002,
+    "url": "https://www.ebay.com/itm/407459082526",
+    "photo": "https://i.ebayimg.com/images/g/JgwAAeSwDUprMI1x/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:48:19.974652+00:00"
+  },
+  {
     "id": 996,
     "query": "j110 darkstone",
     "source": "ebay",
@@ -17886,6 +17902,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-14T07:42:20.176763+00:00"
+  },
+  {
+    "id": 2660,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Carhartt Men's Washed Duck Bartlett Jacket",
+    "price": 264.59,
+    "url": "https://www.ebay.com/itm/860267084938",
+    "photo": "https://i.ebayimg.com/images/g/fnwAAeSwNbZrL9XW/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 5,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:48:19.881449+00:00"
   },
   {
     "id": 2614,
@@ -24398,6 +24430,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-12T01:40:55.371844+00:00"
+  },
+  {
+    "id": 2659,
+    "query": "jp1017",
+    "source": "ebay",
+    "title": "Vtg Carhartt J1036 Active Jacket Redwood Thermal Lined 90s USA Made Men S/M RARE",
+    "price": 308.8,
+    "url": "https://www.ebay.com/itm/257921935646",
+    "photo": "https://i.ebayimg.com/images/g/~ncAAeSw3yRq-3AQ/s-l225.jpg",
+    "casp": 550.0,
+    "deal_score": 4,
+    "size": "M",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:48:19.820808+00:00"
   },
   {
     "id": 1501,
