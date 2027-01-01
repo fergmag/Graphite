@@ -42016,6 +42016,22 @@
     "created_at": "2026-12-22T19:44:55.865088+00:00"
   },
   {
+    "id": 2902,
+    "query": "j43 onyx",
+    "source": "ebay",
+    "title": "Carhartt Jacket J43 ONX Onyx Blanket Lined Detroit Large",
+    "price": 900.0,
+    "url": "https://www.ebay.com/itm/900206224580",
+    "photo": "https://i.ebayimg.com/images/g/3IQAAeSwrLlrM1Tn/s-l225.jpg",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "L",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:51:24.961475+00:00"
+  },
+  {
     "id": 2406,
     "query": "j43 hunter green",
     "source": "ebay",
@@ -42542,6 +42558,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-18T01:41:31.869134+00:00"
+  },
+  {
+    "id": 2901,
+    "query": "j43 onyx",
+    "source": "grailed",
+    "title": "VINTAGE Carhartt Jacket Detroit J43 ONX Brown Blanket Lined USA Mens XL",
+    "price": 991.0,
+    "url": "https://www.grailed.com/listings/116242480",
+    "photo": "https://media-assets.grailed.com/prd/listing/temp/665a059835be40df85eab2f0b7131a64",
+    "casp": 900.0,
+    "deal_score": 1,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T01:51:24.953822+00:00"
   },
   {
     "id": 2789,
