@@ -26624,6 +26624,22 @@
     "created_at": "2026-12-12T01:42:28.697715+00:00"
   },
   {
+    "id": 2991,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vtg Carhartt Mens 52 Tall J01 NVY Detroit Jacket Blanked Lined Union Embroidery",
+    "price": 352.0,
+    "url": "https://www.ebay.com/itm/147703088993",
+    "photo": "https://i.ebayimg.com/images/g/1HAAAeSwFW1qdkW3/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 4,
+    "size": null,
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T07:50:16.579348+00:00"
+  },
+  {
     "id": 1537,
     "query": "j43 chestnut",
     "source": "ebay",
@@ -28686,6 +28702,22 @@
     "vision_notes": null,
     "seen": 0,
     "created_at": "2026-12-17T19:41:45.569425+00:00"
+  },
+  {
+    "id": 2990,
+    "query": "j97 timber",
+    "source": "ebay",
+    "title": "Vintage Carhartt J97 Detroit Jacket Fits L XL Plaid Blanket Lined Green",
+    "price": 275.0,
+    "url": "https://www.ebay.com/itm/801094211860",
+    "photo": "https://i.ebayimg.com/images/g/e30AAeSwQ0prMw3j/s-l225.jpg",
+    "casp": 700.0,
+    "deal_score": 3,
+    "size": "XL",
+    "vision_grade": null,
+    "vision_notes": null,
+    "seen": 0,
+    "created_at": "2027-01-01T07:50:16.478335+00:00"
   },
   {
     "id": 1658,
